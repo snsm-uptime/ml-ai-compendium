@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "presets": {
+    "glossary-aware": {
+      "version": "0.1.0",
+      "source": "local",
+      "manifest_hash": "sha256:96aba57e6f914ba3bdddaf188a8c51e8fa758c6c1b739c3d2ce9ecb0b7ffa145",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {
+        "claude": [
+          "speckit.specify",
+          "speckit.clarify",
+          "speckit.plan",
+          "speckit.tasks",
+          "speckit.implement"
+        ]
+      },
+      "registered_skills": {
+        "claude": [
+          "speckit-specify",
+          "speckit-clarify",
+          "speckit-plan",
+          "speckit-tasks",
+          "speckit-implement"
+        ]
+      },
+      "installed_at": "2026-12-08T21:33:12.483301+00:00"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+schema_version: "1.0"
+
+preset:
+  id: "glossary-aware"
+  name: "Glossary Aware"
+  version: "0.1.0"
+  description: "Reads glossaries; writes them via domain-modeling in specify and clarify; links backlog items to specs"
+
+requires:
+  speckit_version: ">=1.2.0"
+
+provides:
+  templates:
+    - type: "command"
+      name: "speckit.specify"
+      file: "commands/specify.md"
+      description: "Glossary read before, glossary update and backlog link after"
+      strategy: "wrap"
+    - type: "command"
+      name: "speckit.clarify"
+      file: "commands/clarify.md"
+      description: "Glossary read before, glossary update after"
+      strategy: "wrap"
+    - type: "command"
+      name: "speckit.plan"
+      file: "commands/plan.md"
+      description: "Canonical terms; ADRs only through the domain-modeling gate"
+      strategy: "append"
+    - type: "command"
+      name: "speckit.tasks"
+      file: "commands/tasks.md"
+      description: "Canonical terms in task titles"
+      strategy: "append"
+    - type: "command"
+      name: "speckit.implement"
+      file: "commands/implement.md"
+      description: "Canonical terms in identifiers and messages"
+      strategy: "append"
