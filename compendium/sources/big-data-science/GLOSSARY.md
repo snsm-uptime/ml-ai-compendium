@@ -68,9 +68,32 @@ Concepto: [[concepts/regresion]]
 
 ## Big Data
 
+**Almacenamiento distribuido** (distributed storage):
+Almacenamiento de grandes volúmenes de datos repartidos entre múltiples nodos o servidores de un clúster en lugar de depender de un único sistema de almacenamiento.
+Concepto: [[concepts/almacenamiento-distribuido]]
+
 **Big Data** (big data):
 Conjuntos de datos masivos y diversos, estructurados y no estructurados, que se procesan y analizan como materia prima para que los algoritmos de IA aprendan y generen conocimiento.
 Concepto: [[concepts/big-data]]
+
+**Calidad de datos** (data quality):
+Grado en que los datos son precisos, confiables, consistentes y útiles para su uso; se mantiene con evaluaciones periódicas, limpieza de datos inconsistentes, duplicados o inexactos y normalización de formatos.
+
+**Computación en el borde** (edge computing):
+Procesamiento de los datos cerca de su origen, como dispositivos IoT o sensores, para reducir la latencia y el ancho de banda.
+Concepto: [[concepts/computacion-en-el-borde]]
+
+**Gobernanza de datos** (data governance):
+Conjunto de reglas, procesos, roles y responsabilidades para el uso, acceso, almacenamiento y gestión de los datos en una organización.
+Concepto: [[concepts/gobernanza-de-datos]]
+
+**MapReduce** (MapReduce):
+Modelo de programación de Hadoop para procesar y generar cálculos distribuidos sobre grandes conjuntos de datos almacenados en HDFS.
+Concepto: [[concepts/mapreduce]]
+
+**V del Big Data** (V's of big data):
+Atributos que caracterizan los conjuntos de datos del Big Data: las tres V principales (volumen, velocidad y variedad) y, como extensión, veracidad, valor y variabilidad.
+Concepto: [[concepts/v-del-big-data]]
 
 ## Ética en la IA
 
