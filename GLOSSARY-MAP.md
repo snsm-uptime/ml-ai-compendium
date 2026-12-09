@@ -3,6 +3,7 @@
 ## Contexts
 
 - [Compendium](./docs/GLOSSARY.md): the vocabulary of the compendium itself (Concept, Course, Source Material, provenance)
+- [Probabilidad y Estadística](./compendium/sources/probabilidad-estadistica/GLOSSARY.md): probabilidad, estadística descriptiva e inferencial, distribuciones, teoría de la información y métricas de evaluación de clasificadores aplicadas a la IA
 
 Each Course adds its own context at `compendium/sources/<course>/GLOSSARY.md` when its first run creates it.
 
