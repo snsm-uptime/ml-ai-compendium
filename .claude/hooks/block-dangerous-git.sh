@@ -1,17 +1,29 @@
 #!/usr/bin/env bash
-# PreToolUse hook for Bash: block pushes to the protected branch and other destructive
-# git commands. Reads the hook JSON on stdin; exits 2 with a BLOCKED message to block.
+# PreToolUse hook for Bash / run_command: block pushes to the protected branch and other
+# destructive git commands. Supports Claude Code (.tool_input.command, exit 2 + stderr)
+# and Antigravity (.toolCall.args.CommandLine, exit 0 + stdout JSON).
 set -euo pipefail
 
 PROTECTED_BRANCH=main
 
 INPUT=$(cat)
-COMMAND=$(printf '%s' "$INPUT" | jq -r '.tool_input.command // empty')
+if printf '%s' "$INPUT" | jq -e '.toolCall' >/dev/null 2>&1; then
+  FORMAT=antigravity
+  COMMAND=$(printf '%s' "$INPUT" | jq -r '.toolCall.args.CommandLine // empty')
+else
+  FORMAT=claude
+  COMMAND=$(printf '%s' "$INPUT" | jq -r '.tool_input.command // empty')
+fi
 BASE_DIR=$(printf '%s' "$INPUT" | jq -r '.cwd // empty')
 [ -n "$BASE_DIR" ] || BASE_DIR=$PWD
 
 block() {
-  echo "BLOCKED: '$COMMAND' $1. The user has prevented you from doing this." >&2
+  local msg="BLOCKED: '$COMMAND' $1. The user has prevented you from doing this."
+  if [ "$FORMAT" = antigravity ]; then
+    jq -n --arg reason "$msg" '{decision: "deny", reason: $reason}'
+    exit 0
+  fi
+  echo "$msg" >&2
   exit 2
 }
 
@@ -161,4 +173,7 @@ while [ "$i" -lt "$len" ]; do
 done
 flush_segment
 
+if [ "$FORMAT" = antigravity ]; then
+  printf '{"decision":"ask"}\n'
+fi
 exit 0

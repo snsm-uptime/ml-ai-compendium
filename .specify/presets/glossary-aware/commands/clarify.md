@@ -7,4 +7,4 @@
 
 ## Glossary (after)
 
-If a domain term was resolved or its meaning changed during clarification, call the Skill tool with "domain-modeling" and update the glossary inline. Do not edit `GLOSSARY.md` or `GLOSSARY-MAP.md` any other way.
+If a domain term was resolved or its meaning changed during clarification, invoke `domain-modeling` (via the `Skill` tool in Claude Code, or by reading its `SKILL.md` in Antigravity) and update the glossary inline. Do not edit `GLOSSARY.md` or `GLOSSARY-MAP.md` any other way.

@@ -8,5 +8,5 @@
 
 ## Glossary and backlog (after)
 
-1. If a domain term was resolved or its meaning changed while writing this spec, call the Skill tool with "domain-modeling" and update the glossary inline. Do not edit `GLOSSARY.md` or `GLOSSARY-MAP.md` any other way.
+1. If a domain term was resolved or its meaning changed while writing this spec, invoke `domain-modeling` (via the `Skill` tool in Claude Code, or by reading its `SKILL.md` in Antigravity) and update the glossary inline. Do not edit `GLOSSARY.md` or `GLOSSARY-MAP.md` any other way.
 2. If the feature description named a backlog item under `docs/backlog/`, set its frontmatter `spec:` to the `feature_directory` value from `.specify/feature.json` (for example `spec: specs/002-my-feature`). Change nothing else in that file.

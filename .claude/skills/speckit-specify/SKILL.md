@@ -6,19 +6,13 @@ argument-hint: "Describe the feature you want to specify"
 compatibility: Requires spec-kit project structure with .specify/ directory
 metadata:
   author: github-spec-kit
-  source: preset:glossary-aware
+  source: templates/commands/specify.md
+  version: 1.4.4
 user-invocable: true
 disable-model-invocation: false
 ---
 
 # Speckit Specify Skill
-
-## Glossary and backlog (before)
-
-1. If `GLOSSARY-MAP.md` exists at the repo root, read it and pick the bounded context this feature belongs to. If the context is unclear, ask the user before continuing. Then read that context's `GLOSSARY.md`. Without a map, read the root `GLOSSARY.md` if it exists. If neither exists, continue without creating one.
-2. Use the glossary's canonical terms throughout the spec; never use a term listed under `_Avoid_`.
-3. If the feature description names a file under `docs/backlog/`, read that file and use it as the feature description. If its frontmatter `spec:` is not empty, stop here: report the linked spec to the user and do not run any of the steps below.
-
 
 ## User Input
 
@@ -103,9 +97,9 @@ Given that feature description, do this:
       - If `branch_numbering` was used (and `feature_numbering` was absent), emit a one-line warning: "⚠️ `branch_numbering` in init-options.json is deprecated. Rename to `feature_numbering`."
 
    **Create the directory and spec file**:
+   - Run `.specify/scripts/bash/resolve-template.sh spec-template --json` from the repository root and parse `TEMPLATE_CONTENT` as the active `spec-template`. The shared resolver composes project overrides, preset layers, and extension layers over the core template, including `append`, `prepend`, and `wrap` strategies. If it fails, stop and report the resolution error; do not continue with only one contributing template layer.
    - `mkdir -p SPECIFY_FEATURE_DIRECTORY`
-   - Resolve the active `spec-template` through the Spec Kit preset/template resolution stack (equivalent to `specify preset resolve spec-template`)
-   - Copy the resolved `spec-template` file to `SPECIFY_FEATURE_DIRECTORY/spec.md` as the starting point
+   - Write `TEMPLATE_CONTENT` to `SPECIFY_FEATURE_DIRECTORY/spec.md` as the starting point. Do not copy a template file from disk instead: when a preset composes `spec-template`, no single file holds the full template.
    - Set `SPEC_FILE` to `SPECIFY_FEATURE_DIRECTORY/spec.md`
    - Persist the resolved path to `.specify/feature.json`:
      ```json
@@ -121,7 +115,7 @@ Given that feature description, do this:
    - The spec directory name and the git branch name are independent — they may be the same but that is the user's choice
    - The spec directory and file are always created by this command, never by the hook
 
-4. Load the resolved active `spec-template` file to understand required sections.
+4. Use `TEMPLATE_CONTENT` to understand required sections.
 
 5. **IF EXISTS**: Load `.specify/memory/constitution.md` for project principles and governance constraints.
 
@@ -355,9 +349,3 @@ Success criteria must be:
 - [ ] Specification written to `SPEC_FILE` and validated against quality checklist
 - [ ] Extension hooks dispatched or skipped according to the rules in Mandatory Post-Execution Hooks above
 - [ ] Completion reported to user with feature directory, spec file path, and checklist results
-
-
-## Glossary and backlog (after)
-
-1. If a domain term was resolved or its meaning changed while writing this spec, call the Skill tool with "domain-modeling" and update the glossary inline. Do not edit `GLOSSARY.md` or `GLOSSARY-MAP.md` any other way.
-2. If the feature description named a backlog item under `docs/backlog/`, set its frontmatter `spec:` to the `feature_directory` value from `.specify/feature.json` (for example `spec: specs/002-my-feature`). Change nothing else in that file.

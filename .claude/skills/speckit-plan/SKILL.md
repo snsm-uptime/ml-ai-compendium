@@ -6,7 +6,8 @@ argument-hint: "Optional guidance for the planning phase"
 compatibility: Requires spec-kit project structure with .specify/ directory
 metadata:
   author: github-spec-kit
-  source: preset:glossary-aware
+  source: templates/commands/plan.md
+  version: 1.4.4
 user-invocable: true
 disable-model-invocation: false
 ---
@@ -169,10 +170,3 @@ Command ends after Phase 1 design. Report branch, IMPL_PLAN path, and generated 
 - [ ] Plan workflow executed and design artifacts generated
 - [ ] Extension hooks dispatched or skipped according to the rules in Mandatory Post-Execution Hooks above
 - [ ] Completion reported to user with branch, plan path, and generated artifacts
-
-
-## Glossary
-
-- Read `GLOSSARY-MAP.md` if it exists to find this feature's context, then that context's `GLOSSARY.md`; without a map, read the root `GLOSSARY.md` if it exists. Use canonical terms in the plan and design artifacts; never use a term listed under `_Avoid_`.
-- Do not edit `GLOSSARY.md` or `GLOSSARY-MAP.md` in this phase.
-- Offer an ADR only when a decision passes all three tests: hard to reverse, surprising without context, and the result of a real trade-off. To write one, call the Skill tool with "domain-modeling".

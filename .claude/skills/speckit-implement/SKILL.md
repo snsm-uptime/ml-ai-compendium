@@ -6,7 +6,8 @@ argument-hint: "Optional implementation guidance or task filter"
 compatibility: Requires spec-kit project structure with .specify/ directory
 metadata:
   author: github-spec-kit
-  source: preset:glossary-aware
+  source: templates/commands/implement.md
+  version: 1.4.4
 user-invocable: true
 disable-model-invocation: false
 ---
@@ -229,10 +230,3 @@ Report final status with summary of completed work.
 - [ ] Implementation validated against specification, plan, and test coverage
 - [ ] Extension hooks dispatched or skipped according to the rules in Mandatory Post-Execution Hooks above
 - [ ] Completion reported to user with summary of completed work
-
-
-## Glossary
-
-- Read `GLOSSARY-MAP.md` if it exists to find this feature's context, then that context's `GLOSSARY.md`; without a map, read the root `GLOSSARY.md` if it exists.
-- Use canonical terms in identifiers, comments, log lines and user-facing messages; never use a term listed under `_Avoid_`.
-- Never edit `GLOSSARY.md` or `GLOSSARY-MAP.md` in this phase.

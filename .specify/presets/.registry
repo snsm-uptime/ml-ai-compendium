@@ -8,7 +8,7 @@
       "enabled": true,
       "priority": 10,
       "registered_commands": {
-        "claude": [
+        "agy": [
           "speckit.specify",
           "speckit.clarify",
           "speckit.plan",
@@ -17,7 +17,7 @@
         ]
       },
       "registered_skills": {
-        "claude": [
+        "agy": [
           "speckit-specify",
           "speckit-clarify",
           "speckit-plan",
@@ -25,7 +25,7 @@
           "speckit-implement"
         ]
       },
-      "installed_at": "2026-12-08T21:33:12.483301+00:00"
+      "installed_at": "2026-12-09T06:17:51.406910+00:00"
     }
   }
 }

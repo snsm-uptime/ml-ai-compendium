@@ -35,7 +35,7 @@ resolve_course() {
 # list_courses: every Course folder name, sorted.
 list_courses() {
   [ -d "$SOURCES" ] || return 0
-  find "$SOURCES" -mindepth 1 -maxdepth 1 -type d ! -name '.*' -printf '%f\n' | LC_ALL=C sort
+  find "$SOURCES" -mindepth 1 -maxdepth 1 -type d ! -name '.*' | sed 's|.*/||' | LC_ALL=C sort
 }
 
 # _ext <path>: lowercase extension without the dot; empty when there is none.
@@ -47,14 +47,32 @@ function ext(p,   b, i) {
   return tolower(substr(b, i + 1))
 }'
 
+# file_size / _file_meta: portable across GNU stat (Linux) and BSD stat (macOS).
+if stat -c %s . >/dev/null 2>&1; then
+  file_size() { stat -c %s "$1"; }
+  _file_meta() {
+    printf '%s\t%s\n' "$(stat -c %s "$1")" "$(date -r "$1" '+%Y-%m-%dT%H:%M:%S')"
+  }
+else
+  file_size() { stat -f %z "$1"; }
+  _file_meta() { stat -f $'%z\t%Sm' -t '%Y-%m-%dT%H:%M:%S' "$1"; }
+fi
+
 # list_files <course>: path<TAB>extension<TAB>size<TAB>last_change, sorted by path.
 list_files() {
-  local dir="$SOURCES/$1"
-  (cd "$dir" && find . -mindepth 1 \( -name '.*' -prune \) -o -type f ! -name '~$*' \
-    -printf '%P\t%s\t%TY-%Tm-%TdT%TH:%TM:%TS\n') |
+  local dir="$SOURCES/$1" p rel
+  (
+    cd "$dir"
+    while IFS= read -r -d '' p; do
+      rel=${p#./}
+      case $rel in
+        GLOSSARY.md | history.md | index.md | rejected.md) continue ;;
+      esac
+      printf '%s\t%s\n' "$rel" "$(_file_meta "$p")"
+    done < <(find . -mindepth 1 \( -name '.*' -prune \) -o -type f ! -name '~$*' -print0)
+  ) |
     awk -F'\t' -v OFS='\t' "$_ext_awk"'
-      $1 == "GLOSSARY.md" || $1 == "history.md" || $1 == "index.md" || $1 == "rejected.md" { next }
-      { print $1, ext($1), $2, substr($3, 1, 19) }' |
+      { print $1, ext($1), $2, $3 }' |
     LC_ALL=C sort -t$'\t' -k1,1
 }
 
@@ -78,7 +96,7 @@ read_index() {
 
 # run_time_now: YYYY-MM-DDTHH:MM-06:00
 run_time_now() {
-  date '+%Y-%m-%dT%H:%M%:z'
+  date '+%Y-%m-%dT%H:%M%z' | sed -E 's/([+-][0-9]{2})([0-9]{2})$/\1:\2/'
 }
 
 # file_last_change <file>: YYYY-MM-DDTHH:MM:SS

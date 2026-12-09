@@ -32,7 +32,7 @@ check_dir() {
 fingerprint() {
   local f="$SOURCES/$1"
   if [ -f "$f" ]; then
-    printf '%s\t%s\t%s\n' "$1" "$(stat -c %s "$f")" "$(file_last_change "$f")"
+    printf '%s\t%s\t%s\n' "$1" "$(file_size "$f")" "$(file_last_change "$f")"
   else
     printf '%s\t-\t-\n' "$1"
   fi
