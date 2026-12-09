@@ -2,16 +2,16 @@
 
 These are the current conventions that a rebuild targets. Paths are relative to `compendium/` unless they start with `./`.
 
-## `sources/<course>/index.md`
+## `sources/<course>/index.csv`
 
-```markdown
-# Source Index: <course>
-
-| Path | Extension | Size | Last change |
-|---|---|---|---|
-| `graded/hw1.pdf` | pdf | 182344 | 2026-09-14T21:03:11 |
-| `slides/01-intro.pptx` | pptx | 5120332 | 2026-08-30T10:12:00 |
+```csv
+path,extension,size,last_change
+graded/hw1.pdf,pdf,182344,2026-09-14T21:03:11
+"notes, week 1.md",md,812,2026-08-31T09:00:00
+slides/01-intro.pptx,pptx,5120332,2026-08-30T10:12:00
 ```
+
+Field rules, quoting and the queries agents use are in [source-index-csv.md](../../002-source-index-csv/contracts/source-index-csv.md).
 
 ## `sources/<course>/history.md`
 

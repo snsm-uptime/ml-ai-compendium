@@ -38,9 +38,3 @@ Usage:
 Edit skills and hooks only under `.agents/`. Each provider's settings file stays in its own folder because the formats differ. Spec Kit runs the `agy` integration, so it writes `speckit-*` into `.agents/skills/`; do not install its `claude` integration, which would write through the links.
 
 After adding, removing or renaming a skill:
-
-```bash
-scripts/sync-agents.sh            # link new skills into .claude/skills, drop dangling links
-git add -A && git add -f .claude/skills   # -f: a global gitignore may ignore .claude/
-scripts/sync-agents.sh --check    # exits 1 when out of sync (also run by tests/run.sh)
-```

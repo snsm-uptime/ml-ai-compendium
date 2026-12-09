@@ -1,0 +1,4 @@
+## 081226
+
+- Decisions: multi-context glossaries (root GLOSSARY-MAP.md, Compendium vocabulary in docs/GLOSSARY.md); compendium/ is the Obsidian vault (concepts/, examples/, assets/, sources/<course>/) with tooling kept outside; Concept and Example templates and conventions fixed (Spanish prose, English names and code, footnote citations, Historial, External Source disclaimers, Derived Examples from Graded Material); Course Glossary entry format and ownership rules; Source History headings per run and a Markdown Source Index table; plan approval through AskUserQuestion rounds with rejections kept in rejected.md; the whole flow packaged as the owner-only /compile-sources skill with scripts for every predictable step and no commits.
+- Project facts: core terms defined: Concept, Example, Use Case, Course, Source Material, Official Reference, External Source, Graded Material, Source History, Source Index, Course Glossary, Compile Sources.

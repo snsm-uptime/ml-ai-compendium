@@ -14,7 +14,7 @@ test_ignored_paths() {
 
 test_kept_paths() {
   local p
-  for p in compendium/.obsidian/app.json compendium/sources/x/index.md compendium/sources/x/lib/a.pdf \
+  for p in compendium/.obsidian/app.json compendium/sources/x/index.csv compendium/sources/x/lib/a.pdf \
     compendium/sources/x/env/a.md compendium/sources/x/notas.log; do
     if ignored "$p"; then fail "ignored: $p"; fi
   done

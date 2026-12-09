@@ -2,7 +2,8 @@
 # Sync a Course's Source History and Source Index with its Source Material. Run last.
 # Usage: sources-sync.sh <course> <run-time> [--index-only]
 #   <run-time> is YYYY-MM-DDTHH:MM-06:00. With an empty diff, touches nothing.
-#   --index-only rewrites index.md from the file system and never touches history.md.
+#   --index-only rewrites index.csv from the file system and never touches history.md.
+#   An index.csv whose content would not change is left as it is.
 set -euo pipefail
 
 # shellcheck source=scripts/compile-common.sh
@@ -25,15 +26,26 @@ run_time=${args[1]}
 
 dir="$SOURCES/$course"
 
+# write_index: index.csv with the header path,extension,size,last_change, then one
+# row per list_files line. Only the path is quoted, and only when it holds `,`, `"`
+# or leading or trailing whitespace; inner `"` are doubled.
 write_index() {
-  local tmp
-  tmp=$(mktemp "$dir/.index.XXXXXX")
-  {
-    printf '# Source Index: %s\n\n' "$course"
-    printf '| Path | Extension | Size | Last change |\n|---|---|---|---|\n'
-    list_files "$course" | awk -F'\t' '{ printf "| `%s` | %s | %s | %s |\n", $1, $2, $3, $4 }'
-  } >"$tmp"
-  mv "$tmp" "$dir/index.md"
+  local csv tmp
+  csv=$(
+    printf 'path,extension,size,last_change\n'
+    list_files "$course" | awk -F'\t' -v OFS=, '
+      {
+        p = $1
+        if (p ~ /[,"]/ || p ~ /^[[:space:]]/ || p ~ /[[:space:]]$/) { gsub(/"/, "\"\"", p); p = "\"" p "\"" }
+        print p, $2, $3, $4
+      }'
+  )
+  # Leave an unchanged index.csv (and its folder) untouched.
+  if ! printf '%s\n' "$csv" | cmp -s - "$dir/index.csv"; then
+    tmp=$(mktemp "$dir/.index.XXXXXX")
+    printf '%s\n' "$csv" >"$tmp"
+    mv "$tmp" "$dir/index.csv"
+  fi
 }
 
 if [ "$index_only" -eq 1 ]; then
