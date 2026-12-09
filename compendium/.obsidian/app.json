@@ -1,4 +1,5 @@
 {
   "newLinkFormat": "absolute",
-  "useMarkdownLinks": false
+  "useMarkdownLinks": false,
+  "livePreview": false
 }

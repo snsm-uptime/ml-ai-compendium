@@ -1,11 +1,11 @@
 ---
 aliases: [covariance]
-courses: [probabilidad-estadistica]
+courses: [probabilidad-estadistica, machine-learning]
 tags: [probabilidad]
 dependencies: [valor-esperado]
 links: [correlacion, varianza]
 created: 2026-12-08T19:26-06:00
-updated: 2026-12-08T19:26-06:00
+updated: 2026-12-08T21:13-06:00
 ---
 
 # Covarianza
@@ -21,9 +21,13 @@ Se multiplica la desviación de X respecto a su media por la de Y: si suelen ten
 
 La covarianza solo capta relaciones lineales: dos variables perfectamente relacionadas de forma no lineal (por ejemplo, circular) pueden tener covarianza nula.[^2]
 
+Su magnitud depende de la escala: medir alturas en metros en vez de centímetros cambia la covarianza 100 veces aunque la relación sea la misma.[^6]
+
 ## Formalización
 
 Cov(X, Y) = E[(X − E[X])(Y − E[Y])].[^1][^2]
+
+Con las medias muestrales: Cov(X, Y) = E[(X − x̄)(Y − ȳ)].[^6]
 
 ## Notación
 
@@ -48,9 +52,11 @@ Con varias variables, las covarianzas se organizan en la matriz de covarianzas, 
 
 - 2026-12-08: creado desde `apuntes-probabilidad-y-estadistica.pdf`.
 - 2026-12-08: creado desde `solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb`.
+- 2026-12-08: actualizado desde `assets/nb1/410.1-s-Modelos-de-ML.ipynb`.
 
 [^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=4]]
 [^2]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 10.
 [^3]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 12.
 [^4]: ⚠️ Fuente externa (no provista por el dueño): Wikipedia, «Covariance matrix», https://en.wikipedia.org/wiki/Covariance_matrix
 [^5]: Referencia oficial: Wasserman, L. (2013). All of Statistics: A Concise Course in Statistical Inference. Springer. Capítulo no indicado.
+[^6]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 17.

@@ -1,11 +1,11 @@
 ---
 aliases: [normal distribution]
-courses: [probabilidad-estadistica]
+courses: [probabilidad-estadistica, machine-learning]
 tags: [probabilidad]
 dependencies: [distribucion-de-probabilidad, valor-esperado, desviacion-estandar]
 links: [teorema-central-del-limite, z-score, grafico-q-q]
 created: 2026-12-08T19:26-06:00
-updated: 2026-12-08T19:26-06:00
+updated: 2026-12-08T21:13-06:00
 ---
 
 # Distribución normal
@@ -26,6 +26,8 @@ Por el teorema central del límite, una cantidad que resulta de sumar muchos efe
 f(x) = (1/(σ√(2π)))·exp(−(x − μ)²/(2σ²)); E[X] = μ y Var[X] = σ².[^1][^2]
 
 Regla empírica: aproximadamente el 68 %, el 95 % y el 99,7 % de los datos caen a menos de una, dos y tres desviaciones estándar de la media.[^1][^4]
+
+En notación condicional: f(x | μ, σ²) = (1/(σ√(2π)))·exp(−(x − μ)²/(2σ²)).[^8]
 
 ## Notación
 
@@ -54,6 +56,7 @@ Modela alturas de individuos, puntuaciones de examen y errores de medición, y s
 
 - 2026-12-08: creado desde `apuntes-probabilidad-y-estadistica.pdf`.
 - 2026-12-08: creado desde `solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb`.
+- 2026-12-08: actualizado desde `assets/25 Most Important Mathematical Definitions in Data Science.jpeg`.
 
 [^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=10]]
 [^2]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 51.
@@ -62,3 +65,4 @@ Modela alturas de individuos, puntuaciones de examen y errores de medición, y s
 [^5]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=11]]
 [^6]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 55.
 [^7]: Referencia oficial: DeGroot, M. H. y Schervish, M. J. (2012). Probability and Statistics. Pearson Education. Capítulo no indicado.
+[^8]: [[sources/machine-learning/assets/25 Most Important Mathematical Definitions in Data Science.jpeg]]
