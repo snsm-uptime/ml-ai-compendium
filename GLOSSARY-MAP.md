@@ -4,7 +4,7 @@
 
 - [Compendium](./docs/GLOSSARY.md): the vocabulary of the compendium itself (Concept, Course, Source Material, provenance)
 
-Each Course adds its own context at `sources/<course>/GLOSSARY.md` when its first run creates it.
+Each Course adds its own context at `compendium/sources/<course>/GLOSSARY.md` when its first run creates it.
 
 ## Relationships
 
@@ -13,3 +13,5 @@ Each Course adds its own context at `sources/<course>/GLOSSARY.md` when its firs
 ## Notes
 
 - An ML or AI term taught by several Courses is owned by the first Course that taught it; later Courses reference it through a relationship here and never define it again.
+- When two Courses introduce the same new term in one run, the owner is the Course whose Source Material containing the term changed earliest, unless the owner of the compendium picks otherwise.
+- A Course Glossary lists only the terms its Course owns; terms it shares appear only as relationships here.

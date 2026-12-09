@@ -9,7 +9,7 @@ One idea from ML, AI or their supporting math, and the single entry that explain
 _Avoid_: Term, topic, note, entry
 
 **Example**:
-A Jupyter notebook that works through a Concept with code, linked from that Concept's entry.
+A Jupyter notebook that works through one or more Concepts with code, linked from each of those Concepts' entries.
 _Avoid_: Sample, demo
 
 **Derived Example**:
@@ -19,6 +19,10 @@ _Avoid_: Solved exercise, homework example
 **Use Case**:
 A real-world situation where a Concept is applied, kept inside that Concept's entry.
 _Avoid_: Application, scenario
+
+**Discrepancy**:
+A definition of a Concept from one source that differs in meaning, scope or assumptions from the Concept's own definition; it is kept inside that Concept, with its source cited.
+_Avoid_: Conflict, contradiction
 
 ## Provenance
 
@@ -41,6 +45,10 @@ _Avoid_: Bibliography, external reference
 **Graded Material**:
 Source Material that was evaluated, such as assignments and exam questions; it is never published and only feeds Derived Examples.
 _Avoid_: Homework, exams
+
+**Compile Sources**:
+One pass that brings the compendium up to date with the Source Material that changed in one Course or in all of them, ending in the Concepts and Examples the owner approved; or, after its conventions change, restructures that content without reading any Source Material.
+_Avoid_: Compile run, build, sync, import
 
 **Source History**:
 The dated log of Source Material added, updated, renamed or removed within one Course.
