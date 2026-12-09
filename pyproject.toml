@@ -17,6 +17,10 @@ examples = [
     "ipykernel",
     "numpy",
     "matplotlib",
+    "pandas>=3.1.2",
+    "scipy>=1.18.1",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
 ]
 
 [tool.uv]
