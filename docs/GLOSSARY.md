@@ -24,6 +24,10 @@ _Avoid_: Application, scenario
 A definition of a Concept from one source that differs in meaning, scope or assumptions from the Concept's own definition; it is kept inside that Concept, with its source cited.
 _Avoid_: Conflict, contradiction
 
+**QNA**:
+A question the owner asked about the compendium, kept with its condensed conclusion and the clarifications that shaped it, citing the Concepts and Examples it rests on; the owner validates it before it is kept, and it answers the same question when asked again.
+_Avoid_: FAQ, saved answer, chat log
+
 ## Provenance
 
 **Course**:

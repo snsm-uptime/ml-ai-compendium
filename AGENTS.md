@@ -8,7 +8,7 @@ This repo is an agent toolkit layered over [GitHub Spec Kit](https://github.gith
 - `.claude-plugin/plugin.json`: the plugin manifest. Its `name` sets the prefix, so do not rename it casually.
 - `presets/glossary-aware/`: source of the Spec Kit preset. `.specify/presets/glossary-aware/` is the installed copy only; never edit it.
 - `scripts/`: helper scripts shared by several skills, including the Compile Sources scripts; their Python helpers are in `scripts/py/` and run through the root `uv` project (`pyproject.toml`, groups `compile` and `examples`). `tests/`: shell tests, run with `tests/run.sh`.
-- `compendium/`: the Obsidian vault (Concepts, Examples, assets, and each Course's Source Material under `sources/<course>/`). Its content is written by `/compile-sources`.
+- `compendium/`: the Obsidian vault (Concepts, Examples, assets, and each Course's Source Material under `sources/<course>/`, and saved QNAs under `qna/`). Its content is written by `/compile-sources`, except `qna/`, which only `/ask-compendium` writes.
 - `docs/memory/`, `docs/backlog/`, `docs/adr/`, `docs/research/`: memory, backlog items, ADRs, research notes.
 - `docs/agents/issue-tracker.md`: the local tracker used by `wayfinder` (`.scratch/<effort>/`).
 - Never hand-edit `.claude/skills/speckit-*` or `.specify/templates/`. Change Spec Kit only through the preset.
@@ -25,6 +25,7 @@ User-invoked only (the developer types the slash command; never call them yourse
 - `claude-handoff`: hand off to a named background Claude session.
 - `retro`: propose improvements to the agent environment.
 - `compile-sources` (project skill at `.claude/skills/compile-sources/`, invoked as `/compile-sources`): bring the vault up to date with changed Source Material, or `--rebuild` it to current conventions.
+- `ask-compendium` (project skill at `.claude/skills/ask-compendium/`, invoked as `/ask-compendium`): answer a question from the vault's Concepts, Examples and QNAs, with citations, and save the owner-validated conclusion as a QNA.
 
 Model-invoked (call them when their description fits):
 
