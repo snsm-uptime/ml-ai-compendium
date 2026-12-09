@@ -2,8 +2,10 @@
 # Sync provider folders with .agents/, the single source of agent configuration.
 # Usage: sync-agents.sh [--check]
 #   Links each .agents/skills/<name>/ as .claude/skills/<name> (relative symlink) and removes
-#   .claude/skills links whose target is gone. A real file or folder in .claude/skills is an
-#   error: move it into .agents/skills first. --check changes nothing and exits 1 when out of sync.
+#   .claude/skills links whose target is gone. A real folder named like an .agents skill is
+#   deleted and replaced by the link (.agents is the source); a real file with that name is an
+#   error. Other .claude/skills entries are left alone. --check changes nothing and exits 1 when
+#   out of sync.
 #   AGENTS_SYNC_ROOT overrides the repository root (for tests).
 set -euo pipefail
 
@@ -32,8 +34,12 @@ for dir in "$src"/*/; do
   want=../../.agents/skills/$name
   if [ -L "$link" ]; then
     [ "$(readlink "$link")" = "$want" ] && continue
+  elif [ -d "$link" ]; then
+    note "replace folder .claude/skills/$name with link -> $want"
+    [ "$check" -eq 1 ] || { rm -rf "$link"; ln -s "$want" "$link"; }
+    continue
   elif [ -e "$link" ]; then
-    echo "sync-agents.sh: $link is not a link; move it into .agents/skills" >&2
+    echo "sync-agents.sh: $link is a file, not a link; remove it" >&2
     exit 1
   fi
   note "link .claude/skills/$name -> $want"
