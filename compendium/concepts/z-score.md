@@ -54,10 +54,10 @@ Estandarizar las variables antes de una regresión lineal (media 0, desviación 
 - 2026-12-08: actualizado desde `assets/nb1/410.1-s-Modelos-de-ML.ipynb`.
 - 2026-12-08: actualizado desde `resumen-completo.md`.
 
-[^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=15]]
-[^2]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 16.
-[^3]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=16]]
-[^4]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 56.
+[^1]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=15]]
+[^2]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 16.
+[^3]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=16]]
+[^4]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 56.
 [^5]: [[sources/machine-learning/assets/25 Most Important Mathematical Definitions in Data Science.jpeg]]
 [^6]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 31.
 [^7]: [[sources/machine-learning/resumen-completo#Interpretación de coeficientes]]

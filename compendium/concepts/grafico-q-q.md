@@ -50,8 +50,8 @@ Se usa para comprobar si los residuos de una regresión lineal son aproximadamen
 - 2026-12-08: creado desde `solved-notebook/heights_data.csv`.
 - 2026-12-08: actualizado desde `assets/nb1/410.1-s-Modelos-de-ML.ipynb`.
 
-[^1]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 67.
-[^2]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 68.
-[^3]: [[sources/probabilidad-estadistica/solved-notebook/heights_data.csv]], línea 1.
+[^1]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 67.
+[^2]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 68.
+[^3]: [[sources/probabilidad-estadistica/assets/solved-notebook/heights_data.csv]], línea 1.
 [^4]: ⚠️ Fuente externa (no provista por el dueño): Wikipedia, «Q–Q plot», https://en.wikipedia.org/wiki/Q%E2%80%93Q_plot
 [^5]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 13.

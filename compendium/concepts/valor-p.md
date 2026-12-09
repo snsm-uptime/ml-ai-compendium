@@ -42,8 +42,8 @@ Con frecuencia un valor p menor que 0,05 se considera estadísticamente signific
 
 - 2026-12-08: creado desde `apuntes-probabilidad-y-estadistica.pdf`.
 
-[^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=16]]
-[^2]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=18]]
+[^1]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=16]]
+[^2]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=18]]
 [^3]: ⚠️ Fuente externa (no provista por el dueño): Newcastle University, Academic Skills Kit, «p-value», https://www.mas.ncl.ac.uk/ask/numeracy-maths-statistics/statistics/hypothesis-testing/p-value.html
 [^4]: ⚠️ Fuente externa (no provista por el dueño): National Cancer Institute, NCI Dictionary of Cancer Terms, «p-value», https://www.cancer.gov/publications/dictionaries/cancer-terms/def/p-value
 [^5]: Referencia oficial: Casella, G. y Berger, R. L. (2002). Statistical Inference. Duxbury. Capítulo no indicado.

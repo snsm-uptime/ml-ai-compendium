@@ -56,10 +56,10 @@ Es útil cuando es importante detectar todos los positivos, como en la detecció
 - 2026-12-08: actualizado desde `assets/nb1/410.1-s-Modelos-de-ML.ipynb`.
 - 2026-12-08: actualizado desde `resumen-completo.md`.
 
-[^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=5]]
-[^2]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 33.
-[^3]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=6]]
-[^4]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 39.
+[^1]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=5]]
+[^2]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 33.
+[^3]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=6]]
+[^4]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 39.
 [^5]: ⚠️ Fuente externa (no provista por el dueño): Google, Machine Learning Crash Course, «Classification: Accuracy, recall, precision, and related metrics», https://developers.google.com/machine-learning/crash-course/classification/accuracy
 [^6]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 71.
 [^7]: [[sources/machine-learning/resumen-completo#Curva ROC y AUC]]

@@ -67,8 +67,8 @@ No sirve para relaciones curvas (para ellas se usan correlaciones de rangos como
 - 2026-12-08: actualizado desde `assets/nb3/450-solucion.ipynb`.
 - 2026-12-08: actualizado desde `assets/act4/act4 enunciado.pdf`.
 
-[^1]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 10.
-[^2]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 12.
+[^1]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 10.
+[^2]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 12.
 [^3]: [[sources/machine-learning/assets/400-Modelos-de-Machine-Learning.pdf#page=3]]
 [^4]: ⚠️ Fuente externa (no provista por el dueño): JMP, Statistics Knowledge Portal, «What is correlation?», https://www.jmp.com/en/statistics-knowledge-portal/what-is-correlation
 [^5]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 17.

@@ -44,7 +44,7 @@ Se usa para evaluar un nuevo diseño de página de aterrizaje por su tasa de cli
 
 - 2026-12-08: creado desde `apuntes-probabilidad-y-estadistica.pdf`.
 
-[^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=16]]
-[^2]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=17]]
-[^3]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=18]]
+[^1]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=16]]
+[^2]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=17]]
+[^3]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=18]]
 [^4]: ⚠️ Fuente externa (no provista por el dueño): Microsoft Learn, «What is A/B testing?», https://learn.microsoft.com/en-us/training/modules/implement-test-progressive-exposure-deployment/2-what-ab-testing

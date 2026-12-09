@@ -64,8 +64,8 @@ En árboles de decisión la entropía es otra medida de impureza (criterion='ent
 - 2026-12-08: actualizado desde `assets/400-Modelos-de-Machine-Learning.pdf`.
 - 2026-12-08: actualizado desde `assets/Ejemplo-Arbol-Decision.ipynb`.
 
-[^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=15]]
-[^2]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 17.
+[^1]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=15]]
+[^2]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 17.
 [^3]: [[sources/machine-learning/assets/25 Most Important Mathematical Definitions in Data Science.jpeg]]
 [^4]: [[sources/machine-learning/assets/nb2/410.2-s-Modelos-de-ML.ipynb]], celda 18.
 [^5]: [[sources/machine-learning/resumen-completo#Entropía y ganancia de información]]

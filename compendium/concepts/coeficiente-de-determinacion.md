@@ -57,8 +57,8 @@ Un R² de entrenamiento elevado no garantiza que el modelo generalice: hay que v
 - 2026-12-08: actualizado desde `assets/25 Most Important Mathematical Definitions in Data Science.jpeg`.
 - 2026-12-08: actualizado desde `resumen-completo.md`.
 
-[^1]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 5.
-[^2]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=3]]
+[^1]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 5.
+[^2]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=3]]
 [^3]: ⚠️ Fuente externa (no provista por el dueño): Wikipedia, «Coefficient of determination», https://en.wikipedia.org/wiki/Coefficient_of_determination
 [^4]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 14.
 [^5]: [[sources/machine-learning/assets/25 Most Important Mathematical Definitions in Data Science.jpeg]]

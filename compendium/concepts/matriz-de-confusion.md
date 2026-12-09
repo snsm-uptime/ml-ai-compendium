@@ -60,10 +60,10 @@ En clasificación multiclase se obtiene con `confusion_matrix` y se acompaña de
 - 2026-12-08: actualizado desde `assets/nb2/410.2-s-Modelos-de-ML.ipynb`.
 - 2026-12-08: actualizado desde `assets/nb3/450-solucion.ipynb`.
 
-[^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=6]]
-[^2]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 31.
-[^3]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=5]]
-[^4]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=7]]
+[^1]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=6]]
+[^2]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 31.
+[^3]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=5]]
+[^4]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=7]]
 [^5]: ⚠️ Fuente externa (no provista por el dueño): Wikipedia, «Confusion matrix», https://en.wikipedia.org/wiki/Confusion_matrix
 [^6]: ⚠️ Fuente externa (no provista por el dueño): scikit-learn developers, «sklearn.metrics.confusion_matrix», https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html
 [^7]: [[sources/machine-learning/assets/nb2/410.2-s-Modelos-de-ML.ipynb]], celda 55.

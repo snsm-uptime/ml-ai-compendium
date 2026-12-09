@@ -48,8 +48,8 @@ La varianza calculada sobre una muestra se usa como estimación de la varianza d
 - 2026-12-08: creado desde `apuntes-probabilidad-y-estadistica.pdf`.
 - 2026-12-08: creado desde `solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb`.
 
-[^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=4]]
-[^2]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 7.
-[^3]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 9.
+[^1]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=4]]
+[^2]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 7.
+[^3]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 9.
 [^4]: ⚠️ Fuente externa (no provista por el dueño): Wikipedia, «Variance», https://en.wikipedia.org/wiki/Variance
 [^5]: Referencia oficial: Wasserman, L. (2013). All of Statistics: A Concise Course in Statistical Inference. Springer. Capítulo no indicado.

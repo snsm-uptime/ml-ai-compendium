@@ -38,6 +38,6 @@ Si A y B son mutuamente excluyentes (A ∩ B = ∅), se reduce a P(A ∪ B) = P(
 - 2026-12-08: creado desde `apuntes-probabilidad-y-estadistica.pdf`.
 - 2026-12-08: creado desde `solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb`.
 
-[^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=4]]
-[^2]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 22.
+[^1]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=4]]
+[^2]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 22.
 [^3]: ⚠️ Fuente externa (no provista por el dueño): Northwestern University, Holmgren Lab, «Sum rule», https://groups.molbiosci.northwestern.edu/holmgren/Glossary/Definitions/Def-S/sum_rule.html

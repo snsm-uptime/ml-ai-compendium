@@ -46,7 +46,7 @@ Se rechaza H₀ cuando el valor p es inferior a un umbral como 0,05.[^1][^2]
 
 - 2026-12-08: creado desde `apuntes-probabilidad-y-estadistica.pdf`.
 
-[^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=16]]
-[^2]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=18]]
+[^1]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=16]]
+[^2]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=18]]
 [^3]: ⚠️ Fuente externa (no provista por el dueño): Newcastle University, Academic Skills Kit, «Introduction to Hypothesis Testing», https://www.mas.ncl.ac.uk/ask/numeracy-maths-statistics/business/hypothesis-tests/introduction-to-hypothesis-testing.html
 [^4]: Referencia oficial: Casella, G. y Berger, R. L. (2002). Statistical Inference. Duxbury. Capítulo no indicado.

@@ -61,8 +61,8 @@ En clasificación multiclase se complementa con la matriz de confusión y la val
 - 2026-12-08: actualizado desde `assets/nb2/410.2-s-Modelos-de-ML.ipynb`.
 - 2026-12-08: actualizado desde `assets/nb3/450-solucion.ipynb`.
 
-[^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=5]]
-[^2]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 32.
+[^1]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=5]]
+[^2]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 32.
 [^3]: ⚠️ Fuente externa (no provista por el dueño): Google, Machine Learning Crash Course, «Classification: Accuracy, recall, precision, and related metrics», https://developers.google.com/machine-learning/crash-course/classification/accuracy
 [^4]: [[sources/machine-learning/assets/nb2/410.2-s-Modelos-de-ML.ipynb]], celda 55.
 [^5]: [[sources/machine-learning/assets/nb3/450-solucion.ipynb]], celda 17.

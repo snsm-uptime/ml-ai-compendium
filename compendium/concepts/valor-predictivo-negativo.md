@@ -44,6 +44,6 @@ Es una de las cuatro métricas básicas de las pruebas diagnósticas, junto con 
 - 2026-12-08: creado desde `apuntes-probabilidad-y-estadistica.pdf`.
 - 2026-12-08: creado desde `solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb`.
 
-[^1]: [[sources/probabilidad-estadistica/apuntes-probabilidad-y-estadistica.pdf#page=6]]
-[^2]: [[sources/probabilidad-estadistica/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 35.
+[^1]: [[sources/probabilidad-estadistica/assets/apuntes-probabilidad-y-estadistica.pdf#page=6]]
+[^2]: [[sources/probabilidad-estadistica/assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb]], celda 35.
 [^3]: ⚠️ Fuente externa (no provista por el dueño): Radiopaedia, «Negative predictive value», https://radiopaedia.org/articles/negative-predictive-value
