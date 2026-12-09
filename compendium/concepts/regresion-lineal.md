@@ -1,11 +1,11 @@
 ---
 aliases: [linear regression]
-courses: [machine-learning]
+courses: [machine-learning, big-data-science]
 tags: [aprendizaje-supervisado]
 dependencies: [funcion-de-coste]
-links: [minimos-cuadrados-ordinarios, descenso-de-gradiente, error-cuadratico-medio, coeficiente-de-determinacion, regresion-lineal-multiple, multicolinealidad, regularizacion, heterocedasticidad, grafico-q-q, escalado-de-variables]
+links: [minimos-cuadrados-ordinarios, descenso-de-gradiente, error-cuadratico-medio, coeficiente-de-determinacion, regresion-lineal-multiple, multicolinealidad, regularizacion, heterocedasticidad, grafico-q-q, escalado-de-variables, regresion]
 created: 2026-12-08T21:13-06:00
-updated: 2026-12-08T21:13-06:00
+updated: 2026-12-09T00:37-06:00
 ---
 
 # Regresión lineal
@@ -13,7 +13,7 @@ updated: 2026-12-08T21:13-06:00
 > Modelo que predice una variable numérica como combinación lineal de las variables predictoras.
 
 > [!abstract] Definición
-> La regresión lineal modela la relación entre una variable objetivo y y una o más variables predictoras x mediante una función lineal; entrenarla es encontrar los coeficientes que minimizan la suma de los cuadrados de los residuos.[^1][^2][^3][^4]
+> La regresión lineal modela la relación entre una variable objetivo y y una o más variables predictoras x mediante una función lineal; entrenarla es encontrar los coeficientes que minimizan la suma de los cuadrados de los residuos.[^1][^2][^3][^4] Es un modelo de aprendizaje supervisado de regresión que establece una relación lineal entre las características de entrada y la salida.[^19]
 
 ## Intuición
 
@@ -72,6 +72,7 @@ Con multicolinealidad los coeficientes pueden salir grandes y de signo opuesto; 
 - [[concepts/heterocedasticidad]]
 - [[concepts/grafico-q-q]]
 - [[concepts/escalado-de-variables]]
+- [[concepts/regresion]]
 
 ## Historial
 
@@ -80,6 +81,7 @@ Con multicolinealidad los coeficientes pueden salir grandes y de signo opuesto; 
 - 2026-12-08: creado desde `resumen-completo.md`.
 - 2026-12-08: creado desde `assets/25 Most Important Mathematical Definitions in Data Science.jpeg`.
 - 2026-12-08: creado desde `assets/ML Basics - Simple Linear Regression Example 1.png`.
+- 2026-12-09: actualizado desde `assets/Material_Modulo3_Tema1_UNIE_RGM.pdf`.
 
 [^1]: [[sources/machine-learning/resumen-completo#Modelo y función de coste]]
 [^2]: [[sources/machine-learning/assets/400-Modelos-de-Machine-Learning.pdf#page=2]]
@@ -99,3 +101,4 @@ Con multicolinealidad los coeficientes pueden salir grandes y de signo opuesto; 
 [^16]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 8.
 [^17]: [[sources/machine-learning/assets/400-Modelos-de-Machine-Learning.pdf#page=4]]
 [^18]: [[sources/machine-learning/assets/400-Modelos-de-Machine-Learning.pdf#page=5]]
+[^19]: [[sources/big-data-science/assets/Material_Modulo3_Tema1_UNIE_RGM.pdf#page=12]]

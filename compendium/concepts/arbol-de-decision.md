@@ -1,11 +1,11 @@
 ---
 aliases: [decision tree]
-courses: [machine-learning]
+courses: [machine-learning, big-data-science]
 tags: [aprendizaje-supervisado]
 dependencies: [impureza-de-gini, ganancia-de-informacion]
-links: [poda, sobreajuste, bosque-aleatorio, importancia-de-variables, entropia]
+links: [poda, sobreajuste, bosque-aleatorio, importancia-de-variables, entropia, clasificacion]
 created: 2026-12-08T21:13-06:00
-updated: 2026-12-08T21:13-06:00
+updated: 2026-12-09T00:37-06:00
 ---
 
 # Árbol de decisión
@@ -13,7 +13,7 @@ updated: 2026-12-08T21:13-06:00
 > Modelo que reparte las observaciones con una secuencia de preguntas sí/no sobre una variable.
 
 > [!abstract] Definición
-> Los árboles de decisión son estructuras jerárquicas y recursivas que dividen el espacio de características en regiones según la pureza de los datos.[^1][^2][^3] Dividen los datos con preguntas del tipo «¿es xⱼ ≤ t?»: cada nodo interno es una pregunta sobre una variable, cada rama una respuesta y cada hoja una predicción.[^4][^5] Así reparten las observaciones en grupos cada vez más homogéneos.[^6]
+> Los árboles de decisión son estructuras jerárquicas y recursivas que dividen el espacio de características en regiones según la pureza de los datos.[^1][^2][^3] Dividen los datos con preguntas del tipo «¿es xⱼ ≤ t?»: cada nodo interno es una pregunta sobre una variable, cada rama una respuesta y cada hoja una predicción.[^4][^5] Así reparten las observaciones en grupos cada vez más homogéneos.[^6] Es un modelo supervisado que divide los datos en base a características para clasificar instancias.[^30]
 
 ## Intuición
 
@@ -64,6 +64,7 @@ Son buena opción con datos tabulares cuando se quieren explicar fácilmente las
 - [[concepts/bosque-aleatorio]]
 - [[concepts/importancia-de-variables]]
 - [[concepts/entropia]]
+- [[concepts/clasificacion]]
 
 ## Historial
 
@@ -71,6 +72,7 @@ Son buena opción con datos tabulares cuando se quieren explicar fácilmente las
 - 2026-12-08: creado desde `resumen-completo.md`.
 - 2026-12-08: creado desde `assets/nb2/410.2-s-Modelos-de-ML.ipynb`.
 - 2026-12-08: creado desde `assets/Ejemplo-Arbol-Decision.ipynb`.
+- 2026-12-09: actualizado desde `assets/Material_Modulo3_Tema1_UNIE_RGM.pdf`.
 
 [^1]: [[sources/machine-learning/assets/400-Modelos-de-Machine-Learning.pdf#page=5]]
 [^2]: Referencia oficial: Breiman, L., Friedman, J., Stone, C. J. y Olshen, R. A. (1984). Classification and Regression Trees. CRC Press.
@@ -101,3 +103,4 @@ Son buena opción con datos tabulares cuando se quieren explicar fácilmente las
 [^27]: [[sources/machine-learning/assets/nb2/410.2-s-Modelos-de-ML.ipynb]], celda 27.
 [^28]: [[sources/machine-learning/assets/nb2/410.2-s-Modelos-de-ML.ipynb]], celda 28.
 [^29]: [[sources/machine-learning/resumen-completo#5. ¿Los árboles solo clasifican?]]
+[^30]: [[sources/big-data-science/assets/Material_Modulo3_Tema1_UNIE_RGM.pdf#page=12]]

@@ -1,11 +1,11 @@
 ---
 aliases: [random forest]
-courses: [machine-learning]
+courses: [machine-learning, big-data-science]
 tags: [aprendizaje-supervisado]
 dependencies: [arbol-de-decision, bagging]
-links: [error-out-of-bag, importancia-de-variables, gradient-boosting, imputacion, multicolinealidad, escalado-de-variables]
+links: [error-out-of-bag, importancia-de-variables, gradient-boosting, imputacion, multicolinealidad, escalado-de-variables, clasificacion]
 created: 2026-12-08T21:13-06:00
-updated: 2026-12-08T21:13-06:00
+updated: 2026-12-09T00:37-06:00
 ---
 
 # Bosque aleatorio
@@ -13,7 +13,7 @@ updated: 2026-12-08T21:13-06:00
 > Ensamble de árboles de decisión entrenados con muestras y variables aleatorias.
 
 > [!abstract] Definición
-> Un Random Forest es un ensamble de árboles de decisión, cada uno entrenado sobre un subconjunto aleatorio de las observaciones (bagging) y considerando un subconjunto aleatorio de variables en cada nodo.[^1][^2][^3][^4]
+> Un Random Forest es un ensamble de árboles de decisión, cada uno entrenado sobre un subconjunto aleatorio de las observaciones (bagging) y considerando un subconjunto aleatorio de variables en cada nodo.[^1][^2][^3][^4] Es un modelo supervisado que combina árboles de decisión dividiendo los datos según características para clasificar instancias.[^18]
 
 ## Intuición
 
@@ -63,6 +63,7 @@ Tras entrenarlo, los pasos siguientes razonables son ajustar sus hiperparámetro
 - [[concepts/imputacion]]
 - [[concepts/multicolinealidad]]
 - [[concepts/escalado-de-variables]]
+- [[concepts/clasificacion]]
 
 ## Historial
 
@@ -70,6 +71,7 @@ Tras entrenarlo, los pasos siguientes razonables son ajustar sus hiperparámetro
 - 2026-12-08: creado desde `assets/400-Modelos-de-Machine-Learning.pdf`.
 - 2026-12-08: creado desde `resumen-completo.md`.
 - 2026-12-08: creado desde `assets/nb3/450-solucion.ipynb`.
+- 2026-12-09: actualizado desde `assets/Material_Modulo3_Tema1_UNIE_RGM.pdf`.
 
 [^1]: [[sources/machine-learning/assets/nb2/410.2-s-Modelos-de-ML.ipynb]], celda 33.
 [^2]: [[sources/machine-learning/assets/400-Modelos-de-Machine-Learning.pdf#page=6]]
@@ -88,3 +90,4 @@ Tras entrenarlo, los pasos siguientes razonables son ajustar sus hiperparámetro
 [^15]: [[sources/machine-learning/assets/nb2/410.2-s-Modelos-de-ML.ipynb]], celda 47.
 [^16]: [[sources/machine-learning/assets/nb2/410.2-s-Modelos-de-ML.ipynb]], celda 54.
 [^17]: [[sources/machine-learning/assets/nb3/450-solucion.ipynb]], celda 26.
+[^18]: [[sources/big-data-science/assets/Material_Modulo3_Tema1_UNIE_RGM.pdf#page=12]]

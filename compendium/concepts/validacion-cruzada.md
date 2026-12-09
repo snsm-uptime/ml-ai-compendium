@@ -1,11 +1,11 @@
 ---
 aliases: [cross-validation]
-courses: [machine-learning]
+courses: [machine-learning, big-data-science]
 tags: [evaluacion-de-modelos]
 dependencies: [division-entrenamiento-prueba]
 links: [curva-de-aprendizaje, coeficiente-de-determinacion, desbalance-de-clases, bosque-aleatorio, regresion-logistica]
 created: 2026-12-08T21:13-06:00
-updated: 2026-12-08T21:13-06:00
+updated: 2026-12-09T00:37-06:00
 ---
 
 # Validación cruzada
@@ -24,6 +24,8 @@ Con un conjunto de prueba pequeño una sola partición engaña: la validación c
 ## Formalización
 
 En k-fold se divide el dataset en k pliegues, se entrena con k − 1 y se evalúa con el restante, y CV_k = (1/k) Σᵢ mᵢ.[^1][^4]
+
+En la validación cruzada k-fold el conjunto de datos se divide en k subconjuntos (folds); el modelo se entrena k veces usando k − 1 folds como entrenamiento y el fold restante como validación, promediando los resultados.[^11]
 
 ## Notación
 
@@ -57,6 +59,7 @@ En k-fold se divide el dataset en k pliegues, se entrena con k − 1 y se evalú
 - 2026-12-08: creado desde `assets/nb1/410.1-s-Modelos-de-ML.ipynb`.
 - 2026-12-08: creado desde `assets/nb3/450-solucion.ipynb`.
 - 2026-12-08: creado desde `resumen-completo.md`.
+- 2026-12-09: actualizado desde `assets/Material_Modulo3_Tema1_UNIE_RGM.pdf`.
 
 [^1]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 35.
 [^2]: [[sources/machine-learning/assets/nb3/450-solucion.ipynb]], celda 20.
@@ -68,3 +71,4 @@ En k-fold se divide el dataset en k pliegues, se entrena con k − 1 y se evalú
 [^8]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 37.
 [^9]: [[sources/machine-learning/assets/nb3/450-solucion.ipynb]], celda 24.
 [^10]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 38.
+[^11]: [[sources/big-data-science/assets/Material_Modulo3_Tema1_UNIE_RGM.pdf#page=11]]

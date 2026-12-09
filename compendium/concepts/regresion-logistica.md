@@ -1,11 +1,11 @@
 ---
 aliases: [logistic regression]
-courses: [machine-learning]
+courses: [machine-learning, big-data-science]
 tags: [aprendizaje-supervisado]
 dependencies: [funcion-sigmoide, entropia-cruzada, descenso-de-gradiente]
-links: [umbral-de-decision, frontera-de-decision, perdida-logistica, regularizacion-l2, escalado-de-variables, modelo-de-referencia, bosque-aleatorio]
+links: [umbral-de-decision, frontera-de-decision, perdida-logistica, regularizacion-l2, escalado-de-variables, modelo-de-referencia, bosque-aleatorio, clasificacion]
 created: 2026-12-08T21:13-06:00
-updated: 2026-12-08T21:13-06:00
+updated: 2026-12-09T00:37-06:00
 ---
 
 # Regresión logística
@@ -13,7 +13,7 @@ updated: 2026-12-08T21:13-06:00
 > Clasificador binario que pasa una puntuación lineal por la sigmoide para obtener una probabilidad.
 
 > [!abstract] Definición
-> La regresión logística estima la probabilidad p(x) de que una observación pertenezca a la clase positiva convirtiendo una puntuación lineal z con la función sigmoide.[^1][^2][^3][^11]
+> La regresión logística estima la probabilidad p(x) de que una observación pertenezca a la clase positiva convirtiendo una puntuación lineal z con la función sigmoide.[^1][^2][^3][^11] Es un modelo supervisado utilizado para problemas de clasificación binaria que estima la probabilidad de que una instancia pertenezca a una clase.[^16]
 
 ## Intuición
 
@@ -57,6 +57,7 @@ Los gradientes son ∇wL = Xᵀ(p − y)/n y ∂L/∂b = media(p − y).[^8][^9]
 - [[concepts/escalado-de-variables]]
 - [[concepts/modelo-de-referencia]]
 - [[concepts/bosque-aleatorio]]
+- [[concepts/clasificacion]]
 
 ## Historial
 
@@ -66,6 +67,7 @@ Los gradientes son ∇wL = Xᵀ(p − y)/n y ∂L/∂b = media(p − y).[^8][^9]
 - 2026-12-08: creado desde `assets/nb3/450-solucion.ipynb`.
 - 2026-12-08: creado desde `assets/how-to-choose-your-regression-model.png`.
 - 2026-12-08: creado desde `resumen-completo.md`.
+- 2026-12-09: actualizado desde `assets/Material_Modulo3_Tema1_UNIE_RGM.pdf`.
 
 [^1]: [[sources/machine-learning/resumen-completo#Sigmoide y probabilidad]]
 [^2]: [[sources/machine-learning/assets/400-Modelos-de-Machine-Learning.pdf#page=2]]
@@ -82,3 +84,4 @@ Los gradientes son ∇wL = Xᵀ(p − y)/n y ∂L/∂b = media(p − y).[^8][^9]
 [^13]: [[sources/machine-learning/assets/how-to-choose-your-regression-model.png]]
 [^14]: [[sources/machine-learning/assets/Ejemplo-Regresion-Logistica.ipynb]], celda 40.
 [^15]: [[sources/machine-learning/assets/Ejemplo-Regresion-Logistica.ipynb]], celda 41.
+[^16]: [[sources/big-data-science/assets/Material_Modulo3_Tema1_UNIE_RGM.pdf#page=12]]

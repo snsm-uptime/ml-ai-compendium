@@ -1,11 +1,11 @@
 ---
 aliases: [support vector machine (SVM)]
-courses: [machine-learning]
+courses: [machine-learning, big-data-science]
 tags: [aprendizaje-supervisado]
 dependencies: [frontera-de-decision]
-links: [truco-del-kernel, vector-de-soporte, margen-blando, kernel-rbf, escalado-de-variables, sobreajuste]
+links: [truco-del-kernel, vector-de-soporte, margen-blando, kernel-rbf, escalado-de-variables, sobreajuste, clasificacion]
 created: 2026-12-08T21:13-06:00
-updated: 2026-12-08T21:13-06:00
+updated: 2026-12-09T00:37-06:00
 ---
 
 # Máquina de soporte vectorial
@@ -13,7 +13,7 @@ updated: 2026-12-08T21:13-06:00
 > Clasificador que separa las clases con el hiperplano de mayor margen.
 
 > [!abstract] Definición
-> Las máquinas de soporte vectorial son un conjunto de algoritmos de aprendizaje supervisado para clasificación y regresión, especialmente conocidos en clasificación binaria.[^1][^2]
+> Las máquinas de soporte vectorial son un conjunto de algoritmos de aprendizaje supervisado para clasificación y regresión, especialmente conocidos en clasificación binaria.[^1][^2] Es un algoritmo de clasificación supervisada que busca el hiperplano óptimo que mejor separa las clases en un espacio multidimensional.[^13]
 
 ## Intuición
 
@@ -58,6 +58,7 @@ Clases con separación aproximadamente lineal o, con kernel, fronteras curvas en
 - [[concepts/frontera-de-decision]]
 - [[concepts/escalado-de-variables]]
 - [[concepts/sobreajuste]]
+- [[concepts/clasificacion]]
 
 ## Historial
 
@@ -65,6 +66,7 @@ Clases con separación aproximadamente lineal o, con kernel, fronteras curvas en
 - 2026-12-08: creado desde `assets/nb2/410.2-s-Modelos-de-ML.ipynb`.
 - 2026-12-08: creado desde `resumen-completo.md`.
 - 2026-12-08: creado desde `assets/25 Most Important Mathematical Definitions in Data Science.jpeg`.
+- 2026-12-09: actualizado desde `assets/Material_Modulo3_Tema1_UNIE_RGM.pdf`.
 
 [^1]: [[sources/machine-learning/assets/400-Modelos-de-Machine-Learning.pdf#page=8]]
 [^2]: [[sources/machine-learning/assets/nb2/410.2-s-Modelos-de-ML.ipynb]], celda 62.
@@ -78,3 +80,4 @@ Clases con separación aproximadamente lineal o, con kernel, fronteras curvas en
 [^10]: [[sources/machine-learning/assets/nb2/410.2-s-Modelos-de-ML.ipynb]], celda 67.
 [^11]: [[sources/machine-learning/assets/nb2/410.2-s-Modelos-de-ML.ipynb]], celda 68.
 [^12]: [[sources/machine-learning/assets/nb2/410.2-s-Modelos-de-ML.ipynb]], celda 80.
+[^13]: [[sources/big-data-science/assets/Material_Modulo3_Tema1_UNIE_RGM.pdf#page=12]]
