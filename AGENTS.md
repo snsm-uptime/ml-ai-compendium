@@ -11,9 +11,11 @@ This repo is an agent toolkit layered over [GitHub Spec Kit](https://github.gith
 - `compendium/`: the Obsidian vault (Concepts, Examples, assets, and each Course's Source Material under `sources/<course>/`, and saved QNAs under `qna/`). Its content is written by `/compile-sources`, except `qna/`, which only `/ask-compendium` writes.
 - `docs/memory/`, `docs/backlog/`, `docs/adr/`, `docs/research/`: memory, backlog items, ADRs, research notes.
 - `docs/agents/issue-tracker.md`: the local tracker used by `wayfinder` (`.scratch/<effort>/`).
-- Never hand-edit `.claude/skills/speckit-*` or `.specify/templates/`. Change Spec Kit only through the preset.
+- `.agents/`: the single source of project agent configuration: project skills in `.agents/skills/<name>/`, hook scripts in `.agents/hooks/`, and Antigravity's `hooks.json`. Edit here, never under `.claude/`.
+- `.claude/`: Claude Code's view only. `.claude/skills/<name>` are relative symlinks into `.agents/skills/`, made by `scripts/sync-agents.sh`; `.claude/settings.json` registers hooks from `.agents/hooks/`. After adding, removing or renaming a project skill, run `scripts/sync-agents.sh` and `git add -f .claude/skills` (a global gitignore may ignore `.claude/`); `tests/run.sh` fails while they are out of sync.
+- Never hand-edit `.agents/skills/speckit-*` or `.specify/templates/`. Change Spec Kit only through the preset.
 
-The plugin picks up added, removed or renamed skills with no link step. `scripts/link-skills.sh` only maintains the git guard hook link and removes legacy `.claude/skills` links.
+The plugin picks up added, removed or renamed skills with no link step.
 
 ## 2. Skills and invocation
 
@@ -24,8 +26,8 @@ User-invoked only (the developer types the slash command; never call them yourse
 - `handoff`: write a handoff note for another session.
 - `claude-handoff`: hand off to a named background Claude session.
 - `retro`: propose improvements to the agent environment.
-- `compile-sources` (project skill at `.claude/skills/compile-sources/`, invoked as `/compile-sources`): bring the vault up to date with changed Source Material, or `--rebuild` it to current conventions.
-- `ask-compendium` (project skill at `.claude/skills/ask-compendium/`, invoked as `/ask-compendium`): answer a question from the vault's Concepts, Examples and QNAs, with citations, and save the owner-validated conclusion as a QNA.
+- `compile-sources` (project skill at `.agents/skills/compile-sources/`, invoked as `/compile-sources`): bring the vault up to date with changed Source Material, or `--rebuild` it to current conventions.
+- `ask-compendium` (project skill at `.agents/skills/ask-compendium/`, invoked as `/ask-compendium`): answer a question from the vault's Concepts, Examples and QNAs, with citations, and save the owner-validated conclusion as a QNA.
 
 Model-invoked (call them when their description fits):
 
@@ -72,20 +74,20 @@ When `domain-modeling` writes an ADR:
 
 ## 6. Spec Kit preset
 
-Spec Kit `v1.4.4` is pinned (see `README.md`). The `glossary-aware` preset wraps specify and clarify and appends to plan, tasks and implement. Installing it copies composed commands into `.claude/skills/speckit-*`, so edits to `presets/glossary-aware/` do nothing until reinstalled:
+Spec Kit `v1.4.4` is pinned (see `README.md`). The `glossary-aware` preset wraps specify and clarify and appends to plan, tasks and implement. Spec Kit runs the `agy` integration: installing the preset copies composed commands into `.agents/skills/speckit-*` (Claude Code sees them through the `.claude/skills` links), so edits to `presets/glossary-aware/` do nothing until reinstalled:
 
 ```bash
 specify preset update glossary-aware --dev ./presets/glossary-aware --priority 10
 specify preset resolve speckit.specify   # chain must include glossary-aware
-grep -L "GLOSSARY-MAP.md" .claude/skills/speckit-{specify,clarify,plan,tasks,implement}/SKILL.md   # must print nothing
+grep -L "GLOSSARY-MAP.md" .agents/skills/speckit-{specify,clarify,plan,tasks,implement}/SKILL.md   # must print nothing
 git add -A && git commit
 ```
 
-After any Spec Kit upgrade: commit first, run `specify integration upgrade claude --force` (the preset-composed skills count as modified, so it refuses without `--force`), then the four lines above, and check `git status --porcelain` is empty and `ls -l .claude/skills | grep -c -- '->'` is 0.
+After any Spec Kit upgrade: commit first, run `specify integration upgrade agy --force` (the preset-composed skills count as modified, so it refuses without `--force`), then the four lines above, and check `git status --porcelain` is empty and `scripts/sync-agents.sh --check` passes. Never install Spec Kit's `claude` integration: it would write through the links into `.agents/skills`.
 
 ## 7. Git
 
-- The guard hook (`.claude/hooks/block-dangerous-git.sh`, registered in `.claude/settings.json`) blocks pushes to `main`, `reset --hard`, `clean -f`, `branch -D`, `checkout .` and `restore .`. Do not try to work around it; ask the developer.
+- The guard hook (`.agents/hooks/block-dangerous-git.sh`, registered in `.claude/settings.json` and `.agents/hooks.json`) blocks pushes to `main`, `reset --hard`, `clean -f`, `branch -D`, `checkout .` and `restore .`. Do not try to work around it; ask the developer.
 - Work on a feature branch. Never publish anything outside the repo (push, PR, issue, message) without the developer asking for it.
 
 ## 8. Credits

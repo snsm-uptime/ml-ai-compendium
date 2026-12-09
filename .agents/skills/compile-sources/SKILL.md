@@ -33,7 +33,7 @@ Keep the run cache path as `<cache>` and track the step with `scripts/run-cache.
 4. **Preflight.** `scripts/compile-preflight.sh <courses…>`. Exit 3 → print its output and stop, keeping the cache. Step `preflight`.
 5. **Extract.** For each `added`, `updated` and `renamed` file in `state.json.diff` not already extracted: `scripts/extract.sh compendium/sources/<course>/<path> <cache>/extract/<course> --course-root compendium/sources/<course>`. A file whose extraction fails with `unsupported extension` goes to the report under `Sin extraer`; any other failure stops the run. Step `extract`.
 6. **Batches.** `scripts/reading-batches.sh <course> <cache>` per Course. Record every `section` batch with `no_outline: true` for the report under `Sin esquema (rangos fijos)`.
-7. **Read.** One reader subagent per batch, all in parallel: prompt = `.claude/skills/compile-sources/reader.md` plus `<cache>`, `<course>` and the batch id. Each writes `<cache>/proposals/<course>/<batch>.json`; check every file parses with `jq`. Step `read`.
+7. **Read.** One reader subagent per batch, all in parallel: prompt = `.agents/skills/compile-sources/reader.md` plus `<cache>`, `<course>` and the batch id. Each writes `<cache>/proposals/<course>/<batch>.json`; check every file parses with `jq`. Step `read`.
 8. **Merge.** `scripts/candidates-group.sh <cache> <course>` per Course. For a Course with more than one batch, one merger subagent (`merger.md`, given `<cache>` and `<course>`); for a single-batch Course copy `<course>.grouped.json` to `<course>.merged.json`. Step `merge`.
 9. **Plan.** Build `<cache>/plan.json` as [rounds.md](rounds.md) says. Step `plan`.
 10. **Ask.** Run the question rounds of [rounds.md](rounds.md), saving each answer as it arrives.
