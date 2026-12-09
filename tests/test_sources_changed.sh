@@ -50,3 +50,32 @@ test_writes_nothing() {
   changed a >/dev/null
   assert_eq "$(vault_hash)" "$h" "sources-changed.sh wrote to the vault"
 }
+
+test_csv_index_is_not_listed_as_source_material() {
+  vault_new; course_new demo
+  mkfile demo a.md 1 "2026-01-01 00:00:00"
+  sync_course demo
+  assert_eq "$(changed)" ""
+  assert_eq "$("$REPO_ROOT/scripts/sources-diff.sh" demo)" ""
+}
+
+test_nested_index_csv_is_source_material() {
+  vault_new; course_new demo
+  mkfile demo a.md 1 "2026-01-01 00:00:00"
+  sync_course demo
+  mkfile demo sub/index.csv 2 "2026-01-02 00:00:00"
+  assert_eq "$(changed)" demo
+  assert_eq "$("$REPO_ROOT/scripts/sources-diff.sh" demo)" '- added `sub/index.csv`'
+}
+
+test_unconverted_course_is_not_changed() {
+  vault_new; course_new demo
+  mkfile demo a.md 1 "2026-01-01 00:00:00"
+  mkfile demo 'b c.pdf' 2 "2026-01-02 00:00:00"
+  sync_course demo
+  printf '%s\n' '# Source Index: demo' '' '| Path | Extension | Size | Last change |' '|---|---|---|---|' \
+    '| `a.md` | md | 1 | 2026-01-01T00:00:00 |' '| `b c.pdf` | pdf | 2 | 2026-01-02T00:00:00 |' \
+    >"$COMPENDIUM_DIR/sources/demo/index.md"
+  rm "$COMPENDIUM_DIR/sources/demo/index.csv"
+  assert_eq "$(changed)" ""
+}

@@ -10,9 +10,12 @@ The vault root defaults to `compendium/` and can be overridden with `COMPENDIUM_
 
 - Prints the name of each changed Course, one per line, sorted. Prints nothing when no Course changed.
 - With `<course>`, checks only that Course. An invalid path exits with code 2.
+- Reads each Source Index from `index.csv`, or from the legacy `index.md` while a Course is unconverted.
 - Writes nothing.
 
 ## `sources-diff.sh <course>`
+
+- Reads the Source Index from `index.csv`, or from the legacy `index.md` while the Course is unconverted.
 
 - Prints the Changes in Source History bullet format, in the order removed, renamed, updated, added:
 
@@ -30,8 +33,8 @@ The vault root defaults to `compendium/` and can be overridden with `COMPENDIUM_
 
 - `<run-time>` is `YYYY-MM-DDTHH:MM-06:00`.
 - When the diff is empty, it touches nothing and exits with 0.
-- Otherwise it creates `history.md` with `# Source History: <course>` if the file is missing, appends a blank line, `## <run-time>` and the diff bullets, then rewrites `index.md`.
-- `--index-only` always rewrites `index.md` from the file system, even when the diff is empty, and never touches history. A rebuild uses it when the Source Index format changed.
+- Otherwise it creates `history.md` with `# Source History: <course>` if the file is missing, appends a blank line, `## <run-time>` and the diff bullets, then rewrites `index.csv` and removes a legacy `index.md`.
+- `--index-only` always rewrites `index.csv` from the file system, even when the diff is empty, removes a legacy `index.md`, and never touches history. An `index.csv` whose content would not change is left as it is. A rebuild uses it when the Source Index format changed.
 
 ## `compile-preflight.sh <course>…` / `compile-preflight.sh --examples`
 

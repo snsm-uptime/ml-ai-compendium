@@ -59,6 +59,8 @@ else
 fi
 
 # list_files <course>: path<TAB>extension<TAB>size<TAB>last_change, sorted by path.
+# Skips, at the Course's top level only, GLOSSARY.md, history.md, the Source Index
+# (index.csv, and index.md as its legacy name) and rejected.md.
 list_files() {
   local dir="$SOURCES/$1" p rel
   (
@@ -66,7 +68,7 @@ list_files() {
     while IFS= read -r -d '' p; do
       rel=${p#./}
       case $rel in
-        GLOSSARY.md | history.md | index.md | rejected.md) continue ;;
+        GLOSSARY.md | history.md | index.csv | index.md | rejected.md) continue ;;
       esac
       printf '%s\t%s\n' "$rel" "$(_file_meta "$p")"
     done < <(find . -mindepth 1 \( -name '.*' -prune \) -o -type f ! -name '~$*' -print0)
@@ -76,11 +78,43 @@ list_files() {
     LC_ALL=C sort -t$'\t' -k1,1
 }
 
-# read_index <course>: the index.md table in the list_files format. Columns are
-# found by header name. Prints nothing when there is no index.md.
+# read_index <course>: the Source Index in the list_files format. Reads index.csv;
+# without it, reads the legacy index.md; without either, prints nothing. Exits 1,
+# naming the file, on a bad header or row.
 read_index() {
-  local index="$SOURCES/$1/index.md"
-  [ -f "$index" ] || return 0
+  local dir="$SOURCES/$1"
+  if [ -f "$dir/index.csv" ]; then
+    _read_index_csv "$dir/index.csv"
+  elif [ -f "$dir/index.md" ]; then
+    _read_index_md "$dir/index.md"
+  fi
+}
+
+# _read_index_csv <file>: header path,extension,size,last_change. Only the path may
+# be quoted, so the last three comma-separated fields are always extension, size
+# and last_change, and the rest is the path. Portable awk: no gawk FPAT.
+_read_index_csv() {
+  awk -F, -v OFS='\t' "$_ext_awk"'
+    function fail(msg) { print "index.csv " msg ": " FILENAME > "/dev/stderr"; bad = 1; exit 1 }
+    NR == 1 { if ($0 != "path,extension,size,last_change") fail("has an unexpected header"); next }
+    NF < 4 || $(NF - 1) !~ /^[0-9]+$/ { fail("has a bad row at line " NR) }
+    {
+      path = $1
+      for (i = 2; i <= NF - 3; i++) path = path "," $i
+      if (substr(path, 1, 1) == "\"") {
+        if (length(path) < 2 || substr(path, length(path)) != "\"") fail("has a bad row at line " NR)
+        path = substr(path, 2, length(path) - 2)
+        gsub(/""/, "\"", path)
+      }
+      print path, ext(path), $(NF - 1), $NF
+    }
+    END { if (bad) exit 1; if (NR == 0) fail("has no header") }' "$1" | LC_ALL=C sort -t$'\t' -k1,1
+  return "${PIPESTATUS[0]}"
+}
+
+# _read_index_md <file>: the legacy Markdown Source Index table. Columns are found
+# by header name. Read only while a Course has no index.csv.
+_read_index_md() {
   awk -F'|' -v OFS='\t' "$_ext_awk"'
     function trim(s) { gsub(/^[ \t`]+|[ \t`]+$/, "", s); return s }
     !hdr && /^\|/ {
@@ -90,7 +124,7 @@ read_index() {
     }
     hdr && /^\|[ \t]*:?-/ { next }
     hdr && /^\|/ { path = trim($p); print path, ext(path), trim($s), trim($t) }
-    END { if (bad) exit 1 }' "$index" | LC_ALL=C sort -t$'\t' -k1,1
+    END { if (bad) exit 1 }' "$1" | LC_ALL=C sort -t$'\t' -k1,1
   return "${PIPESTATUS[0]}"
 }
 

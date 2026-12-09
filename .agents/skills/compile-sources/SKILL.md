@@ -16,7 +16,7 @@ disable-model-invocation: true
 Hard rules for every run:
 
 - The run writes to the vault only after the owner answers the last plan question.
-- `index.md` and `history.md` change only through `scripts/sources-sync.sh`, and sync is each Course's last step.
+- `index.csv` and `history.md` change only through `scripts/sources-sync.sh`, and sync is each Course's last step.
 - Course Glossaries and `GLOSSARY-MAP.md` change only through `harness:domain-modeling`.
 - The run never commits; the owner reviews `git status` and commits.
 - Every subagent is a general-purpose Agent started with a fresh context and given paths only.
@@ -73,10 +73,10 @@ A rebuild restructures existing content to current conventions without reading S
    - Concepts whose `courses` holds the Course: `scripts/concept-check.sh`;
    - Examples linked from those Concepts: cell structure per the contract, checked with `jq` (title cell, imports-and-seed cell, Resumen last, `execution_count` all null, no `metadata.kernelspec`);
    - the Course Glossary against the contract glossary format;
-   - `index.md` whose header is not `| Path | Extension | Size | Last change |` under `# Source Index: <course>`.
+   - a Course with `index.md`, or an `index.csv` whose first line is not `path,extension,size,last_change`.
    Step `check`.
 3. **Confirm.** Show the convention that changed and the file counts per Course, then one single-select question: `Reconstruir N archivos` (Recomendado) / `Cancelar`. Cancelar → stop with no writes and delete the cache. Step `plan`.
-4. **Index.** When the Source Index format changed: `scripts/sources-sync.sh <course> <run-time> --index-only`.
+4. **Index.** When a Source Index is nonconforming: `scripts/sources-sync.sh <course> <run-time> --index-only`.
 5. **Rebuild.** One rebuild writer subagent per Course (`rebuild-writer.md`, given `<cache>`, `<course>`, the convention and its file list). For each rebuilt file in `<cache>/rebuild/`: `scripts/rebuild-compare.sh <original> <rebuilt>` must pass, otherwise keep the original and flag the file. A passing Concept replaces the original. A passing Example goes through `scripts/example-run.sh <cache>/rebuild/examples/<name>.ipynb compendium/examples/<name>.ipynb`, which leaves the original on failure. Step `write`.
 6. **Glossaries.** Pass nonconforming Course Glossaries to `harness:domain-modeling` to restructure in the contract format without changing any entry's wording; check each with `scripts/rebuild-compare.sh`. Step `glossary`.
 7. **Report** (files rebuilt, flags from `rebuild-flags.json`, failed Examples, skipped Courses), then `scripts/run-cache.sh done <cache>`.
