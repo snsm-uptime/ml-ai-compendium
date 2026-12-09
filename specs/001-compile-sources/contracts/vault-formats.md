@@ -99,6 +99,7 @@ updated: 2026-12-08T14:30-06:00
 [^2]: [[sources/<course>/notes.pdf#page=12]]
 [^3]: ⚠️ Fuente externa (no provista por el dueño): <autor, título, URL>
 [^4]: ~~[[sources/<course>/old/notes.pdf#page=3]]~~ (eliminada) #deleted
+[^5]: Referencia oficial: <autor, título, capítulo>
 ```
 
 - Positions: `#page=N` for PDF and ppt (PDF page); `, diapositiva N` for pptx; `, hoja S!A1` for xlsx; `#<heading>` for docx and md; `, celda N` for ipynb; `, línea N` for py and txt.

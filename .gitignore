@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Add below lines to exclude OS settings and caches
+.trash/
+.DS_Store
+
+# Vault: re-include everything the generic patterns above would hide
+!compendium/**
+compendium/sources/*/graded/
+compendium/.obsidian/workspace*.json
+compendium/.obsidian/cache
+compendium/.trash/
+compendium/**/.ipynb_checkpoints/
+compendium/**/__pycache__/
+compendium/**/.DS_Store
