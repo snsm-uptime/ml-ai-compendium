@@ -67,15 +67,3 @@ test_nested_index_csv_is_source_material() {
   assert_eq "$(changed)" demo
   assert_eq "$("$REPO_ROOT/scripts/sources-diff.sh" demo)" '- added `sub/index.csv`'
 }
-
-test_unconverted_course_is_not_changed() {
-  vault_new; course_new demo
-  mkfile demo a.md 1 "2026-01-01 00:00:00"
-  mkfile demo 'b c.pdf' 2 "2026-01-02 00:00:00"
-  sync_course demo
-  printf '%s\n' '# Source Index: demo' '' '| Path | Extension | Size | Last change |' '|---|---|---|---|' \
-    '| `a.md` | md | 1 | 2026-01-01T00:00:00 |' '| `b c.pdf` | pdf | 2 | 2026-01-02T00:00:00 |' \
-    >"$COMPENDIUM_DIR/sources/demo/index.md"
-  rm "$COMPENDIUM_DIR/sources/demo/index.csv"
-  assert_eq "$(changed)" ""
-}

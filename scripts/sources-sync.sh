@@ -2,9 +2,8 @@
 # Sync a Course's Source History and Source Index with its Source Material. Run last.
 # Usage: sources-sync.sh <course> <run-time> [--index-only]
 #   <run-time> is YYYY-MM-DDTHH:MM-06:00. With an empty diff, touches nothing.
-#   Writes the Source Index as index.csv and removes a legacy index.md.
-#   --index-only rewrites index.csv from the file system, removes a legacy index.md,
-#   and never touches history.md. An unchanged index.csv is left as it is.
+#   --index-only rewrites index.csv from the file system and never touches history.md.
+#   An index.csv whose content would not change is left as it is.
 set -euo pipefail
 
 # shellcheck source=scripts/compile-common.sh
@@ -47,7 +46,6 @@ write_index() {
     printf '%s\n' "$csv" >"$tmp"
     mv "$tmp" "$dir/index.csv"
   fi
-  rm -f "$dir/index.md"
 }
 
 if [ "$index_only" -eq 1 ]; then

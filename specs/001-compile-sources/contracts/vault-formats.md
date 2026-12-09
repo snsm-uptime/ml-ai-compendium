@@ -11,7 +11,7 @@ graded/hw1.pdf,pdf,182344,2026-09-14T21:03:11
 slides/01-intro.pptx,pptx,5120332,2026-08-30T10:12:00
 ```
 
-Field rules, quoting and the queries agents use are in [source-index-csv.md](../../002-source-index-csv/contracts/source-index-csv.md). A Course may still hold the legacy Markdown `index.md`; it is read only while the Course has no `index.csv`, and the next sync or rebuild replaces it.
+Field rules, quoting and the queries agents use are in [source-index-csv.md](../../002-source-index-csv/contracts/source-index-csv.md).
 
 ## `sources/<course>/history.md`
 

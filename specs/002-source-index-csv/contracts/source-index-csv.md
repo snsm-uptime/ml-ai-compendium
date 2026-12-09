@@ -1,6 +1,6 @@
 # Contract: Source Index CSV
 
-This contract replaces the `sources/<course>/index.md` section of `specs/001-compile-sources/contracts/vault-formats.md`. That section will point here.
+The `sources/<course>/index.csv` section of `specs/001-compile-sources/contracts/vault-formats.md` points here.
 
 ## File
 
@@ -19,10 +19,10 @@ Field rules are in [data-model.md](../data-model.md#source-index-compendiumsourc
 
 | Function or script | Behavior |
 |---|---|
-| `read_index <course>` (`compile-common.sh`) | Prints `path<TAB>extension<TAB>size<TAB>last_change` sorted by path, the same as `list_files`. Reads `index.csv`; if it is absent, reads the legacy `index.md`; if both are absent, prints nothing. On a bad header or row it writes a message naming the file to stderr and exits 1. |
+| `read_index <course>` (`compile-common.sh`) | Prints `path<TAB>extension<TAB>size<TAB>last_change` sorted by path, the same as `list_files`. Reads `index.csv`; if it is absent, prints nothing. On a bad header or row it writes a message naming the file to stderr and exits 1. |
 | `list_files <course>` | Additionally excludes the top-level `index.csv`. |
-| `sources-sync.sh <course> <run-time>` | Unchanged, except that it writes `index.csv` and removes `index.md`. |
-| `sources-sync.sh … --index-only` | Rewrites `index.csv` from the file system, removes `index.md`, and never touches `history.md`. |
+| `sources-sync.sh <course> <run-time>` | Unchanged, except that it writes `index.csv`. |
+| `sources-sync.sh … --index-only` | Rewrites `index.csv` from the file system and never touches `history.md`. An unchanged `index.csv` is left as it is. |
 | `sources-changed.sh`, `sources-diff.sh` | Output unchanged. They read through `read_index`. |
 
 ## Queries (for agents)
@@ -43,4 +43,4 @@ python3 -c 'import csv,sys; [print(r) for r in csv.DictReader(open(sys.argv[1]))
 
 ## Rebuild check
 
-A Course is nonconforming when it has `index.md`, or when the first line of its `index.csv` is not `path,extension,size,last_change`. The rebuild fixes it with `sources-sync.sh <course> <run-time> --index-only`.
+A Course is nonconforming when the first line of its `index.csv` is not `path,extension,size,last_change`. The rebuild fixes it with `sources-sync.sh <course> <run-time> --index-only`.

@@ -18,18 +18,13 @@ Validation:
 - Rows are sorted by `path` in byte order (`LC_ALL=C`). There are no blank lines and no trailing comment.
 - An empty Course has only the header line.
 
-Lists exactly the files `list_files <course>` returns. It excludes, at the Course's top level only, `GLOSSARY.md`, `history.md`, `index.csv`, `index.md` (legacy) and `rejected.md`. Anywhere in the Course it excludes dotfiles, dot-folders and `~$*` lock files.
-
-## Legacy Source Index (`index.md`)
-
-Read-only, and only while a Course has no `index.csv`. The first write of the Course's Source Index removes it.
+Lists exactly the files `list_files <course>` returns. It excludes, at the Course's top level only, `GLOSSARY.md`, `history.md`, `index.csv` and `rejected.md`. Anywhere in the Course it excludes dotfiles, dot-folders and `~$*` lock files.
 
 ## State transitions per Course
 
 ```text
 no index ──sync──▶ index.csv
-index.md ──sync (Source Material changed) or rebuild --index-only──▶ index.csv (index.md removed)
-index.md + index.csv ──read──▶ index.csv wins ──next write──▶ index.csv only
+index.csv ──sync (Source Material changed) or rebuild --index-only──▶ index.csv
 ```
 
 ## Unchanged entities

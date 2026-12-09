@@ -60,7 +60,7 @@ fi
 
 # list_files <course>: path<TAB>extension<TAB>size<TAB>last_change, sorted by path.
 # Skips, at the Course's top level only, GLOSSARY.md, history.md, the Source Index
-# (index.csv, and index.md as its legacy name) and rejected.md.
+# (index.csv) and rejected.md.
 list_files() {
   local dir="$SOURCES/$1" p rel
   (
@@ -68,7 +68,7 @@ list_files() {
     while IFS= read -r -d '' p; do
       rel=${p#./}
       case $rel in
-        GLOSSARY.md | history.md | index.csv | index.md | rejected.md) continue ;;
+        GLOSSARY.md | history.md | index.csv | rejected.md) continue ;;
       esac
       printf '%s\t%s\n' "$rel" "$(_file_meta "$p")"
     done < <(find . -mindepth 1 \( -name '.*' -prune \) -o -type f ! -name '~$*' -print0)
@@ -78,16 +78,12 @@ list_files() {
     LC_ALL=C sort -t$'\t' -k1,1
 }
 
-# read_index <course>: the Source Index in the list_files format. Reads index.csv;
-# without it, reads the legacy index.md; without either, prints nothing. Exits 1,
-# naming the file, on a bad header or row.
+# read_index <course>: the Source Index (index.csv) in the list_files format. Prints
+# nothing when there is no index.csv. Exits 1, naming the file, on a bad header or row.
 read_index() {
-  local dir="$SOURCES/$1"
-  if [ -f "$dir/index.csv" ]; then
-    _read_index_csv "$dir/index.csv"
-  elif [ -f "$dir/index.md" ]; then
-    _read_index_md "$dir/index.md"
-  fi
+  local index="$SOURCES/$1/index.csv"
+  [ -f "$index" ] || return 0
+  _read_index_csv "$index"
 }
 
 # _read_index_csv <file>: header path,extension,size,last_change. Only the path may
@@ -109,22 +105,6 @@ _read_index_csv() {
       print path, ext(path), $(NF - 1), $NF
     }
     END { if (bad) exit 1; if (NR == 0) fail("has no header") }' "$1" | LC_ALL=C sort -t$'\t' -k1,1
-  return "${PIPESTATUS[0]}"
-}
-
-# _read_index_md <file>: the legacy Markdown Source Index table. Columns are found
-# by header name. Read only while a Course has no index.csv.
-_read_index_md() {
-  awk -F'|' -v OFS='\t' "$_ext_awk"'
-    function trim(s) { gsub(/^[ \t`]+|[ \t`]+$/, "", s); return s }
-    !hdr && /^\|/ {
-      for (i = 2; i < NF; i++) { h = trim($i); if (h == "Path") p = i; if (h == "Size") s = i; if (h == "Last change") t = i }
-      if (!p || !s || !t) { print "index.md has no Path, Size and Last change columns: " FILENAME > "/dev/stderr"; bad = 1; exit 1 }
-      hdr = 1; next
-    }
-    hdr && /^\|[ \t]*:?-/ { next }
-    hdr && /^\|/ { path = trim($p); print path, ext(path), trim($s), trim($t) }
-    END { if (bad) exit 1 }' "$1" | LC_ALL=C sort -t$'\t' -k1,1
   return "${PIPESTATUS[0]}"
 }
 

@@ -73,7 +73,7 @@ A rebuild restructures existing content to current conventions without reading S
    - Concepts whose `courses` holds the Course: `scripts/concept-check.sh`;
    - Examples linked from those Concepts: cell structure per the contract, checked with `jq` (title cell, imports-and-seed cell, Resumen last, `execution_count` all null, no `metadata.kernelspec`);
    - the Course Glossary against the contract glossary format;
-   - a Course with `index.md`, or an `index.csv` whose first line is not `path,extension,size,last_change`.
+   - `index.csv` whose first line is not `path,extension,size,last_change`.
    Step `check`.
 3. **Confirm.** Show the convention that changed and the file counts per Course, then one single-select question: `Reconstruir N archivos` (Recomendado) / `Cancelar`. Cancelar → stop with no writes and delete the cache. Step `plan`.
 4. **Index.** When a Source Index is nonconforming: `scripts/sources-sync.sh <course> <run-time> --index-only`.

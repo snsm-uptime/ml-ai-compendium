@@ -24,7 +24,7 @@ test_resolve_course_rejects_other_paths() {
 
 test_list_files_excludes_meta_and_hidden() {
   vault_new; course_new demo
-  for f in GLOSSARY.md history.md index.csv index.md rejected.md .hidden '.git/x.md' 'sub/.dot/y.md' '~$book.xlsx' 'sub/~$tmp.docx'; do
+  for f in GLOSSARY.md history.md index.csv rejected.md .hidden '.git/x.md' 'sub/.dot/y.md' '~$book.xlsx' 'sub/~$tmp.docx'; do
     mkfile demo "$f" 1 "2026-01-01 00:00:00"
   done
   mkfile demo "Notes.PDF" 10 "2026-02-03 04:05:06"
@@ -33,7 +33,6 @@ test_list_files_excludes_meta_and_hidden() {
   mkfile demo "sub/GLOSSARY.md" 2 "2026-02-03 04:05:09"
   mkfile demo "noext" 3 "2026-02-03 04:05:10"
   mkfile demo "sub/index.csv" 4 "2026-02-03 04:05:11"
-  mkfile demo "sub/index.md" 5 "2026-02-03 04:05:12"
   common
   local want
   want=$(printf '%s\n' \
@@ -42,8 +41,7 @@ test_list_files_excludes_meta_and_hidden() {
     $'graded/hw.pdf\tpdf\t20\t2026-02-03T04:05:07' \
     $'noext\t\t3\t2026-02-03T04:05:10' \
     $'sub/GLOSSARY.md\tmd\t2\t2026-02-03T04:05:09' \
-    $'sub/index.csv\tcsv\t4\t2026-02-03T04:05:11' \
-    $'sub/index.md\tmd\t5\t2026-02-03T04:05:12')
+    $'sub/index.csv\tcsv\t4\t2026-02-03T04:05:11')
   assert_eq "$(list_files demo)" "$want"
 }
 
@@ -105,30 +103,6 @@ test_read_index_fails_on_bad_row() {
   assert_exit 1 read_index demo
   csv_index path,extension,size,last_change a.md,md,1k,2026-01-01T00:00:00
   assert_exit 1 read_index demo
-}
-
-test_read_index_falls_back_to_legacy_md() {
-  vault_new; course_new demo
-  cat >"$COMPENDIUM_DIR/sources/demo/index.md" <<'MD'
-# Source Index: demo
-
-| Path | Extension | Size | Last change |
-|---|---|---|---|
-| `a.pdf` | pdf | 10 | 2026-02-03T04:05:06 |
-| `graded/b.md` | md | 5 | 2026-02-03T04:05:07 |
-MD
-  common
-  assert_eq "$(read_index demo)" "$(printf '%s\n' \
-    $'a.pdf\tpdf\t10\t2026-02-03T04:05:06' \
-    $'graded/b.md\tmd\t5\t2026-02-03T04:05:07')"
-}
-
-test_read_index_prefers_csv_over_md() {
-  vault_new; course_new demo
-  printf '| Path | Size | Last change |\n|---|---|---|\n| `old.md` | 1 | 2026-01-01T00:00:00 |\n' >"$COMPENDIUM_DIR/sources/demo/index.md"
-  csv_index path,extension,size,last_change new.md,md,2,2026-01-02T00:00:00
-  common
-  assert_eq "$(read_index demo)" $'new.md\tmd\t2\t2026-01-02T00:00:00'
 }
 
 test_read_index_without_index_prints_nothing() {
