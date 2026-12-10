@@ -44,6 +44,7 @@ Los gradientes son ∇wL = Xᵀ(p − y)/n y ∂L/∂b = media(p − y).[^8][^9]
 ## Ejemplos
 
 - [[examples/regresion_logistica_desde_cero]]: regresión logística con numpy: sigmoide, log-loss, gradiente comprobado con diferencias finitas, evolución de la frontera de decisión y comparación con LogisticRegression con y sin L2
+- [[examples/pca_antes_de_clasificar_digitos]]: exactitud y tiempo de una regresión logística sobre dígitos con todas las características y tras reducirlas con PCA
 
 ## Relacionados
 

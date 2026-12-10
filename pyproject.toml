@@ -21,6 +21,8 @@ examples = [
     "scipy>=1.18.1",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
+    "sympy>=1.14.0",
+    "pillow>=13.0.0",
 ]
 
 [tool.uv]

@@ -36,6 +36,7 @@ No depende del umbral elegido ni del balance de clases, así que permite compara
 ## Ejemplos
 
 - [[examples/metricas_clasificacion_regresion_logistica]]: construye la curva ROC recorriendo umbrales de decisión a mano, compara el AUC de varios modelos y muestra que el AUC no fija el umbral.
+- [[examples/auc_roc_con_regla_del_trapecio]]: curva ROC construida recorriendo umbrales y AUC integrado con la regla del trapecio, igual a roc_auc_score; con pocos umbrales el área queda por debajo
 
 ## Relacionados
 

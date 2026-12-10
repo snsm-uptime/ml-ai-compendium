@@ -27,6 +27,8 @@ Incluye técnicas de aprendizaje no supervisado como PCA (para conservar variabi
 
 ## Ejemplos
 
+- [[examples/pca_antes_de_clasificar_digitos]]: exactitud y tiempo de una regresión logística sobre dígitos con todas las características y tras reducirlas con PCA
+
 ## Relacionados
 
 - [[concepts/aprendizaje-no-supervisado]]
