@@ -1,8 +1,74 @@
 {
  "code-knn": {
-  "attempts": 1,
+  "attempts": 2,
   "first": false,
   "last": false,
-  "ts": "2026-12-09 13:26"
+  "ts": "2026-12-10 14:13"
+ },
+ "ia-01": {
+  "attempts": 1,
+  "first": true,
+  "last": true,
+  "ts": "2026-12-10 14:14"
+ },
+ "ia-02": {
+  "attempts": 2,
+  "first": false,
+  "last": false,
+  "ts": "2026-12-10 14:16"
+ },
+ "ia-03": {
+  "attempts": 1,
+  "first": true,
+  "last": true,
+  "ts": "2026-12-10 14:23"
+ },
+ "ia-04": {
+  "attempts": 2,
+  "first": false,
+  "last": false,
+  "ts": "2026-12-10 14:47"
+ },
+ "ia-05": {
+  "attempts": 1,
+  "first": true,
+  "last": true,
+  "ts": "2026-12-10 14:48"
+ },
+ "ia-06": {
+  "attempts": 1,
+  "first": true,
+  "last": true,
+  "ts": "2026-12-10 14:50"
+ },
+ "ia-07": {
+  "attempts": 1,
+  "first": true,
+  "last": true,
+  "ts": "2026-12-10 15:18"
+ },
+ "ia-08": {
+  "attempts": 1,
+  "first": true,
+  "last": true,
+  "ts": "2026-12-10 15:18"
+ },
+ "ia-open-1": {
+  "attempts": 1,
+  "first": true,
+  "last": true,
+  "ts": "2026-12-10 15:19"
+ },
+ "ml-01": {
+  "attempts": 1,
+  "first": true,
+  "last": true,
+  "ts": "2026-12-10 16:00"
+ },
+ "ml-02": {
+  "attempts": 2,
+  "first": false,
+  "last": false,
+  "ts": "2026-12-10 16:01"
  }
 }
