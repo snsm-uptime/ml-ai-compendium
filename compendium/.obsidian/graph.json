@@ -1,22 +1,58 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "",
-  "showTags": false,
+  "showTags": true,
   "showAttachments": false,
-  "hideUnresolved": false,
+  "hideUnresolved": true,
   "showOrphans": true,
-  "collapse-color-groups": true,
-  "colorGroups": [],
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "[\"courses\":machine-learning]",
+      "color": {
+        "a": 1,
+        "rgb": 16734464
+      }
+    },
+    {
+      "query": "[\"courses\":big-data-science]",
+      "color": {
+        "a": 1,
+        "rgb": 16768256
+      }
+    },
+    {
+      "query": "[\"courses\":algebra-lineal]",
+      "color": {
+        "a": 1,
+        "rgb": 16222975
+      }
+    },
+    {
+      "query": "[\"courses\":probabilidad-estadistica]",
+      "color": {
+        "a": 1,
+        "rgb": 13115043
+      }
+    },
+    {
+      "query": "[\"courses\":calculo-optimizacion]",
+      "color": {
+        "a": 1,
+        "rgb": 5402336
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
-  "textFadeMultiplier": 0,
+  "textFadeMultiplier": -1.4,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
+  "collapse-forces": false,
+  "centerStrength": 0.600424486148347,
+  "repelStrength": 13.0617810980671,
   "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.6666666666666666,
-  "close": false
+  "linkDistance": 30,
+  "scale": 0.5451614726210718,
+  "close": true
 }
