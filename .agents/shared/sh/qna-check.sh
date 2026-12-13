@@ -46,13 +46,13 @@ while IFS= read -r link; do
 done < <(grep -o '\[\[[^]]*\]\]' "$qna" | sed 's/^\[\[//; s/\]\]$//' | sort -u)
 
 # Every QNA links the canvas drawn for it: `## Visual` names
-# canvas/<slug>-<YYYYMMDDHHMM>.canvas. That file must exist, draw every cited
+# qna/<slug>/<slug>-<YYYYMMDDHHMM>.canvas, a sibling of the QNA. That file must exist, draw every cited
 # Concept, and pass canvas-check.sh, which also rejects a canvas its Concepts
 # have outgrown.
 slug="$(basename "$qna" .md)"
-visual="$(grep -o "\[\[canvas/$slug-[0-9]\{12\}\.canvas\]\]" "$qna" | head -1 | sed 's/^\[\[//; s/\]\]$//' || true)"
+visual="$(grep -o "\[\[qna/$slug/$slug-[0-9]\{12\}\.canvas\]\]" "$qna" | head -1 | sed 's/^\[\[//; s/\]\]$//' || true)"
 if [ -z "$visual" ]; then
-  err "missing canvas link in ## Visual: [[canvas/$slug-<YYYYMMDDHHMM>.canvas]]"
+  err "missing canvas link in ## Visual: [[qna/$slug/$slug-<YYYYMMDDHHMM>.canvas]]"
 elif [ ! -f "$vault/$visual" ]; then
   err "linked canvas does not exist: $visual"
 else

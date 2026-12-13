@@ -1,6 +1,6 @@
 # QNA format
 
-A QNA is `compendium/qna/<slug>.md`, where `<slug>` is the question's subject in kebab-case Spanish (`bagging-reduce-la-varianza`). Write it in the language of the conversation; headings stay in Spanish, like the Concepts.
+A QNA is `compendium/qna/<slug>/<slug>.md`, in a folder of its own name that also holds its canvases, where `<slug>` is the question's subject in kebab-case Spanish (`bagging-reduce-la-varianza`). Write it in the language of the conversation; headings stay in Spanish, like the Concepts.
 
 ```markdown
 ---
@@ -22,7 +22,7 @@ validated: <YYYY-MM-DDTHH:MM-06:00>
 
 ## Visual
 
-[[canvas/<slug>-<YYYYMMDDHHMM>.canvas]]: <one line on what it shows>. Required on every saved QNA; the timestamp is the canvas's drawing time, so `canvas-check.sh` can report when a Concept it shows has changed since.
+[[qna/<slug>/<slug>-<YYYYMMDDHHMM>.canvas]]: <one line on what it shows>. Required on every saved QNA; the timestamp is the canvas's drawing time, so `canvas-check.sh` can report when a Concept it shows has changed since.
 
 ## Aclaraciones
 

@@ -35,7 +35,7 @@ Así que subir ρ de 0,2 a 0,7 produce más ceros, como indica la fórmula. El E
 
 ## Visual
 
-[[canvas/trayectorias-de-coeficientes-ridge-lasso-elastic-net-202612130211.canvas]]: mapa de los seis Concepts y del Example, con la relación entre regularización L1, L2 y cada modelo.
+[[qna/trayectorias-de-coeficientes-ridge-lasso-elastic-net/trayectorias-de-coeficientes-ridge-lasso-elastic-net-202612130211.canvas]]: mapa de los seis Concepts y del Example, con la relación entre regularización L1, L2 y cada modelo.
 
 ## Aclaraciones
 

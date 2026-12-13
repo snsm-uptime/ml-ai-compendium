@@ -9,8 +9,10 @@ vault="${1:-compendium}"
 here="$(dirname "$0")"
 failed=0
 
-for qna in "$vault"/qna/*.md; do
+# A QNA is <vault>/qna/<slug>/<slug>.md, in a folder of its own name beside its canvases.
+for qna in "$vault"/qna/*/*.md; do
   [ -f "$qna" ] || continue
+  [ "$(basename "$(dirname "$qna")")" = "$(basename "$qna" .md)" ] || continue
   if out="$("$here/qna-check.sh" "$qna" "$vault" 2>&1)"; then
     echo "ok: $qna"
   else

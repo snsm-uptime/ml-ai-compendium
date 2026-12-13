@@ -1,6 +1,6 @@
 # Canvas format
 
-A visual answer is a JSON Canvas file ([jsoncanvas spec 1.0](https://github.com/obsidianmd/jsoncanvas), opened by Obsidian's Canvas core plugin, see [help](https://obsidian.md/help/plugins/canvas)). Save it as `compendium/canvas/<slug>-<YYYYMMDDHHMM>.canvas`, with the QNA's slug and the drawing time, and check it with `canvas-check.sh` before showing it. Never overwrite a canvas: a new drawing gets a new timestamp. The vault root is `compendium/`, so `file` paths are written relative to it: `concepts/bagging.md`, `examples/regresion-lineal.ipynb`.
+A visual answer is a JSON Canvas file ([jsoncanvas spec 1.0](https://github.com/obsidianmd/jsoncanvas), opened by Obsidian's Canvas core plugin, see [help](https://obsidian.md/help/plugins/canvas)). Save it as `compendium/qna/<slug>/<slug>-<YYYYMMDDHHMM>.canvas`, with the QNA's slug and the drawing time, and check it with `canvas-check.sh` before showing it. A canvas always lives in the folder named like its source, beside it, and never in a shared `compendium/canvas/` folder: when the folder does not exist, create it, move the source into it, then write the canvas next to it. Never overwrite a canvas: a new drawing gets a new timestamp. The vault root is `compendium/`, so `file` paths are written relative to it: `concepts/bagging.md`, `examples/regresion-lineal.ipynb`.
 
 ## Shape
 

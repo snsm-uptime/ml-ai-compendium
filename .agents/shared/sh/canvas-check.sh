@@ -4,6 +4,8 @@
 # wrong node type or side/end/color value, a duplicate id, an edge pointing at
 # a node that does not exist, or a `file` node that does not resolve under the
 # vault (paths are relative to the vault root, as Obsidian stores them).
+# Errors (exit 1) also cover a canvas saved in a folder named `canvas`: a canvas
+# is a sibling of its source, in the folder named like it.
 # Errors (exit 1) also cover staleness: `stale: <path>` for each `file` node
 # whose Concept or Example was updated after the canvas's timestamp (from its
 # file name, <slug>-YYYYMMDDHHMM.canvas). The canvas must be redrawn.
@@ -119,6 +121,10 @@ for i, e in enumerate(edges):
         if e.get(end) is not None and e[end] not in ENDS:
             err(f"{where}: {end} must be one of {sorted(ENDS)}")
     check_color(where, e.get("color"))
+
+# Placement: a canvas sits beside its source, never in a shared canvas/ folder.
+if os.path.basename(os.path.dirname(os.path.abspath(path))) == "canvas":
+    err("canvas is in a folder named canvas: save it in the folder named like its source, beside the source")
 
 # Staleness: a canvas is named <slug>-YYYYMMDDHHMM.canvas, the Costa Rica time
 # it was drawn. Each `file` node that points at a Concept or Example updated

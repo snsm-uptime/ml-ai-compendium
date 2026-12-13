@@ -59,7 +59,7 @@ python3 .agents/shared/py/make_notebook.py <scratch>/cells.json compendium/study
 
 If `.venv` is missing, run `uv sync --group examples` first. If a cell fails, fix the cells and rebuild. Never report a guide as working when its execution failed.
 
-4. Draw the guide's canvas, required for every guide. Save it in the guide's own folder as `compendium/study/$COURSE-NAME/guide-$COURSE-NAME/guide-$COURSE-NAME-<YYYYMMDDHHMM>.canvas`, with the Costa Rica time it was drawn (`TZ=America/Costa_Rica date '+%Y%m%d%H%M'`); never overwrite an earlier one. Follow [canvas-format.md](../ask-compendium/canvas-format.md) for the JSON Canvas rules:
+4. Draw the guide's canvas, required for every guide. Save it in the guide's own folder, a sibling of the notebook (create the folder and move the notebook into it first if it is missing; never use `compendium/canvas/`), as `compendium/study/$COURSE-NAME/guide-$COURSE-NAME/guide-$COURSE-NAME-<YYYYMMDDHHMM>.canvas`, with the Costa Rica time it was drawn (`TZ=America/Costa_Rica date '+%Y%m%d%H%M'`); never overwrite an earlier one. Follow [canvas-format.md](../ask-compendium/canvas-format.md) for the JSON Canvas rules:
    - a `file` node for every Concept in the course pool from step 2 (`concepts/<slug>.md`), in the learning order, with an edge from each Concept to those that depend on it;
    - a `text` node at the top with the course title and the number of Concepts;
    - a `group` node per course area when the pool spans several areas.
