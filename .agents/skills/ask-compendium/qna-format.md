@@ -20,6 +20,10 @@ validated: <YYYY-MM-DDTHH:MM-06:00>
 
 <the condensed conclusion, every claim cited with [[concepts/<slug>]] or [[examples/<name>]]>
 
+## Visual
+
+[[canvas/<slug>-<YYYYMMDDHHMM>.canvas]]: <one line on what it shows>. Required on every saved QNA; the timestamp is the canvas's drawing time, so `canvas-check.sh` can report when a Concept it shows has changed since.
+
 ## Aclaraciones
 
 - <a clarification or correction from the chat that changed the conclusion, and how>

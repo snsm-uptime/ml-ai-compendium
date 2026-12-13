@@ -23,7 +23,7 @@ Read `GLOSSARY-MAP.md`, every Course Glossary (`compendium/sources/*/GLOSSARY.md
 
 **Afirmaciones sin fuente**: the `afirmacion:` items, single-select: `Mantener con la fuente tachada (Recomendado)`, `Respaldar con una Referencia oficial`, `Eliminar la afirmación`.
 
-**Filter**: run `scripts/rejected-check.sh <course>` per Course; drop every item whose key it prints and count them in `summary.suppressed`.
+**Filter**: run `.agents/shared/sh/rejected-check.sh <course>` per Course; drop every item whose key it prints and count them in `summary.suppressed`.
 
 ## Ask (step 10)
 
@@ -31,7 +31,7 @@ Read `GLOSSARY-MAP.md`, every Course Glossary (`compendium/sources/*/GLOSSARY.md
 2. Ask the sections in order: Glosarios → Conceptos → Discrepancias → Ejemplos → Referencias oficiales → Afirmaciones sin fuente. Skip an empty section.
 3. Multi-select items: AskUserQuestion with `multiSelect: true`, 4 options per question and 4 questions per call. Each option label is `**<Spanish term>** (<English name>)` (or the item's label) and its description is the item's description. Headers page the section: `Nuevos 1/3`, `Conceptos 2/5`. Each item is asked on its own; there is no approve-all option.
 4. Single-select items (clashes, owner ties, Discrepancies, unsourced claims): one question each with the item's `options`, the recommended one first and marked `(Recomendado)`.
-5. As each answer arrives, write it to `<cache>/answers.json`: `{ "<key>": { "approved": true|false, "sources_fp": "…" } }` or `{ "<key>": { "choice": "<option>", "sources_fp": "…" } }`, with `sources_fp` from `scripts/run-cache.sh fp <sources…>`. An option left unselected in a multi-select question is a rejection.
+5. As each answer arrives, write it to `<cache>/answers.json`: `{ "<key>": { "approved": true|false, "sources_fp": "…" } }` or `{ "<key>": { "choice": "<option>", "sources_fp": "…" } }`, with `sources_fp` from `.agents/shared/sh/run-cache.sh fp <sources…>`. An option left unselected in a multi-select question is a rejection.
 6. Before each later section, drop items whose `depends_on` holds a rejected key (a rejected term drops its Concept; a rejected Concept drops its Examples).
 
 Done when every item of `plan.json` that was not dropped has an answer in `answers.json`.

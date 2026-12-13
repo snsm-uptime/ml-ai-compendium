@@ -11,7 +11,7 @@ The dispatch message gives you `<cache>`, `<course>`, the convention that change
 3. Examples: reorder or split cells into the contract cell structure; text and code stay identical.
 4. Content that fits no current section stays under the closest one; flag it.
 5. A section only Source Material could fill (for example `## Discrepancias`) is left out; list it.
-6. Run `scripts/rebuild-compare.sh <original> <rebuilt>`; when it reports a difference, restore the wording and run again.
+6. Run `.agents/shared/sh/rebuild-compare.sh <original> <rebuilt>`; when it reports a difference, restore the wording and run again.
 
 ## Flags
 

@@ -11,7 +11,7 @@ Prerequisites:
 ```bash
 sudo apt install poppler-utils pandoc libreoffice-impress jq
 uv sync --group compile --group examples
-tests/run.sh                      # all script tests pass
+.agents/shared/tests/run.sh                      # all script tests pass
 ```
 
 Usage:

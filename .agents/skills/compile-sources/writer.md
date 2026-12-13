@@ -36,7 +36,7 @@ For each approved `concepto:` item:
 4. **Discrepancias**: apply the owner's choice: keep (current Definición stays; the new definition goes to `## Discrepancias` with its citation), swap (the two trade places), or split (write a second Concept under the slug the answer gives, and link both under `## Relacionados`).
 5. **Notación**: when the Courses use different symbols, a table `| Símbolo | <course A> | <course B> |`.
 6. **Images** a Concept owns: `compendium/assets/<slug>-<what>.png`, embedded with `![[assets/<slug>-<what>.png]]`.
-7. Run `scripts/concept-check.sh compendium/concepts/<slug>.md` and fix every finding.
+7. Run `.agents/shared/sh/concept-check.sh compendium/concepts/<slug>.md` and fix every finding.
 8. Append `{ "key": "<key>", "path": "concepts/<slug>.md", "status": "nuevo|actualizado" }` to `<cache>/written.<course>.json` (a JSON array).
 
 ## Examples
@@ -56,7 +56,7 @@ A `modificar` item changes the existing notebook in place: a fix or a short vari
 
 Then:
 
-1. Run `scripts/example-run.sh <cache>/drafts/<name>.ipynb compendium/examples/<name>.ipynb`. It executes the draft and writes the stripped notebook only on success.
+1. Run `.agents/shared/sh/example-run.sh <cache>/drafts/<name>.ipynb compendium/examples/<name>.ipynb`. It executes the draft and writes the stripped notebook only on success.
 2. On success, add `- [[examples/<name>]]: <qué muestra>` under `## Ejemplos` of each of its Concepts, and append `{ "key", "path": "examples/<name>.ipynb", "failed": false }` to `written.<course>.json`.
 3. On failure (exit 1), fix the draft when the error is in your code and run again, at most twice. If it still fails, append `{ "key", "path", "failed": true, "error": "<last error line>" }` and leave the vault without the notebook.
 

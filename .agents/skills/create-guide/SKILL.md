@@ -46,7 +46,7 @@ rg -N -o '^dependencies:\s*\[(.*)\]' -r '$1' compendium/concepts/<slug>.md
 2. Build the file with the shared helper:
 
 ```bash
-python3 scripts/py/make_notebook.py <scratch>/cells.json study/$COURSE-NAME/guide.ipynb
+python3 .agents/shared/py/make_notebook.py <scratch>/cells.json study/$COURSE-NAME/guide.ipynb
 ```
 
 3. Execute it with the project environment, so every cell runs end to end:
@@ -57,7 +57,20 @@ python3 scripts/py/make_notebook.py <scratch>/cells.json study/$COURSE-NAME/guid
 
 If `.venv` is missing, run `uv sync --group examples` first. If a cell fails, fix the cells and rebuild. Never report a guide as working when its execution failed.
 
-4. Report the full path of the notebook, the Concepts covered in order, and any Discrepancy that bears on what the guide teaches.
+4. Draw the guide's canvas, required for every guide. Save it as `compendium/canvas/guide-$COURSE-NAME-<YYYYMMDDHHMM>.canvas`, with the Costa Rica time it was drawn (`TZ=America/Costa_Rica date '+%Y%m%d%H%M'`); never overwrite an earlier one. Follow [canvas-format.md](../ask-compendium/canvas-format.md) for the JSON Canvas rules:
+   - a `file` node for every Concept in the course pool from step 2 (`concepts/<slug>.md`), in the learning order, with an edge from each Concept to those that depend on it;
+   - a `text` node at the top with the course title and the number of Concepts;
+   - a `group` node per course area when the pool spans several areas.
+
+5. Check the canvas and the guide together:
+
+```bash
+.agents/shared/sh/guide-check.sh $COURSE-NAME
+```
+
+It fails when the canvas is missing, does not draw every Concept of the pool, or is stale because a Concept changed after it was drawn. Fix the canvas and rerun it until it prints `ok:`.
+
+6. Report the full path of the notebook, the canvas, the Concepts covered in order, and any Discrepancy that bears on what the guide teaches.
 
 ## Instructions
 

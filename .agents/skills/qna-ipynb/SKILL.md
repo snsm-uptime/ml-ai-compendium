@@ -63,7 +63,7 @@ If the question is ambiguous, pick the reading the course's material most likely
 **How to build it.** Write the cells as a JSON list in a scratch file outside the repository, then run the helper. Use the scratchpad directory when one is provided.
 
 ```bash
-python3 scripts/py/make_notebook.py <scratch>/cells.json study/<course>/practicas/<slug>.ipynb
+python3 .agents/shared/py/make_notebook.py <scratch>/cells.json study/<course>/practicas/<slug>.ipynb
 ```
 
 Each cell is `{"type": "markdown" | "code", "source": "..."}`. The helper writes valid nbformat 4 with a Python 3 kernel.

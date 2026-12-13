@@ -33,6 +33,10 @@ La penalización de Elastic Net es α·ρ·‖β‖₁ + ½·α·(1 − ρ)·‖
 
 Así que subir ρ de 0,2 a 0,7 produce más ceros, como indica la fórmula. El Example solo compara esos dos valores; la tendencia general al acercarse a ρ = 1 se deduce de la fórmula, no de una medición del Example.
 
+## Visual
+
+[[canvas/trayectorias-de-coeficientes-ridge-lasso-elastic-net-202612130211.canvas]]: mapa de los seis Concepts y del Example, con la relación entre regularización L1, L2 y cada modelo.
+
 ## Aclaraciones
 
 - La pregunta se entendió como la interpretación de las gráficas del Example y el efecto de `l1_ratio`, no como una definición matemática general de la trayectoria.

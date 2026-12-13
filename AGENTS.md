@@ -7,12 +7,15 @@ This repo is an agent toolkit layered over [GitHub Spec Kit](https://github.gith
 - `skills/<name>/`: skill sources, shipped by the `harness` plugin and invoked as `/harness:<name>`. Add a skill by adding its folder; no link is needed.
 - `.claude-plugin/plugin.json`: the plugin manifest. Its `name` sets the prefix, so do not rename it casually.
 - `presets/glossary-aware/`: source of the Spec Kit preset. `.specify/presets/glossary-aware/` is the installed copy only; never edit it.
-- `scripts/`: helper scripts shared by several skills, including the Compile Sources scripts; their Python helpers are in `scripts/py/` and run through the root `uv` project (`pyproject.toml`, groups `compile` and `examples`). `tests/`: shell tests, run with `tests/run.sh`.
+- `pyproject.toml` and `uv.lock` stay at the root: the `uv` project (groups `compile` and `examples`) runs the Python helpers from there.
 - `compendium/`: the Obsidian vault (Concepts, Examples, assets, and each Course's Source Material under `sources/<course>/`, and saved QNAs under `qna/`). Its content is written by `/compile-sources`, except `qna/`, which only `/ask-compendium` writes.
 - `docs/memory/`, `docs/backlog/`, `docs/adr/`, `docs/research/`: memory, backlog items, ADRs, research notes.
 - `docs/agents/issue-tracker.md`: the local tracker used by `wayfinder` (`.scratch/<effort>/`).
 - `.agents/`: the single source of project agent configuration: project skills in `.agents/skills/<name>/`, hook scripts in `.agents/hooks/`, and Antigravity's `hooks.json`. Edit here, never under `.claude/`.
-- `.claude/`: Claude Code's view only. `.claude/skills/<name>` are relative symlinks into `.agents/skills/`, made by `scripts/sync-agents.sh`; `.claude/settings.json` registers hooks from `.agents/hooks/`. After adding, removing or renaming a project skill, run `scripts/sync-agents.sh` and `git add -f .claude/skills` (a global gitignore may ignore `.claude/`); `tests/run.sh` fails while they are out of sync.
+- `.agents/shared/`: every helper script the harness uses, centralized so the harness can move to its own repo as one folder. `sh/` holds the shell scripts (Compile Sources steps, memory, sync, and the canvas, QNA and guide checks such as `canvas-audit.sh`, which validates every QNA and guide); `py/` holds the Python helpers, run through the root `uv` project. Agents call them first, and you can run them by hand from the repo root to troubleshoot. Skill-only helpers stay in `.agents/skills/<name>/scripts/`. `.agents/shared/tests/` holds the shell tests for all of it, run with `.agents/shared/tests/run.sh` (or pass single test files to it).
+
+Always use `.agents/shared/` paths for harness scripts and tests: `.agents/shared/sh/`, `.agents/shared/py/`, `.agents/shared/tests/`. The old `scripts/` and `tests/` folders no longer exist, so do not recreate them or write new references to them.
+- `.claude/`: Claude Code's view only. `.claude/skills/<name>` are relative symlinks into `.agents/skills/`, made by `.agents/shared/sh/sync-agents.sh`; `.claude/settings.json` registers hooks from `.agents/hooks/`. After adding, removing or renaming a project skill, run `.agents/shared/sh/sync-agents.sh` and `git add -f .claude/skills` (a global gitignore may ignore `.claude/`); `.agents/shared/tests/run.sh` fails while they are out of sync.
 - Never hand-edit `.agents/skills/speckit-*` or `.specify/templates/`. Change Spec Kit only through the preset.
 
 The plugin picks up added, removed or renamed skills with no link step.
@@ -58,7 +61,7 @@ A backlog item is input to a spec, never a spec. No skill writes under `specs/`;
 
 ## 5. Memory
 
-- Save with the `save-to-memory` skill. It runs `scripts/memory-pending-rollup.sh`, rolls each listed earlier day into `docs/memory/history.md` (oldest first, one `## ddMMYY` section per day), then runs `scripts/memory-append.sh '<content>'`.
+- Save with the `save-to-memory` skill. It runs `.agents/shared/sh/memory-pending-rollup.sh`, rolls each listed earlier day into `docs/memory/history.md` (oldest first, one `## ddMMYY` section per day), then runs `.agents/shared/sh/memory-append.sh '<content>'`.
 - Daily files are `docs/memory/ddMMYY.md` in Costa Rica time (`TZ=America/Costa_Rica`), one `HH:MM<TAB>content` line per fact. Both files are append-only and committed.
 - Never write secrets into memory. The append script redacts known secret shapes as a second layer.
 
@@ -83,7 +86,7 @@ grep -L "GLOSSARY-MAP.md" .agents/skills/speckit-{specify,clarify,plan,tasks,imp
 git add -A && git commit
 ```
 
-After any Spec Kit upgrade: commit first, run `specify integration upgrade agy --force` (the preset-composed skills count as modified, so it refuses without `--force`), then the four lines above, and check `git status --porcelain` is empty and `scripts/sync-agents.sh --check` passes. Never install Spec Kit's `claude` integration: it would write through the links into `.agents/skills`.
+After any Spec Kit upgrade: commit first, run `specify integration upgrade agy --force` (the preset-composed skills count as modified, so it refuses without `--force`), then the four lines above, and check `git status --porcelain` is empty and `.agents/shared/sh/sync-agents.sh --check` passes. Never install Spec Kit's `claude` integration: it would write through the links into `.agents/skills`.
 
 ## 7. Git
 
