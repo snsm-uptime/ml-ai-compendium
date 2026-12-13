@@ -7,7 +7,7 @@ description: Answer any course question as a validated, formal Jupyter notebook 
 
 Turn one question into a notebook a student can read top to bottom. It gives the correct answer, shows the method in formal math, explains every symbol, and proves the result with Python. The knowledge comes from the compendium's Concepts and Examples, but only the part the question needs: the notebook must not pull in whole chapters or unrelated Concepts. A notebook that cites twelve Concepts when three are relevant is worse than one that cites three, because the student has to read all twelve.
 
-Write the notebook in the language of the question. Keep the formal register of the Concepts.
+Write every markdown cell in Spanish, whatever the language of the question: titles, headings, explanations, tables, the Resumen and the final answer. The course's Concepts are in Spanish, and the notebook is a Spanish study document. Keep the formal register of the Concepts. Code stays as Step 4 describes (English identifiers, library names as they are).
 
 Run every script from the repository root.
 
@@ -63,7 +63,7 @@ If the question is ambiguous, pick the reading the course's material most likely
 **How to build it.** Write the cells as a JSON list in a scratch file outside the repository, then run the helper. Use the scratchpad directory when one is provided.
 
 ```bash
-python3 .agents/skills/qna-ipynb/scripts/make_notebook.py <scratch>/cells.json study/<course>/practicas/<slug>.ipynb
+python3 scripts/py/make_notebook.py <scratch>/cells.json study/<course>/practicas/<slug>.ipynb
 ```
 
 Each cell is `{"type": "markdown" | "code", "source": "..."}`. The helper writes valid nbformat 4 with a Python 3 kernel.

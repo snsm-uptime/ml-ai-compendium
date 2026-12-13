@@ -45,8 +45,8 @@ For each approved `ejemplo:` item, build the notebook as a draft at `<cache>/dra
 
 1. Markdown: `# <Título>`; the line `Ejemplo derivado` for a Derived Example; **Conceptos** with one `<Nombre> (<slug>)` per line; **Fuentes** with the vault paths and page or slide of the Source Material used (a Derived Example lists none of its Graded Material).
 2. Code: every import, then `rng = np.random.default_rng(<seed>)` and any other library seed.
-3. One section per idea: Spanish markdown (LaTeX allowed) followed by short English code.
-4. Markdown: **Resumen**, one point per Concept tying the results back to it.
+3. One section per idea: Spanish markdown (LaTeX allowed) followed by short English code. Every markdown cell is in Spanish, including its headings and bullet text; the code cells keep English identifiers.
+4. Markdown: **Resumen** (in Spanish), one point per Concept tying the results back to it.
 
 Data, in order of preference: generated with the seed; a library dataset; a small committed file (≤ 1 MB) in `compendium/assets/data/` with one `- <file>: <origin>` line in `compendium/assets/data/README.md`. Source Material data is read from its vault path. A Course notebook that is not Graded Material is rewritten in this structure and listed under Fuentes.
 

@@ -21,20 +21,44 @@ You **MUST** consider the user input before proceeding (if not empty).
 
 ## Pre-Execution Checks
 1. validate the course selected has content
-    - to get the list of files for the topic run: `grep -rlE '^courses:.*$COURSE-NAME' compendium/
-2. Based on dependencies between concepts, consider the most introductory path to the course.
-    - to get the dependency list of all files from the past command, centralized into a unique list, run:
+    - to get the pool of Concepts for the course run:
 ```sh
-rg -l '^courses:.*\bmachine-learning\b' compendium/ -g '*.md' \
-| xargs rg -N --no-filename -o '^dependencies:\s*\[(.*)\]' -r '$1' \
-| tr ',' '\n' | sed 's/^ *//;s/ *$//' | grep -v '^$' | sort -u
+python3 .agents/skills/qna-ipynb/scripts/select_context.py --course $COURSE-NAME --filter-only --top 500 --max-concepts 500 --json
 ```
-3. Based on that list, draft a plan on how to teach the course content in a digestible way (the user is aware of concepts before the topic mentions them, so it's easy to follow)
+    - the output gives each Concept's `slug`, `title` and `file`. It does not include dependencies. If it is empty, stop and tell the user the course has no Concepts.
+2. Based on dependencies between concepts, consider the most introductory path to the course.
+    - the pool is sorted by update date, not by learning order. For each Concept, read its `dependencies:` frontmatter line:
+```sh
+rg -N -o '^dependencies:\s*\[(.*)\]' -r '$1' compendium/concepts/<slug>.md
+```
+    - order the pool yourself: a Concept comes after every Concept in its `dependencies` list that is also in the pool. Dependencies outside the pool are background; mention them in the guide, do not teach them.
+3. Based on that order, draft a plan on how to teach the course content in a digestible way (the user is aware of concepts before the topic mentions them, so it's easy to follow)
+4. Read each Concept in the pool in full, in the order from step 2, including `## Discrepancias` when it exists. Read the course glossary (`compendium/sources/$COURSE-NAME/GLOSSARY.md`) when it exists, and use its canonical terms; never use a term listed under `_Avoid_`.
+
+## Build the notebook
+
+1. Write the notebook cells as a JSON list in the scratchpad directory, not in the repository. Each cell is `{"type": "markdown" | "code", "source": "..."}`:
+   - a markdown title and a short course map linking each Concept with a relative link (from `study/$COURSE-NAME/`, a Concept is `../../compendium/concepts/<slug>.md`);
+   - for each Concept, in order: an explanation in markdown, the formulas in display math, and a code cell that runs a small demonstration with `assert` or a printed result;
+   - an interactive check after each topic: a code cell with a question and an `assert` on the student's answer, written so it reports the result instead of stopping the notebook;
+   - a final summary and quiz.
+   - Write every markdown cell in Spanish: headings, explanations, the course map, questions, feedback and the summary. Concept titles and glossary terms stay in their Spanish form, with the English name in parentheses only where the glossary gives one. Code cells keep English identifiers and comments.
+2. Build the file with the shared helper:
+
+```bash
+python3 scripts/py/make_notebook.py <scratch>/cells.json study/$COURSE-NAME/guide.ipynb
+```
+
+3. Execute it with the project environment, so every cell runs end to end:
+
+```bash
+.venv/bin/python -m nbconvert --to notebook --execute --inplace study/$COURSE-NAME/guide.ipynb
+```
+
+If `.venv` is missing, run `uv sync --group examples` first. If a cell fails, fix the cells and rebuild. Never report a guide as working when its execution failed.
+
+4. Report the full path of the notebook, the Concepts covered in order, and any Discrepancy that bears on what the guide teaches.
 
 ## Instructions
 
-/ask-compendium Create
-  a python notebook guide through learning all topics
-  from the course $COURSE-NAME. make it
-  interactive and robust to validate my knowledge after
-  you have explained the topics.
+Create a python notebook guide through learning all topics from the course $COURSE-NAME. Make it interactive, and robust enough to validate the student's knowledge after each topic has been explained.
