@@ -18,7 +18,8 @@ for qna in "$vault"/qna/*.md; do
   fi
 done
 
-for guide in study/*/guide.ipynb; do
+# Guides are named guide.ipynb (English) or guia_*.ipynb (Spanish courses).
+for guide in study/*/guide.ipynb study/*/guia_*.ipynb; do
   [ -f "$guide" ] || continue
   course="$(basename "$(dirname "$guide")")"
   if out="$("$here/guide-check.sh" "$course" "$vault" 2>&1)"; then

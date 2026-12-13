@@ -21,7 +21,7 @@ errors=0
 # The course pool is the set of Concepts the guide teaches; the canvas must draw
 # every one of them.
 pool="$(python3 -I .agents/skills/qna-ipynb/scripts/select_context.py --course "$course" --filter-only --top 500 --max-concepts 500 --json \
-  | python3 -I -c 'import json, sys; [print(c["slug"]) for c in json.load(sys.stdin)]')"
+  | python3 -I -c 'import json, sys; [print(c["slug"]) for c in json.load(sys.stdin)["concepts"]]')"
 while IFS= read -r slug; do
   [ -n "$slug" ] || continue
   grep -qF "\"concepts/$slug.md\"" "$canvas" || { echo "error: guide canvas $canvas does not draw concept: $slug"; errors=$((errors + 1)); }
