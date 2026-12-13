@@ -38,8 +38,8 @@ Se elige el atributo de mayor ganancia para dividir el nodo; con entropía favor
 
 ## Ejemplos
 
-- [[examples/arbol_de_decision_impureza_de_gini]]: árbol de clasificación con numpy: Gini y ganancia de información de cada corte, búsqueda en puntos medios, regiones según la profundidad y comparación con DecisionTreeClassifier
-- [[examples/arbol_de_decision_gini_y_profundidad]]: calcula a mano la impureza de Gini y la ganancia de información de la raíz, compara Gini y entropía y recorre max_depth de infraajuste a sobreajuste con la importancia de variables.
+- [[examples/arbol_de_decision_impureza_de_gini/arbol_de_decision_impureza_de_gini]]: árbol de clasificación con numpy: Gini y ganancia de información de cada corte, búsqueda en puntos medios, regiones según la profundidad y comparación con DecisionTreeClassifier
+- [[examples/arbol_de_decision_gini_y_profundidad/arbol_de_decision_gini_y_profundidad]]: calcula a mano la impureza de Gini y la ganancia de información de la raíz, compara Gini y entropía y recorre max_depth de infraajuste a sobreajuste con la importancia de variables.
 
 ## Relacionados
 

@@ -31,7 +31,7 @@ Además de HDFS, servicios en la nube como Amazon S3 y Google Cloud Storage alma
 
 ## Ejemplos
 
-- [[examples/mapreduce_conteo_de_palabras]]: bloques replicados que sobreviven a la caída de un nodo y trabajo por nodo que baja al añadir nodos.
+- [[examples/mapreduce_conteo_de_palabras/mapreduce_conteo_de_palabras]]: bloques replicados que sobreviven a la caída de un nodo y trabajo por nodo que baja al añadir nodos.
 
 ## Relacionados
 

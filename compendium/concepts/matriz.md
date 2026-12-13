@@ -37,8 +37,8 @@ Una matriz de compras (clientes por categorías) multiplicada por un vector de p
 
 ## Ejemplos
 
-- [[examples/operaciones_con_matrices_y_producto_matriz_vector]]: operaciones con matrices pequeñas como mapas de color y producto matriz-vector de una tabla de ventas por precios
-- [[examples/matrices_como_transformaciones_de_imagenes]]: imagen como matrices por canal, escala de grises por producto escalar y rotación y escalado de puntos, cuadrículas e imágenes
+- [[examples/operaciones_con_matrices_y_producto_matriz_vector/operaciones_con_matrices_y_producto_matriz_vector]]: operaciones con matrices pequeñas como mapas de color y producto matriz-vector de una tabla de ventas por precios
+- [[examples/matrices_como_transformaciones_de_imagenes/matrices_como_transformaciones_de_imagenes]]: imagen como matrices por canal, escala de grises por producto escalar y rotación y escalado de puntos, cuadrículas e imágenes
 
 ## Relacionados
 

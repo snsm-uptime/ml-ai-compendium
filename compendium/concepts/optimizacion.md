@@ -31,7 +31,7 @@ En Machine Learning se optimiza al ajustar pesos minimizando el error, al maximi
 
 ## Ejemplos
 
-- [[examples/optimizacion_con_restriccion_region_factible]]: mínimo libre frente a mínimo sujeto a x + y ≤ 1: región factible sombreada y óptimo en su frontera, hallado por muestreo, con SLSQP y por proyección
+- [[examples/optimizacion_con_restriccion_region_factible/optimizacion_con_restriccion_region_factible]]: mínimo libre frente a mínimo sujeto a x + y ≤ 1: región factible sombreada y óptimo en su frontera, hallado por muestreo, con SLSQP y por proyección
 
 ## Relacionados
 

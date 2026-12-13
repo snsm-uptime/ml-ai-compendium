@@ -33,7 +33,7 @@ Importa porque muchos métodos asumen una distribución: la prueba t asume norma
 
 ## Ejemplos
 
-- [[examples/bondad_de_ajuste_alturas]]: pruebas KS, Anderson-Darling y Shapiro-Wilk y gráficos Q-Q sobre alturas
+- [[examples/bondad_de_ajuste_alturas/bondad_de_ajuste_alturas]]: pruebas KS, Anderson-Darling y Shapiro-Wilk y gráficos Q-Q sobre alturas
 
 ## Relacionados
 

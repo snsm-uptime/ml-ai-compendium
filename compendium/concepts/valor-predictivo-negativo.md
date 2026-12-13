@@ -31,7 +31,7 @@ Es una de las cuatro métricas básicas de las pruebas diagnósticas, junto con 
 
 ## Ejemplos
 
-- [[examples/metricas_clasificacion_regresion_logistica]]: matriz de confusión y métricas de una regresión logística, Fβ y el efecto del umbral
+- [[examples/metricas_clasificacion_regresion_logistica/metricas_clasificacion_regresion_logistica]]: matriz de confusión y métricas de una regresión logística, Fβ y el efecto del umbral
 
 ## Relacionados
 

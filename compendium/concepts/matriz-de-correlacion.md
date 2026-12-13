@@ -35,7 +35,7 @@ Antes de ajustar modelos permite ver qué variables se relacionan más con la va
 
 ## Ejemplos
 
-- [[examples/regresion_multivariable_y_matriz_de_correlacion]]: mapa de calor de correlaciones, regresión con varias variables, coeficientes en bruto frente a estandarizados y residuos heterocedásticos
+- [[examples/regresion_multivariable_y_matriz_de_correlacion/regresion_multivariable_y_matriz_de_correlacion]]: mapa de calor de correlaciones, regresión con varias variables, coeficientes en bruto frente a estandarizados y residuos heterocedásticos
 
 ## Relacionados
 

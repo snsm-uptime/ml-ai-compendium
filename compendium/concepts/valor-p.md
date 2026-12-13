@@ -31,7 +31,7 @@ Con frecuencia un valor p menor que 0,05 se considera estadísticamente signific
 
 ## Ejemplos
 
-- [[examples/prueba_ab_tasa_conversion]]: prueba A/B de tasas de conversión, distribución del valor p bajo H₀ y potencia
+- [[examples/prueba_ab_tasa_conversion/prueba_ab_tasa_conversion]]: prueba A/B de tasas de conversión, distribución del valor p bajo H₀ y potencia
 
 ## Relacionados
 

@@ -47,8 +47,8 @@ El PageRank de Google se obtiene del vector propio principal de una matriz de ad
 
 ## Ejemplos
 
-- [[examples/valores_propios_y_diagonalizacion]]: círculo unitario a elipse, valores y vectores propios a mano y con NumPy, $A = PDP^{-1}$ y un sistema resuelto en la base de vectores propios
-- [[examples/pca_desde_cero_con_autovectores]]: PCA paso a paso sobre el dataset de vinos: covarianza, autovectores, scree plot, umbral del 95 % y proyección en 2D
+- [[examples/valores_propios_y_diagonalizacion/valores_propios_y_diagonalizacion]]: círculo unitario a elipse, valores y vectores propios a mano y con NumPy, $A = PDP^{-1}$ y un sistema resuelto en la base de vectores propios
+- [[examples/pca_desde_cero_con_autovectores/pca_desde_cero_con_autovectores]]: PCA paso a paso sobre el dataset de vinos: covarianza, autovectores, scree plot, umbral del 95 % y proyección en 2D
 
 ## Relacionados
 

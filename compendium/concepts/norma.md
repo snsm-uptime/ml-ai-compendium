@@ -35,7 +35,7 @@ NumPy calcula normas de vectores con `np.linalg.vector_norm`, que usa `ord=2` (n
 
 ## Ejemplos
 
-- [[examples/operaciones_con_vectores_y_producto_escalar]]: suma, norma, productos escalar y vectorial, regla del paralelogramo y coseno entre vectores alineados, perpendiculares y opuestos
+- [[examples/operaciones_con_vectores_y_producto_escalar/operaciones_con_vectores_y_producto_escalar]]: suma, norma, productos escalar y vectorial, regla del paralelogramo y coseno entre vectores alineados, perpendiculares y opuestos
 
 ## Relacionados
 

@@ -34,7 +34,7 @@ Conviene cuando se sospecha que muchas variables sobran, como selección automá
 
 ## Ejemplos
 
-- [[examples/trayectorias_ridge_lasso_elastic_net]]: trayectorias de los coeficientes de Ridge, Lasso y Elastic Net al barrer λ; Lasso anula coeficientes y Ridge no
+- [[examples/trayectorias_ridge_lasso_elastic_net/trayectorias_ridge_lasso_elastic_net]]: trayectorias de los coeficientes de Ridge, Lasso y Elastic Net al barrer λ; Lasso anula coeficientes y Ridge no
 
 ## Relacionados
 

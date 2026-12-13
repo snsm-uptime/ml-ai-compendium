@@ -41,8 +41,8 @@ En árboles de decisión la entropía es otra medida de impureza (criterion='ent
 
 ## Ejemplos
 
-- [[examples/entropia_y_entropia_cruzada]]: entropía binaria y de distribuciones concentradas, y entropía cruzada frente a predicciones
-- [[examples/arbol_de_decision_impureza_de_gini]]: árbol de clasificación con numpy: Gini y ganancia de información de cada corte, búsqueda en puntos medios, regiones según la profundidad y comparación con DecisionTreeClassifier
+- [[examples/entropia_y_entropia_cruzada/entropia_y_entropia_cruzada]]: entropía binaria y de distribuciones concentradas, y entropía cruzada frente a predicciones
+- [[examples/arbol_de_decision_impureza_de_gini/arbol_de_decision_impureza_de_gini]]: árbol de clasificación con numpy: Gini y ganancia de información de cada corte, búsqueda en puntos medios, regiones según la profundidad y comparación con DecisionTreeClassifier
 
 ## Relacionados
 

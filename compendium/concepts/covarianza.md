@@ -39,8 +39,8 @@ Con varias variables, las covarianzas se organizan en la matriz de covarianzas, 
 
 ## Ejemplos
 
-- [[examples/estadisticos_descriptivos_dos_variables]]: media, varianza, desviación estándar, covarianza y correlación de dos variables sintéticas, y estandarización con el Z-Score
-- [[examples/covarianza_relaciones_no_lineales]]: covarianza positiva, nula y negativa, una relación circular con covarianza casi nula y el efecto de las unidades
+- [[examples/estadisticos_descriptivos_dos_variables/estadisticos_descriptivos_dos_variables]]: media, varianza, desviación estándar, covarianza y correlación de dos variables sintéticas, y estandarización con el Z-Score
+- [[examples/covarianza_relaciones_no_lineales/covarianza_relaciones_no_lineales]]: covarianza positiva, nula y negativa, una relación circular con covarianza casi nula y el efecto de las unidades
 
 ## Relacionados
 

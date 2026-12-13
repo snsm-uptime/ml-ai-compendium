@@ -33,7 +33,7 @@ La proporción de varianza explicada suele ser el único resumen cuantitativo qu
 
 ## Ejemplos
 
-- [[examples/pca_desde_cero_con_autovectores]]: PCA paso a paso sobre el dataset de vinos: covarianza, autovectores, scree plot, umbral del 95 % y proyección en 2D
+- [[examples/pca_desde_cero_con_autovectores/pca_desde_cero_con_autovectores]]: PCA paso a paso sobre el dataset de vinos: covarianza, autovectores, scree plot, umbral del 95 % y proyección en 2D
 
 ## Relacionados
 

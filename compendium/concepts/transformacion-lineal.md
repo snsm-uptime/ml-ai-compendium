@@ -35,7 +35,7 @@ En IA se usan para reducir la dimensionalidad, transformar características y en
 
 ## Ejemplos
 
-- [[examples/matrices_como_transformaciones_de_imagenes]]: imagen como matrices por canal, escala de grises por producto escalar y rotación y escalado de puntos, cuadrículas e imágenes
+- [[examples/matrices_como_transformaciones_de_imagenes/matrices_como_transformaciones_de_imagenes]]: imagen como matrices por canal, escala de grises por producto escalar y rotación y escalado de puntos, cuadrículas e imágenes
 
 ## Relacionados
 

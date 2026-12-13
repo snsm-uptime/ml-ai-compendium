@@ -18,10 +18,13 @@ for qna in "$vault"/qna/*.md; do
   fi
 done
 
-# Guides are named guide.ipynb (English) or guia_*.ipynb (Spanish courses).
-for guide in study/*/guide.ipynb study/*/guia_*.ipynb; do
+# A guide is <vault>/study/<course>/<name>/<name>.ipynb: the notebook sits in a
+# folder of its own name (practicas/<slug>/<slug>.ipynb is one level deeper and not a guide).
+for guide in "$vault"/study/*/*/*.ipynb; do
   [ -f "$guide" ] || continue
-  course="$(basename "$(dirname "$guide")")"
+  dir="$(dirname "$guide")"
+  [ "$(basename "$guide" .ipynb)" = "$(basename "$dir")" ] || continue
+  course="$(basename "$(dirname "$dir")")"
   if out="$("$here/guide-check.sh" "$course" "$vault" 2>&1)"; then
     echo "ok: $guide"
   else

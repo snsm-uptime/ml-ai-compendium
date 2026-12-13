@@ -35,7 +35,7 @@ La varianza calculada sobre una muestra se usa como estimación de la varianza d
 
 ## Ejemplos
 
-- [[examples/estadisticos_descriptivos_dos_variables]]: media, varianza, desviación estándar, covarianza y correlación de dos variables sintéticas, y estandarización con el Z-Score
+- [[examples/estadisticos_descriptivos_dos_variables/estadisticos_descriptivos_dos_variables]]: media, varianza, desviación estándar, covarianza y correlación de dos variables sintéticas, y estandarización con el Z-Score
 
 ## Relacionados
 

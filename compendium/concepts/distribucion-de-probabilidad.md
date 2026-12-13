@@ -31,7 +31,7 @@ Según si la variable toma valores discretos o continuos, la distribución es di
 
 ## Ejemplos
 
-- [[examples/distribuciones_discretas_y_continuas]]: muestras de seis distribuciones frente a su PMF o PDF, sus medias y varianzas, y binomial ≈ Poisson
+- [[examples/distribuciones_discretas_y_continuas/distribuciones_discretas_y_continuas]]: muestras de seis distribuciones frente a su PMF o PDF, sus medias y varianzas, y binomial ≈ Poisson
 
 ## Relacionados
 

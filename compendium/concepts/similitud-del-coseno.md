@@ -44,7 +44,7 @@ En minería de datos se usa para medir la cohesión dentro de los clústeres.[^1
 
 ## Ejemplos
 
-- [[examples/operaciones_con_vectores_y_producto_escalar]]: suma, norma, productos escalar y vectorial, regla del paralelogramo y coseno entre vectores alineados, perpendiculares y opuestos
+- [[examples/operaciones_con_vectores_y_producto_escalar/operaciones_con_vectores_y_producto_escalar]]: suma, norma, productos escalar y vectorial, regla del paralelogramo y coseno entre vectores alineados, perpendiculares y opuestos
 
 ## Relacionados
 

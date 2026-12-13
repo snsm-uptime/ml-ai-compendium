@@ -33,7 +33,7 @@ En el cálculo numérico rara vez se forma la inversa explícita: para resolver 
 
 ## Ejemplos
 
-- [[examples/operaciones_con_matrices_y_producto_matriz_vector]]: operaciones con matrices pequeñas como mapas de color y producto matriz-vector de una tabla de ventas por precios
+- [[examples/operaciones_con_matrices_y_producto_matriz_vector/operaciones_con_matrices_y_producto_matriz_vector]]: operaciones con matrices pequeñas como mapas de color y producto matriz-vector de una tabla de ventas por precios
 
 ## Relacionados
 

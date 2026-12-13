@@ -34,7 +34,7 @@ $FPR = \dfrac{FP}{FP + VN}$.[^1]
 
 ## Ejemplos
 
-- [[examples/metricas_clasificacion_regresion_logistica]]: construye la curva ROC recorriendo umbrales de decisión a mano, compara el AUC de varios modelos y muestra que el AUC no fija el umbral.
+- [[examples/metricas_clasificacion_regresion_logistica/metricas_clasificacion_regresion_logistica]]: construye la curva ROC recorriendo umbrales de decisión a mano, compara el AUC de varios modelos y muestra que el AUC no fija el umbral.
 
 ## Relacionados
 

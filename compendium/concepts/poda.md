@@ -33,7 +33,7 @@ Se elige el árbol con mayor accuracy de test a lo largo del camino de poda, muc
 
 ## Ejemplos
 
-- [[examples/poda_coste_complejidad]]: elige max_depth con validación cruzada y recorre el camino de poda por coste-complejidad, graficando accuracy y número de hojas frente a α
+- [[examples/poda_coste_complejidad/poda_coste_complejidad]]: elige max_depth con validación cruzada y recorre el camino de poda por coste-complejidad, graficando accuracy y número de hojas frente a α
 
 ## Relacionados
 

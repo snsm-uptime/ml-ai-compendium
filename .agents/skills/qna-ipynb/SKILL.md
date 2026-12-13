@@ -1,6 +1,6 @@
 ---
 name: qna-ipynb
-description: Answer any course question as a validated, formal Jupyter notebook (.ipynb) built only from the Concepts that the question needs, found by searching their frontmatter (aliases, tags, courses, dependencies, links, created and updated dates). Use this whenever the user asks to solve, resolver, explicar, demostrar, comprobar, verify, compare or prove a question from any course in the compendium, or asks for a práctica, examen resuelto, or a notebook with the procedure in math and Python. It works for every course, not one. The notebook shows the procedure in LaTeX, explains each symbol, runs step-by-step Python, and proves the answer with an independent check, saved under study/<course>/practicas/.
+description: Answer any course question as a validated, formal Jupyter notebook (.ipynb) built only from the Concepts that the question needs, found by searching their frontmatter (aliases, tags, courses, dependencies, links, created and updated dates). Use this whenever the user asks to solve, resolver, explicar, demostrar, comprobar, verify, compare or prove a question from any course in the compendium, or asks for a práctica, examen resuelto, or a notebook with the procedure in math and Python. It works for every course, not one. The notebook shows the procedure in LaTeX, explains each symbol, runs step-by-step Python, and proves the answer with an independent check, saved under compendium/study/<course>/practicas/.
 ---
 
 # Práctica notebook
@@ -58,12 +58,12 @@ If the question is ambiguous, pick the reading the course's material most likely
 
 ## Step 4: Build the notebook
 
-**Where it goes.** Save it as `study/<course>/practicas/<slug>.ipynb`. The course is the `courses` value shared by most of the seed Concepts, or the first seed's first course when none is shared. `<slug>` is a short lowercase kebab-case name for the question. Create the folder if it is missing. This matches the existing `study/big-data-science/` and `study/probabilidad-estadistica/` folders. Do not write under `compendium/`: only `/compile-sources` writes there, and only `/ask-compendium` writes `compendium/qna/`.
+**Where it goes.** Save it as `compendium/study/<course>/practicas/<slug>/<slug>.ipynb`. The course is the `courses` value shared by most of the seed Concepts, or the first seed's first course when none is shared. `<slug>` is a short lowercase kebab-case name for the question. Create the folder if it is missing: each notebook lives in a folder named like itself, so every related file stays together. Beside the notebook, Obsidian's jupymd plugin keeps a paired `<slug>.md` for the owner; never read, edit, create or delete it. This matches the existing `compendium/study/big-data-science/` and `compendium/study/probabilidad-estadistica/` folders. Write nowhere else under `compendium/`: only `/compile-sources` writes there, only `/ask-compendium` writes `compendium/qna/`, and only the study skills write `compendium/study/`.
 
 **How to build it.** Write the cells as a JSON list in a scratch file outside the repository, then run the helper. Use the scratchpad directory when one is provided.
 
 ```bash
-python3 .agents/shared/py/make_notebook.py <scratch>/cells.json study/<course>/practicas/<slug>.ipynb
+python3 .agents/shared/py/make_notebook.py <scratch>/cells.json compendium/study/<course>/practicas/<slug>/<slug>.ipynb
 ```
 
 Each cell is `{"type": "markdown" | "code", "source": "..."}`. The helper writes valid nbformat 4 with a Python 3 kernel.
@@ -71,7 +71,7 @@ Each cell is `{"type": "markdown" | "code", "source": "..."}`. The helper writes
 **Cell order.** Follow this order.
 
 1. **Title and statement** (markdown): `# <Título>`, the question quoted in a blockquote, and the data given.
-2. **Mapa de conocimientos** (markdown): every consulted Concept as a relative link, with one line on why it is needed. From `study/<course>/practicas/`, a Concept is `../../../compendium/concepts/<slug>.md`. Also list the Examples read, and any Concept that was considered and left out.
+2. **Mapa de conocimientos** (markdown): every consulted Concept as a relative link, with one line on why it is needed. From `compendium/study/<course>/practicas/<slug>/`, a Concept is `../../../../concepts/<slug>.md`. Also list the Examples read, and any Concept that was considered and left out.
 3. **Glosario de la pregunta** (markdown table): each term, its symbol, and its meaning, taken from the course glossary or the Concept titles.
 4. **Teoría** (markdown): only the formulas this problem needs, in display math `$$ ... $$`, each named before it.
 5. **Guía para leer las fórmulas** (markdown table): for each formula, a table with the columns `Símbolo | Lectura | Significado`. Read the formula aloud in words, and say what each symbol stands for in this problem. Explain each notation the first time it appears.
@@ -88,7 +88,7 @@ Each cell is `{"type": "markdown" | "code", "source": "..."}`. The helper writes
 Execute it end to end with the project environment, which has `nbconvert` and the example libraries:
 
 ```bash
-.venv/bin/python -m nbconvert --to notebook --execute --inplace study/<course>/practicas/<slug>.ipynb
+.venv/bin/python -m nbconvert --to notebook --execute --inplace compendium/study/<course>/practicas/<slug>/<slug>.ipynb
 ```
 
 If `.venv` is missing, run `uv sync --group examples` first. Confirm that no cell failed and that every `assert` passed. Keep the outputs by default, because they are the proof. Clear them only when the user asks.

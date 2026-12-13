@@ -38,8 +38,8 @@ while IFS= read -r link; do
     concepts/*) slug="${target#concepts/}"
       [ -f "$vault/$target.md" ] || err "unresolved link: [[$link]]"
       grep -qxF "$slug" <<<"$concepts" || err "cited but not in concepts: $slug" ;;
-    examples/*) name="${target#examples/}"
-      [ -f "$vault/$target.ipynb" ] || err "unresolved link: [[$link]]"
+    examples/*) name="${target#examples/}"; name="${name%%/*}"
+      [ -f "$vault/examples/$name/$name.ipynb" ] || err "unresolved link: [[$link]]"
       grep -qxF "$name" <<<"$examples" || err "cited but not in examples: $name" ;;
     *) [ -f "$vault/$target.md" ] || [ -f "$vault/$target" ] || err "unresolved link: [[$link]]" ;;
   esac

@@ -35,8 +35,8 @@ Modela llamadas a un centro de atención al cliente, errores de tipeo por págin
 
 ## Ejemplos
 
-- [[examples/distribuciones_discretas_y_continuas]]: muestras de seis distribuciones frente a su PMF o PDF, sus medias y varianzas, y binomial ≈ Poisson
-- [[examples/exponencial_falta_de_memoria]]: tiempos entre llegadas de un proceso de Poisson y la falta de memoria de la exponencial
+- [[examples/distribuciones_discretas_y_continuas/distribuciones_discretas_y_continuas]]: muestras de seis distribuciones frente a su PMF o PDF, sus medias y varianzas, y binomial ≈ Poisson
+- [[examples/exponencial_falta_de_memoria/exponencial_falta_de_memoria]]: tiempos entre llegadas de un proceso de Poisson y la falta de memoria de la exponencial
 
 ## Relacionados
 

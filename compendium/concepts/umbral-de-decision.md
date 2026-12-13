@@ -35,7 +35,7 @@ Se elige con criterios de negocio según el coste de cada error: bajo cuando un 
 
 ## Ejemplos
 
-- [[examples/metricas_clasificacion_regresion_logistica]]: construye la curva ROC recorriendo umbrales de decisión a mano, compara el AUC de varios modelos y muestra que el AUC no fija el umbral.
+- [[examples/metricas_clasificacion_regresion_logistica/metricas_clasificacion_regresion_logistica]]: construye la curva ROC recorriendo umbrales de decisión a mano, compara el AUC de varios modelos y muestra que el AUC no fija el umbral.
 
 ## Relacionados
 

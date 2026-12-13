@@ -40,10 +40,10 @@ En la validación cruzada k-fold el conjunto de datos se divide en k subconjunto
 
 ## Ejemplos
 
-- [[examples/sobreajuste_grado_polinomial_y_curvas_de_aprendizaje]]: polinomios de grado 1, 4 y 15 con R² de entrenamiento frente a validación cruzada, y curvas de aprendizaje que distinguen alto sesgo de alta varianza
-- [[examples/seleccion_de_modelo_regresion_con_validacion_cruzada]]: lineal, Ridge, Lasso y polinomial de grado 2 comparadas con R² de test y validación cruzada de 5 pliegues, con variables colineales
-- [[examples/bosque_aleatorio_validacion_cruzada_vinos]]: Random Forest sobre el dataset de vinos con validación cruzada estratificada, importancia de variables y comparación con una regresión logística de referencia.
-- [[examples/exactitud_test_pequeno_vs_validacion_cruzada]]: cómo varía la exactitud en un test de 30 casos según la semilla de la división, frente a la estabilidad de la validación cruzada estratificada.
+- [[examples/sobreajuste_grado_polinomial_y_curvas_de_aprendizaje/sobreajuste_grado_polinomial_y_curvas_de_aprendizaje]]: polinomios de grado 1, 4 y 15 con R² de entrenamiento frente a validación cruzada, y curvas de aprendizaje que distinguen alto sesgo de alta varianza
+- [[examples/seleccion_de_modelo_regresion_con_validacion_cruzada/seleccion_de_modelo_regresion_con_validacion_cruzada]]: lineal, Ridge, Lasso y polinomial de grado 2 comparadas con R² de test y validación cruzada de 5 pliegues, con variables colineales
+- [[examples/bosque_aleatorio_validacion_cruzada_vinos/bosque_aleatorio_validacion_cruzada_vinos]]: Random Forest sobre el dataset de vinos con validación cruzada estratificada, importancia de variables y comparación con una regresión logística de referencia.
+- [[examples/exactitud_test_pequeno_vs_validacion_cruzada/exactitud_test_pequeno_vs_validacion_cruzada]]: cómo varía la exactitud en un test de 30 casos según la semilla de la división, frente a la estabilidad de la validación cruzada estratificada.
 
 ## Relacionados
 

@@ -33,7 +33,7 @@ En medicina se describen las pruebas diagnósticas con sensibilidad y especifici
 
 ## Ejemplos
 
-- [[examples/metricas_clasificacion_regresion_logistica]]: matriz de confusión y métricas de una regresión logística, Fβ y el efecto del umbral
+- [[examples/metricas_clasificacion_regresion_logistica/metricas_clasificacion_regresion_logistica]]: matriz de confusión y métricas de una regresión logística, Fβ y el efecto del umbral
 
 ## Relacionados
 

@@ -36,8 +36,8 @@ Sobre dígitos manuscritos, tanto un Random Forest como un Gradient Boosting sup
 
 ## Ejemplos
 
-- [[examples/bosque_aleatorio_y_bagging]]: muestra una muestra bootstrap con puntos repetidos y omitidos, y compara un árbol único con bagging y un bosque aleatorio en test y en sus regiones de decisión.
-- [[examples/bagging_vs_boosting]]: compara un árbol, bagging, Random Forest y Gradient Boosting, y sigue la pérdida del boosting por iteración y según learning_rate
+- [[examples/bosque_aleatorio_y_bagging/bosque_aleatorio_y_bagging]]: muestra una muestra bootstrap con puntos repetidos y omitidos, y compara un árbol único con bagging y un bosque aleatorio en test y en sus regiones de decisión.
+- [[examples/bagging_vs_boosting/bagging_vs_boosting]]: compara un árbol, bagging, Random Forest y Gradient Boosting, y sigue la pérdida del boosting por iteración y según learning_rate
 
 ## Relacionados
 

@@ -33,7 +33,7 @@ Se rechaza H₀ cuando el valor p es inferior a un umbral como 0,05.[^1][^2]
 
 ## Ejemplos
 
-- [[examples/prueba_ab_tasa_conversion]]: prueba A/B de tasas de conversión, distribución del valor p bajo H₀ y potencia
+- [[examples/prueba_ab_tasa_conversion/prueba_ab_tasa_conversion]]: prueba A/B de tasas de conversión, distribución del valor p bajo H₀ y potencia
 
 ## Relacionados
 

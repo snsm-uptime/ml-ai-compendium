@@ -40,7 +40,7 @@ Keep the run cache path as `<cache>` and track the step with `.agents/shared/sh/
 11. **Write.** For each Course with approved Concepts or Examples, write `<cache>/write/<course>.json` (`run_time` plus the approved items assigned to that Course, each with its proposal data and answer). When Examples are approved: `uv add --group examples <lib>` for each approved new library, then `.agents/shared/sh/compile-preflight.sh --examples` (exit 3 → stop, cache kept). Then one writer subagent per Course in parallel (`writer.md`, given `<cache>` and `<course>`). Afterwards:
     - merge every `written.<course>.json` into `<cache>/written.json`;
     - run `.agents/shared/sh/concept-check.sh` on every written Concept and put findings in the report;
-    - for each Derived Example, `.agents/shared/sh/derived-check.sh <cache>/extract/<course>/graded/<file>.txt compendium/examples/<name>.ipynb`; on any overlap delete the notebook, remove its `## Ejemplos` line and report it as failed.
+    - for each Derived Example, `.agents/shared/sh/derived-check.sh <cache>/extract/<course>/graded/<file>.txt compendium/examples/<name>/<name>.ipynb`; on any overlap delete the notebook and its folder, remove its `## Ejemplos` line and report it as failed.
     Step `write`.
 12. **Glossaries and rejections.** Invoke `harness:domain-modeling` once, passing the approved Glosarios entries with their owning Course and the relationships, and say: these terms, owners and clashes were **already decided by the owner in the Glosarios round** (see `docs/adr/0001-compile-sources-writes-glossaries-non-interactively.md`); write them without re-asking ownership or challenging terms; only flag a conflict with an existing entry (flags go to the report). It writes:
     - `compendium/sources/<course>/GLOSSARY.md` in the contract format: `# <Course>`, a one-sentence scope, `## <Área>` headings sorted alphabetically, entries sorted alphabetically, `**<Término>** (<English name>):`, the definition, `_Avoid_:` only for a real synonym, `Concepto: [[concepts/<slug>]]`;
@@ -77,7 +77,7 @@ A rebuild restructures existing content to current conventions without reading S
    Step `check`.
 3. **Confirm.** Show the convention that changed and the file counts per Course, then one single-select question: `Reconstruir N archivos` (Recomendado) / `Cancelar`. Cancelar → stop with no writes and delete the cache. Step `plan`.
 4. **Index.** When a Source Index is nonconforming: `.agents/shared/sh/sources-sync.sh <course> <run-time> --index-only`.
-5. **Rebuild.** One rebuild writer subagent per Course (`rebuild-writer.md`, given `<cache>`, `<course>`, the convention and its file list). For each rebuilt file in `<cache>/rebuild/`: `.agents/shared/sh/rebuild-compare.sh <original> <rebuilt>` must pass, otherwise keep the original and flag the file. A passing Concept replaces the original. A passing Example goes through `.agents/shared/sh/example-run.sh <cache>/rebuild/examples/<name>.ipynb compendium/examples/<name>.ipynb`, which leaves the original on failure. Step `write`.
+5. **Rebuild.** One rebuild writer subagent per Course (`rebuild-writer.md`, given `<cache>`, `<course>`, the convention and its file list). For each rebuilt file in `<cache>/rebuild/`: `.agents/shared/sh/rebuild-compare.sh <original> <rebuilt>` must pass, otherwise keep the original and flag the file. A passing Concept replaces the original. A passing Example goes through `.agents/shared/sh/example-run.sh <cache>/rebuild/examples/<name>/<name>.ipynb compendium/examples/<name>/<name>.ipynb`, which leaves the original on failure. Step `write`.
 6. **Glossaries.** Pass nonconforming Course Glossaries to `harness:domain-modeling` to restructure in the contract format without changing any entry's wording; check each with `.agents/shared/sh/rebuild-compare.sh`. Step `glossary`.
 7. **Report** (files rebuilt, flags from `rebuild-flags.json`, failed Examples, skipped Courses), then `.agents/shared/sh/run-cache.sh done <cache>`.
 
@@ -91,7 +91,7 @@ Build `<cache>/report.md` as the run goes, and print it at the end in Spanish, o
 ## <course>
 - Archivos modificados: N
   - concepts/<slug>.md (nuevo|actualizado|reconstruido)
-  - examples/<name>.ipynb
+  - examples/<name>/<name>.ipynb
 - Ejemplos fallidos: <name>: <last error line>
 - Rechazados: N (<keys>)
 - Sin esquema (rangos fijos): <file>

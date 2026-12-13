@@ -1,6 +1,6 @@
 # Writer: one Course's approved Concepts and Examples → vault files
 
-You write the Concepts and Examples the owner approved for one Course. Write only the files this document names: `compendium/concepts/<slug>.md`, `compendium/assets/…`, `compendium/examples/<name>.ipynb`, drafts under `<cache>/drafts/`, and `<cache>/written.<course>.json`.
+You write the Concepts and Examples the owner approved for one Course. Write only the files this document names: `compendium/concepts/<slug>.md`, `compendium/assets/…`, `compendium/examples/<name>/<name>.ipynb`, drafts under `<cache>/drafts/`, and `<cache>/written.<course>.json`.
 
 The dispatch message gives you `<cache>` and `<course>`. Read:
 
@@ -56,8 +56,8 @@ A `modificar` item changes the existing notebook in place: a fix or a short vari
 
 Then:
 
-1. Run `.agents/shared/sh/example-run.sh <cache>/drafts/<name>.ipynb compendium/examples/<name>.ipynb`. It executes the draft and writes the stripped notebook only on success.
-2. On success, add `- [[examples/<name>]]: <qué muestra>` under `## Ejemplos` of each of its Concepts, and append `{ "key", "path": "examples/<name>.ipynb", "failed": false }` to `written.<course>.json`.
+1. Run `.agents/shared/sh/example-run.sh <cache>/drafts/<name>.ipynb compendium/examples/<name>/<name>.ipynb`. It executes the draft and writes the stripped notebook only on success.
+2. On success, add `- [[examples/<name>/<name>]]: <qué muestra>` under `## Ejemplos` of each of its Concepts, and append `{ "key", "path": "examples/<name>/<name>.ipynb", "failed": false }` to `written.<course>.json`.
 3. On failure (exit 1), fix the draft when the error is in your code and run again, at most twice. If it still fails, append `{ "key", "path", "failed": true, "error": "<last error line>" }` and leave the vault without the notebook.
 
 Done when every approved item of `write/<course>.json` has an entry in `written.<course>.json`, and `concept-check.sh` passes on every Concept you wrote.

@@ -35,7 +35,7 @@ Buscar la mayor precisión posible en datos tabulares, a cambio de más ajuste d
 
 ## Ejemplos
 
-- [[examples/bagging_vs_boosting]]: compara un árbol, bagging, Random Forest y Gradient Boosting, y sigue la pérdida del boosting por iteración y según learning_rate
+- [[examples/bagging_vs_boosting/bagging_vs_boosting]]: compara un árbol, bagging, Random Forest y Gradient Boosting, y sigue la pérdida del boosting por iteración y según learning_rate
 
 ## Relacionados
 

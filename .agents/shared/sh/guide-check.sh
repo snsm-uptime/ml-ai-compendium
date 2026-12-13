@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Check the canvas of a course guide made by /create-guide.
-# A guide is backed by compendium/canvas/guide-<course>-<YYYYMMDDHHMM>.canvas.
+# A guide is backed by compendium/study/<course>/<name>/guide-<course>-<YYYYMMDDHHMM>.canvas,
+# next to the guide notebook <name>.ipynb.
 # Errors (exit 1): no such canvas, a Concept of the course pool missing from it,
 # or canvas-check.sh failing (invalid JSON, broken links, or stale Concepts).
 # Usage: guide-check.sh <course> [vault-dir]   (default vault: compendium)
@@ -10,9 +11,9 @@ course="${1:-}"
 vault="${2:-compendium}"
 [ -n "$course" ] || { echo "usage: guide-check.sh <course> [vault-dir]" >&2; exit 2; }
 
-canvas="$(ls -1 "$vault/canvas/guide-$course-"[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9].canvas 2>/dev/null | tail -1 || true)"
+canvas="$(ls -1 "$vault/study/$course/"*/"guide-$course-"[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9].canvas 2>/dev/null | tail -1 || true)"
 if [ -z "$canvas" ]; then
-  echo "error: no guide canvas for $course: expected $vault/canvas/guide-$course-<YYYYMMDDHHMM>.canvas"
+  echo "error: no guide canvas for $course: expected $vault/study/$course/<name>/guide-$course-<YYYYMMDDHHMM>.canvas"
   exit 1
 fi
 

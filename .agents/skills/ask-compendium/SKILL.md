@@ -38,7 +38,7 @@ Walk the graph in the frontmatter: `dependencies` are what a Concept builds on, 
 
 ## 4. Read
 
-Read each chosen Concept in full, including `## Discrepancias` when present. Its `## Ejemplos` lines name its Examples; `grep -l <slug> compendium/examples/*.ipynb` finds the rest. Open an Example with `example-text.sh <notebook>` when the question turns on behaviour, a number, a comparison or code: the stored outputs are the evidence, so quote them as they are.
+Read each chosen Concept in full, including `## Discrepancias` when present. Its `## Ejemplos` lines name its Examples; `grep -l <slug> compendium/examples/*/*.ipynb` finds the rest. Open an Example with `example-text.sh <notebook>` when the question turns on behaviour, a number, a comparison or code: the stored outputs are the evidence, so quote them as they are.
 
 Footnotes marked `⚠️ Fuente externa` come from outside the owner's Source Material; note which claims rest only on them.
 

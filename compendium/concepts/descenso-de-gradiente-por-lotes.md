@@ -29,7 +29,7 @@ Al necesitar todo el conjunto de datos en cada paso, el descenso por lotes es es
 
 ## Ejemplos
 
-- [[examples/descenso_de_gradiente_por_lotes_estocastico_y_minilotes]]: regresión lineal por mínimos cuadrados ajustada con descenso por lotes, estocástico y por minilotes: trayectorias sobre las curvas de nivel del MSE, pérdida por época y ruido final
+- [[examples/descenso_de_gradiente_por_lotes_estocastico_y_minilotes/descenso_de_gradiente_por_lotes_estocastico_y_minilotes]]: regresión lineal por mínimos cuadrados ajustada con descenso por lotes, estocástico y por minilotes: trayectorias sobre las curvas de nivel del MSE, pérdida por época y ruido final
 
 ## Relacionados
 

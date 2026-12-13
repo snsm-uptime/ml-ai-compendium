@@ -43,7 +43,7 @@ Proporciones habituales en la división tradicional son 70–80 % para entrenami
 
 ## Ejemplos
 
-- [[examples/exactitud_test_pequeno_vs_validacion_cruzada]]: cómo varía la exactitud en un test de 30 casos según la semilla de la división, frente a la estabilidad de la validación cruzada estratificada.
+- [[examples/exactitud_test_pequeno_vs_validacion_cruzada/exactitud_test_pequeno_vs_validacion_cruzada]]: cómo varía la exactitud en un test de 30 casos según la semilla de la división, frente a la estabilidad de la validación cruzada estratificada.
 
 ## Relacionados
 

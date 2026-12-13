@@ -31,8 +31,8 @@ El AUC de una curva ROC se puede calcular integrando la curva con la regla del t
 
 ## Ejemplos
 
-- [[examples/integracion_numerica_riemann_trapecio_simpson]]: Riemann (izquierda, derecha y punto medio), trapecio y Simpson sobre ∫₀² x·eˣ dx, con errores absoluto y relativo y el orden de convergencia leído en una gráfica log-log
-- [[examples/auc_roc_con_regla_del_trapecio]]: curva ROC construida recorriendo umbrales y AUC integrado con la regla del trapecio, igual a roc_auc_score; con pocos umbrales el área queda por debajo
+- [[examples/integracion_numerica_riemann_trapecio_simpson/integracion_numerica_riemann_trapecio_simpson]]: Riemann (izquierda, derecha y punto medio), trapecio y Simpson sobre ∫₀² x·eˣ dx, con errores absoluto y relativo y el orden de convergencia leído en una gráfica log-log
+- [[examples/auc_roc_con_regla_del_trapecio/auc_roc_con_regla_del_trapecio]]: curva ROC construida recorriendo umbrales y AUC integrado con la regla del trapecio, igual a roc_auc_score; con pocos umbrales el área queda por debajo
 
 ## Relacionados
 

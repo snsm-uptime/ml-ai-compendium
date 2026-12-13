@@ -38,7 +38,7 @@ En la regresión logística con dos variables, la frontera es $w_0 + w_1x_1 + w_
 
 ## Ejemplos
 
-- [[examples/regresion_logistica_desde_cero]]: regresión logística con numpy: sigmoide, log-loss, gradiente comprobado con diferencias finitas, evolución de la frontera de decisión y comparación con LogisticRegression con y sin L2
+- [[examples/regresion_logistica_desde_cero/regresion_logistica_desde_cero]]: regresión logística con numpy: sigmoide, log-loss, gradiente comprobado con diferencias finitas, evolución de la frontera de decisión y comparación con LogisticRegression con y sin L2
 
 ## Relacionados
 

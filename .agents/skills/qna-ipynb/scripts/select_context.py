@@ -120,7 +120,7 @@ def parse_concept(path):
          if l.startswith("> ") and not l.startswith("> [!")),
         "",
     )
-    examples = sorted(set(re.findall(r"\[\[examples/([^\]|#]+)", body)))
+    examples = sorted(set(re.findall(r"\[\[examples/([^\]|#/]+)", body)))
 
     return {
         "slug": path.stem,
@@ -267,7 +267,7 @@ def select(all_concepts, args):
 
 
 def example_exists(name):
-    return any((EXAMPLES / f"{name}{ext}").exists() for ext in (".ipynb", ".md"))
+    return (EXAMPLES / name / f"{name}.ipynb").exists()
 
 
 def render(chosen, question):

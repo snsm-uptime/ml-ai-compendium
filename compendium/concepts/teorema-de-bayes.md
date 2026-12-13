@@ -39,7 +39,7 @@ Se aplica para calcular la probabilidad de padecer una enfermedad tras un result
 
 ## Ejemplos
 
-- [[examples/bayes_tasa_base_prueba_diagnostica]]: posterior de una prueba diagnóstica, efecto de la tasa base y pruebas encadenadas
+- [[examples/bayes_tasa_base_prueba_diagnostica/bayes_tasa_base_prueba_diagnostica]]: posterior de una prueba diagnóstica, efecto de la tasa base y pruebas encadenadas
 
 ## Relacionados
 

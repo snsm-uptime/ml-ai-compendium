@@ -33,7 +33,7 @@ Se elige la profundidad o $\alpha$ más pequeños a partir de los cuales la mét
 
 ## Ejemplos
 
-- [[examples/poda_coste_complejidad]]: elige max_depth con validación cruzada y recorre el camino de poda por coste-complejidad, graficando accuracy y número de hojas frente a α
+- [[examples/poda_coste_complejidad/poda_coste_complejidad]]: elige max_depth con validación cruzada y recorre el camino de poda por coste-complejidad, graficando accuracy y número de hojas frente a α
 
 ## Relacionados
 

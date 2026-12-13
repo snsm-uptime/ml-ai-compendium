@@ -33,7 +33,7 @@ Si el modelo de referencia rinde casi igual que el elegido, las clases son basta
 
 ## Ejemplos
 
-- [[examples/bosque_aleatorio_validacion_cruzada_vinos]]: Random Forest sobre el dataset de vinos con validación cruzada estratificada, importancia de variables y comparación con una regresión logística de referencia.
+- [[examples/bosque_aleatorio_validacion_cruzada_vinos/bosque_aleatorio_validacion_cruzada_vinos]]: Random Forest sobre el dataset de vinos con validación cruzada estratificada, importancia de variables y comparación con una regresión logística de referencia.
 
 ## Relacionados
 

@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/Users/sebastiansotom/Documents/github/mstr/ml-ai-compendium/.venv/bin/python",
+    "-m",
+    "ipykernel_launcher",
+    "-f",
+    "{connection_file}"
+  ],
+  "display_name": "Python (.venv)",
+  "language": "python",
+  "metadata": {
+    "jupymd": {
+      "managed": true,
+      "interpreter": "/Users/sebastiansotom/Documents/github/mstr/ml-ai-compendium/.venv/bin/python"
+    }
+  }
+}

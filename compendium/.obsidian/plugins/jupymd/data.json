@@ -1,0 +1,8 @@
+{
+  "autoSync": true,
+  "bidirectionalSync": false,
+  "autoConvertToNotebookOnRun": true,
+  "toolingPython": "/Users/sebastiansotom/Documents/github/mstr/ml-ai-compendium/.venv/bin/python",
+  "notebookEditorCommand": "jupyter-lab",
+  "enableCodeBlocks": true
+}

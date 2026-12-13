@@ -34,7 +34,7 @@ Un modelo que responde 0.5 a todo tiene pérdida $\ln 2 \approx 0.693$, la refer
 
 ## Ejemplos
 
-- [[examples/regresion_logistica_desde_cero]]: regresión logística con numpy: sigmoide, log-loss, gradiente comprobado con diferencias finitas, evolución de la frontera de decisión y comparación con LogisticRegression con y sin L2
+- [[examples/regresion_logistica_desde_cero/regresion_logistica_desde_cero]]: regresión logística con numpy: sigmoide, log-loss, gradiente comprobado con diferencias finitas, evolución de la frontera de decisión y comparación con LogisticRegression con y sin L2
 
 ## Relacionados
 

@@ -35,7 +35,7 @@ Conviene cuando importa el error relativo o y varía en órdenes de magnitud; no
 
 ## Ejemplos
 
-- [[examples/metricas_de_regresion_y_valores_atipicos]]: MAE, MSE, RMSE, MAPE y R² a mano y con scikit-learn, y cómo reaccionan a valores atípicos y a valores reales cercanos a cero
+- [[examples/metricas_de_regresion_y_valores_atipicos/metricas_de_regresion_y_valores_atipicos]]: MAE, MSE, RMSE, MAPE y R² a mano y con scikit-learn, y cómo reaccionan a valores atípicos y a valores reales cercanos a cero
 
 ## Relacionados
 

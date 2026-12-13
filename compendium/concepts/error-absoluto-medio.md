@@ -35,7 +35,7 @@ Se expresa en las mismas unidades que los datos, por lo que no sirve para compar
 
 ## Ejemplos
 
-- [[examples/metricas_de_regresion_y_valores_atipicos]]: MAE, MSE, RMSE, MAPE y R² a mano y con scikit-learn, y cómo reaccionan a valores atípicos y a valores reales cercanos a cero
+- [[examples/metricas_de_regresion_y_valores_atipicos/metricas_de_regresion_y_valores_atipicos]]: MAE, MSE, RMSE, MAPE y R² a mano y con scikit-learn, y cómo reaccionan a valores atípicos y a valores reales cercanos a cero
 
 ## Relacionados
 

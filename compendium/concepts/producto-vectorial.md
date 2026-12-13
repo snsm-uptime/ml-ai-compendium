@@ -33,7 +33,7 @@ En mecánica el producto vectorial se usa para calcular el torque y el momento a
 
 ## Ejemplos
 
-- [[examples/operaciones_con_vectores_y_producto_escalar]]: suma, norma, productos escalar y vectorial, regla del paralelogramo y coseno entre vectores alineados, perpendiculares y opuestos
+- [[examples/operaciones_con_vectores_y_producto_escalar/operaciones_con_vectores_y_producto_escalar]]: suma, norma, productos escalar y vectorial, regla del paralelogramo y coseno entre vectores alineados, perpendiculares y opuestos
 
 ## Relacionados
 

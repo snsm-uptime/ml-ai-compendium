@@ -35,7 +35,7 @@ Modela un número aleatorio en [0, 1], un tiempo de espera entre dos límites, e
 
 ## Ejemplos
 
-- [[examples/distribuciones_discretas_y_continuas]]: muestras de seis distribuciones frente a su PMF o PDF, sus medias y varianzas, y binomial ≈ Poisson
+- [[examples/distribuciones_discretas_y_continuas/distribuciones_discretas_y_continuas]]: muestras de seis distribuciones frente a su PMF o PDF, sus medias y varianzas, y binomial ≈ Poisson
 
 ## Relacionados
 

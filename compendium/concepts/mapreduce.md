@@ -31,7 +31,7 @@ Por el constante movimiento de datos entre fases es poco adecuado para algoritmo
 
 ## Ejemplos
 
-- [[examples/mapreduce_conteo_de_palabras]]: fases map, shuffle y reduce que cuentan palabras de un corpus repartido y coinciden con el conteo secuencial.
+- [[examples/mapreduce_conteo_de_palabras/mapreduce_conteo_de_palabras]]: fases map, shuffle y reduce que cuentan palabras de un corpus repartido y coinciden con el conteo secuencial.
 
 ## Relacionados
 

@@ -37,7 +37,7 @@ Ridge y Lasso ayudan a estabilizar los coeficientes en presencia de multicolinea
 
 ## Ejemplos
 
-- [[examples/seleccion_de_modelo_regresion_con_validacion_cruzada]]: lineal, Ridge, Lasso y polinomial de grado 2 comparadas con R² de test y validación cruzada de 5 pliegues, con variables colineales
+- [[examples/seleccion_de_modelo_regresion_con_validacion_cruzada/seleccion_de_modelo_regresion_con_validacion_cruzada]]: lineal, Ridge, Lasso y polinomial de grado 2 comparadas con R² de test y validación cruzada de 5 pliegues, con variables colineales
 
 ## Relacionados
 

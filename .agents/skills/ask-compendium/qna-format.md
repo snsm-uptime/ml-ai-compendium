@@ -18,7 +18,7 @@ validated: <YYYY-MM-DDTHH:MM-06:00>
 
 ## Respuesta
 
-<the condensed conclusion, every claim cited with [[concepts/<slug>]] or [[examples/<name>]]>
+<the condensed conclusion, every claim cited with [[concepts/<slug>]] or [[examples/<name>/<name>]]>
 
 ## Visual
 

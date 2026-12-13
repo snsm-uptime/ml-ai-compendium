@@ -33,7 +33,7 @@ Una desviación estándar baja indica que los valores tienden a estar cerca de l
 
 ## Ejemplos
 
-- [[examples/estadisticos_descriptivos_dos_variables]]: media, varianza, desviación estándar, covarianza y correlación de dos variables sintéticas, y estandarización con el Z-Score
+- [[examples/estadisticos_descriptivos_dos_variables/estadisticos_descriptivos_dos_variables]]: media, varianza, desviación estándar, covarianza y correlación de dos variables sintéticas, y estandarización con el Z-Score
 
 ## Relacionados
 

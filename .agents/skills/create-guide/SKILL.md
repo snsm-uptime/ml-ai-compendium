@@ -37,8 +37,10 @@ rg -N -o '^dependencies:\s*\[(.*)\]' -r '$1' compendium/concepts/<slug>.md
 
 ## Build the notebook
 
+Every guide lives in a folder named like its notebook: the notebook, its canvas and any helper files stay together. Beside the notebook, Obsidian's jupymd plugin keeps a paired `<name>.md` for the owner. Never read, edit, create or delete that `.md`; a change in it came from the owner.
+
 1. Write the notebook cells as a JSON list in the scratchpad directory, not in the repository. Each cell is `{"type": "markdown" | "code", "source": "..."}`:
-   - a markdown title and a short course map linking each Concept with a relative link (from `study/$COURSE-NAME/`, a Concept is `../../compendium/concepts/<slug>.md`);
+   - a markdown title and a short course map linking each Concept with a relative link (from `compendium/study/$COURSE-NAME/guide-$COURSE-NAME/`, a Concept is `../../../concepts/<slug>.md`);
    - for each Concept, in order: an explanation in markdown, the formulas in display math, and a code cell that runs a small demonstration with `assert` or a printed result;
    - an interactive check after each topic: a code cell with a question and an `assert` on the student's answer, written so it reports the result instead of stopping the notebook;
    - a final summary and quiz.
@@ -46,18 +48,18 @@ rg -N -o '^dependencies:\s*\[(.*)\]' -r '$1' compendium/concepts/<slug>.md
 2. Build the file with the shared helper:
 
 ```bash
-python3 .agents/shared/py/make_notebook.py <scratch>/cells.json study/$COURSE-NAME/guide.ipynb
+python3 .agents/shared/py/make_notebook.py <scratch>/cells.json compendium/study/$COURSE-NAME/guide-$COURSE-NAME/guide-$COURSE-NAME.ipynb
 ```
 
 3. Execute it with the project environment, so every cell runs end to end:
 
 ```bash
-.venv/bin/python -m nbconvert --to notebook --execute --inplace study/$COURSE-NAME/guide.ipynb
+.venv/bin/python -m nbconvert --to notebook --execute --inplace compendium/study/$COURSE-NAME/guide-$COURSE-NAME/guide-$COURSE-NAME.ipynb
 ```
 
 If `.venv` is missing, run `uv sync --group examples` first. If a cell fails, fix the cells and rebuild. Never report a guide as working when its execution failed.
 
-4. Draw the guide's canvas, required for every guide. Save it as `compendium/canvas/guide-$COURSE-NAME-<YYYYMMDDHHMM>.canvas`, with the Costa Rica time it was drawn (`TZ=America/Costa_Rica date '+%Y%m%d%H%M'`); never overwrite an earlier one. Follow [canvas-format.md](../ask-compendium/canvas-format.md) for the JSON Canvas rules:
+4. Draw the guide's canvas, required for every guide. Save it in the guide's own folder as `compendium/study/$COURSE-NAME/guide-$COURSE-NAME/guide-$COURSE-NAME-<YYYYMMDDHHMM>.canvas`, with the Costa Rica time it was drawn (`TZ=America/Costa_Rica date '+%Y%m%d%H%M'`); never overwrite an earlier one. Follow [canvas-format.md](../ask-compendium/canvas-format.md) for the JSON Canvas rules:
    - a `file` node for every Concept in the course pool from step 2 (`concepts/<slug>.md`), in the learning order, with an edge from each Concept to those that depend on it;
    - a `text` node at the top with the course title and the number of Concepts;
    - a `group` node per course area when the pool spans several areas.

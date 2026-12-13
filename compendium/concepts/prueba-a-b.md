@@ -33,7 +33,7 @@ Se usa para evaluar un nuevo diseño de página de aterrizaje por su tasa de cli
 
 ## Ejemplos
 
-- [[examples/prueba_ab_tasa_conversion]]: prueba A/B de tasas de conversión, distribución del valor p bajo H₀ y potencia
+- [[examples/prueba_ab_tasa_conversion/prueba_ab_tasa_conversion]]: prueba A/B de tasas de conversión, distribución del valor p bajo H₀ y potencia
 
 ## Relacionados
 

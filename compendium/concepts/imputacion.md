@@ -37,7 +37,7 @@ Se aplica con `SimpleImputer` o `KNNImputer` dentro de un `Pipeline` y la estrat
 
 ## Ejemplos
 
-- [[examples/imputacion_estrategias_pipeline]]: simula faltantes MCAR, MAR y MNAR y compara por validación cruzada media, mediana, constante y KNNImputer dentro de un Pipeline
+- [[examples/imputacion_estrategias_pipeline/imputacion_estrategias_pipeline]]: simula faltantes MCAR, MAR y MNAR y compara por validación cruzada media, mediana, constante y KNNImputer dentro de un Pipeline
 
 ## Relacionados
 

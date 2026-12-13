@@ -31,7 +31,7 @@ El teorema central del límite sostiene gran parte de la inferencia estadística
 
 ## Ejemplos
 
-- [[examples/teorema_central_del_limite_sumas]]: sumas estandarizadas de exponenciales que convergen a la normal y la regla 68-95-99,7
+- [[examples/teorema_central_del_limite_sumas/teorema_central_del_limite_sumas]]: sumas estandarizadas de exponenciales que convergen a la normal y la regla 68-95-99,7
 
 ## Relacionados
 

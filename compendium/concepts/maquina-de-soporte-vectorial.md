@@ -46,8 +46,8 @@ Clases con separación aproximadamente lineal o, con kernel, fronteras curvas en
 
 ## Ejemplos
 
-- [[examples/svm_margen_y_truco_del_kernel]]: dibuja la recta de decisión, el margen y los vectores de soporte de una SVM lineal, y separa datos de una dimensión llevándolos a (x, x²) o con kernels polinómico y RBF.
-- [[examples/svm_margen_kernels_c_gamma]]: SVM lineal en 2D con margen 2/‖w‖ y vectores de soporte, efecto de C en el margen blando, y kernels lineal, polinómico y RBF con barrido de C y γ.
+- [[examples/svm_margen_y_truco_del_kernel/svm_margen_y_truco_del_kernel]]: dibuja la recta de decisión, el margen y los vectores de soporte de una SVM lineal, y separa datos de una dimensión llevándolos a (x, x²) o con kernels polinómico y RBF.
+- [[examples/svm_margen_kernels_c_gamma/svm_margen_kernels_c_gamma]]: SVM lineal en 2D con margen 2/‖w‖ y vectores de soporte, efecto de C en el margen blando, y kernels lineal, polinómico y RBF con barrido de C y γ.
 
 ## Relacionados
 

@@ -36,7 +36,7 @@ C y $\gamma$ interactúan fuertemente y se afinan conjuntamente con `GridSearchC
 
 ## Ejemplos
 
-- [[examples/svm_margen_kernels_c_gamma]]: SVM lineal en 2D con margen 2/‖w‖ y vectores de soporte, efecto de C en el margen blando, y kernels lineal, polinómico y RBF con barrido de C y γ.
+- [[examples/svm_margen_kernels_c_gamma/svm_margen_kernels_c_gamma]]: SVM lineal en 2D con margen 2/‖w‖ y vectores de soporte, efecto de C en el margen blando, y kernels lineal, polinómico y RBF con barrido de C y γ.
 
 ## Relacionados
 

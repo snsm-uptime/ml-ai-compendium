@@ -39,7 +39,7 @@ Es útil cuando es importante detectar todos los positivos, como en la detecció
 
 ## Ejemplos
 
-- [[examples/metricas_clasificacion_regresion_logistica]]: matriz de confusión y métricas de una regresión logística, Fβ y el efecto del umbral
+- [[examples/metricas_clasificacion_regresion_logistica/metricas_clasificacion_regresion_logistica]]: matriz de confusión y métricas de una regresión logística, Fβ y el efecto del umbral
 
 ## Relacionados
 

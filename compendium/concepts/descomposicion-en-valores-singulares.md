@@ -51,7 +51,7 @@ La SVD de la matriz de datos centrada da el PCA; también calcula la pseudoinver
 
 ## Ejemplos
 
-- [[examples/svd_compresion_de_imagenes]]: reconstrucción $U\Sigma V^T$ y compresión de una imagen con las $k$ mayores capas, frente a una imagen de ruido
+- [[examples/svd_compresion_de_imagenes/svd_compresion_de_imagenes]]: reconstrucción $U\Sigma V^T$ y compresión de una imagen con las $k$ mayores capas, frente a una imagen de ruido
 
 ## Relacionados
 

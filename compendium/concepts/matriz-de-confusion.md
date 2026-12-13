@@ -41,8 +41,8 @@ En clasificación multiclase se obtiene con `confusion_matrix` y se acompaña de
 
 ## Ejemplos
 
-- [[examples/metricas_clasificacion_regresion_logistica]]: matriz de confusión y métricas de una regresión logística, Fβ y el efecto del umbral
-- [[examples/f1_multiclase_macro_micro_ponderado]]: Macro, Micro y F1 ponderado a mano desde una matriz multiclase desbalanceada
+- [[examples/metricas_clasificacion_regresion_logistica/metricas_clasificacion_regresion_logistica]]: matriz de confusión y métricas de una regresión logística, Fβ y el efecto del umbral
+- [[examples/f1_multiclase_macro_micro_ponderado/f1_multiclase_macro_micro_ponderado]]: Macro, Micro y F1 ponderado a mano desde una matriz multiclase desbalanceada
 
 ## Relacionados
 

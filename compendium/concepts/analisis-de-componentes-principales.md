@@ -37,8 +37,8 @@ PCA es sensible a la escala de las variables, por eso es común estandarizarlas 
 
 ## Ejemplos
 
-- [[examples/pca_desde_cero_con_autovectores]]: PCA paso a paso sobre el dataset de vinos: covarianza, autovectores, scree plot, umbral del 95 % y proyección en 2D
-- [[examples/pca_antes_de_clasificar_digitos]]: exactitud y tiempo de una regresión logística sobre dígitos con todas las características y tras reducirlas con PCA
+- [[examples/pca_desde_cero_con_autovectores/pca_desde_cero_con_autovectores]]: PCA paso a paso sobre el dataset de vinos: covarianza, autovectores, scree plot, umbral del 95 % y proyección en 2D
+- [[examples/pca_antes_de_clasificar_digitos/pca_antes_de_clasificar_digitos]]: exactitud y tiempo de una regresión logística sobre dígitos con todas las características y tras reducirlas con PCA
 
 ## Relacionados
 

@@ -35,7 +35,7 @@ En un conjunto de datos sobre casas, un vector puede recoger el número de habit
 
 ## Ejemplos
 
-- [[examples/operaciones_con_vectores_y_producto_escalar]]: suma, norma, productos escalar y vectorial, regla del paralelogramo y coseno entre vectores alineados, perpendiculares y opuestos
+- [[examples/operaciones_con_vectores_y_producto_escalar/operaciones_con_vectores_y_producto_escalar]]: suma, norma, productos escalar y vectorial, regla del paralelogramo y coseno entre vectores alineados, perpendiculares y opuestos
 
 ## Relacionados
 

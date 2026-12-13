@@ -33,7 +33,7 @@ Modela lanzamientos repetidos de una moneda, artículos defectuosos en una líne
 
 ## Ejemplos
 
-- [[examples/distribuciones_discretas_y_continuas]]: muestras de seis distribuciones frente a su PMF o PDF, sus medias y varianzas, y binomial ≈ Poisson
+- [[examples/distribuciones_discretas_y_continuas/distribuciones_discretas_y_continuas]]: muestras de seis distribuciones frente a su PMF o PDF, sus medias y varianzas, y binomial ≈ Poisson
 
 ## Relacionados
 

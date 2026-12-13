@@ -35,7 +35,7 @@ Simplifica cálculos y resuelve sistemas lineales: con $u = Pz$, el sistema $Au 
 
 ## Ejemplos
 
-- [[examples/valores_propios_y_diagonalizacion]]: círculo unitario a elipse, valores y vectores propios a mano y con NumPy, $A = PDP^{-1}$ y un sistema resuelto en la base de vectores propios
+- [[examples/valores_propios_y_diagonalizacion/valores_propios_y_diagonalizacion]]: círculo unitario a elipse, valores y vectores propios a mano y con NumPy, $A = PDP^{-1}$ y un sistema resuelto en la base de vectores propios
 
 ## Relacionados
 

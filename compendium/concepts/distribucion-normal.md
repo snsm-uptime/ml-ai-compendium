@@ -39,9 +39,9 @@ Modela alturas de individuos, puntuaciones de examen y errores de medición, y s
 
 ## Ejemplos
 
-- [[examples/distribuciones_discretas_y_continuas]]: muestras de seis distribuciones frente a su PMF o PDF, sus medias y varianzas, y binomial ≈ Poisson
-- [[examples/teorema_central_del_limite_sumas]]: sumas estandarizadas de exponenciales que convergen a la normal y la regla 68-95-99,7
-- [[examples/bondad_de_ajuste_alturas]]: pruebas KS, Anderson-Darling y Shapiro-Wilk y gráficos Q-Q sobre alturas
+- [[examples/distribuciones_discretas_y_continuas/distribuciones_discretas_y_continuas]]: muestras de seis distribuciones frente a su PMF o PDF, sus medias y varianzas, y binomial ≈ Poisson
+- [[examples/teorema_central_del_limite_sumas/teorema_central_del_limite_sumas]]: sumas estandarizadas de exponenciales que convergen a la normal y la regla 68-95-99,7
+- [[examples/bondad_de_ajuste_alturas/bondad_de_ajuste_alturas]]: pruebas KS, Anderson-Darling y Shapiro-Wilk y gráficos Q-Q sobre alturas
 
 ## Relacionados
 
