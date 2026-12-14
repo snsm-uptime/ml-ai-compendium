@@ -1,20 +1,20 @@
 {
-  "nodes": [
-    {"id": "pregunta", "type": "text", "x": 0, "y": 0, "width": 1120, "height": 140, "color": "4", "text": "**¿Para qué sirven las trayectorias de coeficientes de Ridge, Lasso y Elastic Net?**\n\nCada modelo encoge o anula coeficientes de forma distinta al aumentar λ. Ridge conserva todas las variables, Lasso las selecciona y Elastic Net queda entre ambos; `l1_ratio` controla cuánto."},
-    {"id": "regularizacion", "type": "file", "file": "concepts/regularizacion.md", "x": 0, "y": 220, "width": 320, "height": 120},
-    {"id": "regularizacion-l2", "type": "file", "file": "concepts/regularizacion-l2.md", "x": 400, "y": 220, "width": 320, "height": 120},
-    {"id": "regularizacion-l1", "type": "file", "file": "concepts/regularizacion-l1.md", "x": 800, "y": 220, "width": 320, "height": 120},
-    {"id": "ridge", "type": "file", "file": "concepts/regresion-ridge.md", "x": 400, "y": 420, "width": 320, "height": 120, "color": "5"},
-    {"id": "lasso", "type": "file", "file": "concepts/regresion-lasso.md", "x": 800, "y": 420, "width": 320, "height": 120, "color": "2"},
-    {"id": "elastic-net", "type": "file", "file": "concepts/elastic-net.md", "x": 1200, "y": 420, "width": 320, "height": 120, "color": "6"},
-    {"id": "ejemplo", "type": "file", "file": "examples/trayectorias_ridge_lasso_elastic_net/trayectorias_ridge_lasso_elastic_net.ipynb", "x": 800, "y": 620, "width": 320, "height": 120}
-  ],
-  "edges": [
-    {"id": "e-reg-l2", "fromNode": "regularizacion", "toNode": "regularizacion-l2", "fromSide": "right", "toSide": "left", "toEnd": "arrow", "label": "P = Σβ²"},
-    {"id": "e-reg-l1", "fromNode": "regularizacion", "toNode": "regularizacion-l1", "fromSide": "bottom", "toSide": "top", "toEnd": "arrow", "label": "P = Σ|β|"},
-    {"id": "e-l2-ridge", "fromNode": "regularizacion-l2", "toNode": "ridge", "fromSide": "bottom", "toSide": "top", "toEnd": "arrow"},
-    {"id": "e-l1-lasso", "fromNode": "regularizacion-l1", "toNode": "lasso", "fromSide": "bottom", "toSide": "top", "toEnd": "arrow"},
-    {"id": "e-l1-enet", "fromNode": "regularizacion-l1", "toNode": "elastic-net", "fromSide": "bottom", "toSide": "top", "toEnd": "arrow", "label": "mezcla con L2"},
-    {"id": "e-ejemplo", "fromNode": "lasso", "toNode": "ejemplo", "fromSide": "bottom", "toSide": "top", "toEnd": "arrow", "label": "estudio"}
-  ]
+	"nodes":[
+		{"id":"regularizacion","type":"file","file":"concepts/regularizacion.md","x":-1020,"y":220,"width":1340,"height":480},
+		{"id":"elastic-net","type":"file","file":"concepts/elastic-net.md","x":-780,"y":1200,"width":320,"height":120,"color":"6"},
+		{"id":"ejemplo","type":"file","file":"examples/trayectorias_ridge_lasso_elastic_net/trayectorias_ridge_lasso_elastic_net.ipynb","x":-1180,"y":1400,"width":320,"height":120},
+		{"id":"regularizacion-l2","type":"file","file":"concepts/regularizacion-l2.md","x":-160,"y":900,"width":600,"height":420},
+		{"id":"ridge","type":"file","file":"concepts/regresion-ridge.md","x":-250,"y":1400,"width":780,"height":580,"color":"5"},
+		{"id":"regularizacion-l1","type":"file","file":"concepts/regularizacion-l1.md","x":-1340,"y":900,"width":320,"height":120},
+		{"id":"lasso","type":"file","file":"concepts/regresion-lasso.md","x":-1500,"y":1200,"width":320,"height":120,"color":"2"},
+		{"id":"pregunta","type":"text","text":"**¿Para qué sirven las trayectorias de coeficientes de Ridge, Lasso y Elastic Net?**\n\nCada modelo encoge o anula coeficientes de forma distinta al aumentar λ. Ridge conserva todas las variables, Lasso las selecciona y Elastic Net queda entre ambos; `l1_ratio` controla cuánto.","x":-910,"y":0,"width":1120,"height":140,"color":"4"}
+	],
+	"edges":[
+		{"id":"e-reg-l2","fromNode":"regularizacion","fromSide":"bottom","toNode":"regularizacion-l2","toSide":"top","label":"P = Σβ²"},
+		{"id":"e-reg-l1","fromNode":"regularizacion","fromSide":"bottom","toNode":"regularizacion-l1","toSide":"top","label":"P = Σ|β|"},
+		{"id":"e-l2-ridge","fromNode":"regularizacion-l2","fromSide":"bottom","toNode":"ridge","toSide":"top"},
+		{"id":"e-l1-lasso","fromNode":"regularizacion-l1","fromSide":"bottom","toNode":"lasso","toSide":"top"},
+		{"id":"e-l1-enet","fromNode":"regularizacion-l1","fromSide":"bottom","toNode":"elastic-net","toSide":"top","label":"mezcla con L2"},
+		{"id":"e-ejemplo","fromNode":"lasso","fromSide":"bottom","toNode":"ejemplo","toSide":"top","label":"estudio"}
+	]
 }

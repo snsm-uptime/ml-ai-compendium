@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"covarianza","type":"file","file":"concepts/covarianza.md","x":-1020,"y":-300,"width":600,"height":420,"color":"6"},
+		{"id":"vector-propio","type":"file","file":"concepts/vector-propio.md","x":-100,"y":-300,"width":580,"height":420,"color":"6"},
+		{"id":"pca","type":"file","file":"concepts/analisis-de-componentes-principales.md","x":1000,"y":-300,"width":600,"height":420,"color":"6"},
+		{"id":"varianza-explicada","type":"file","file":"concepts/varianza-explicada.md","x":2040,"y":-300,"width":660,"height":420,"color":"6"},
+		{"id":"ejemplo-pca","type":"file","file":"examples/pca_desde_cero_con_autovectores/pca_desde_cero_con_autovectores.ipynb","x":1600,"y":-520,"width":320,"height":120},
+		{"id":"pasos","type":"text","text":"**Pasos de PCA**\n1. Estandarizar (`StandardScaler`)\n2. Matriz de covarianza $\\Sigma$\n3. Autovectores y autovalores de $\\Sigma$\n4. Tomar los $k$ mayores\n5. Proyectar $X_c W$","x":-60,"y":680,"width":420,"height":200},
+		{"id":"valor-propio","type":"file","file":"concepts/valor-propio.md","x":1000,"y":240,"width":600,"height":400,"color":"6"},
+		{"id":"sklearn","type":"text","text":"**En scikit-learn**\n`PCA(n_components=k).fit_transform(X)`\nLa varianza explicada coincidió con la del cálculo manual (`matches sklearn ratios: True`).","x":840,"y":680,"width":420,"height":200},
+		{"id":"escalado-de-variables","type":"file","file":"concepts/escalado-de-variables.md","x":780,"y":960,"width":540,"height":620,"color":"6"},
+		{"id":"diagonalizacion","type":"file","file":"concepts/diagonalizacion.md","x":-120,"y":960,"width":540,"height":620,"color":"6"},
+		{"id":"numeros","type":"text","text":"**Vinos (13 variables)**\n$\\lambda_1=4.732$ (36.2 %), $\\lambda_2=2.511$ (19.2 %)\n10 componentes alcanzan el 95 %","x":2060,"y":680,"width":420,"height":200},
+		{"id":"svd","type":"file","file":"concepts/descomposicion-en-valores-singulares.md","x":2340,"y":1100,"width":540,"height":620,"color":"6"},
+		{"id":"reduccion-de-dimensionalidad","type":"file","file":"concepts/reduccion-de-dimensionalidad.md","x":1660,"y":1100,"width":540,"height":620,"color":"6"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"covarianza","fromSide":"right","toNode":"vector-propio","toSide":"left","label":"se diagonaliza"},
+		{"id":"e2","fromNode":"vector-propio","fromSide":"right","toNode":"pca","toSide":"left","label":"direcciones de máxima varianza"},
+		{"id":"e3","fromNode":"pca","fromSide":"right","toNode":"varianza-explicada","toSide":"left","label":"cuánto conserva cada componente"},
+		{"id":"e4","fromNode":"vector-propio","fromSide":"bottom","toNode":"valor-propio","toSide":"left","fromEnd":"arrow","label":"Av = λv"},
+		{"id":"e5","fromNode":"valor-propio","fromSide":"right","toNode":"varianza-explicada","toSide":"bottom","label":"λi / Σλ"},
+		{"id":"e6","fromNode":"ejemplo-pca","fromSide":"left","toNode":"pca","toSide":"top","label":"comprueba"},
+		{"id":"e7","fromNode":"pasos","fromSide":"right","toNode":"sklearn","toSide":"left"},
+		{"id":"e8","fromNode":"sklearn","fromSide":"right","toNode":"numeros","toSide":"left"},
+		{"id":"e9","fromNode":"diagonalizacion","fromSide":"top","toNode":"pasos","toSide":"bottom","label":"A = PDP⁻¹"},
+		{"id":"e10","fromNode":"escalado-de-variables","fromSide":"top","toNode":"sklearn","toSide":"bottom","label":"antes de PCA"},
+		{"id":"e11","fromNode":"svd","fromSide":"top","toNode":"numeros","toSide":"bottom","label":"otra vía al PCA"},
+		{"id":"e12","fromNode":"reduccion-de-dimensionalidad","fromSide":"top","toNode":"numeros","toSide":"bottom","label":"objetivo"}
+	]
+}

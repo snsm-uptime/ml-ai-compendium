@@ -1,9 +1,9 @@
 {
  "code-knn": {
-  "attempts": 12,
+  "attempts": 14,
   "first": false,
   "last": true,
-  "ts": "2026-12-13 01:54"
+  "ts": "2026-12-14 00:35"
  },
  "ia-01": {
   "attempts": 2,
@@ -114,10 +114,10 @@
   "ts": "2026-12-11 22:39"
  },
  "code-kfold": {
-  "attempts": 3,
+  "attempts": 5,
   "first": false,
   "last": true,
-  "ts": "2026-12-13 01:54"
+  "ts": "2026-12-14 00:35"
  },
  "sup-04": {
   "attempts": 2,
@@ -204,15 +204,21 @@
   "ts": "2026-12-13 01:20"
  },
  "code-kmeans": {
-  "attempts": 4,
+  "attempts": 7,
   "first": false,
   "last": true,
-  "ts": "2026-12-13 01:54"
+  "ts": "2026-12-14 00:36"
  },
  "code-pca": {
+  "attempts": 10,
+  "first": false,
+  "last": true,
+  "ts": "2026-12-14 00:36"
+ },
+ "code-qlearning": {
   "attempts": 1,
   "first": false,
   "last": false,
-  "ts": "2026-12-13 01:54"
+  "ts": "2026-12-14 00:36"
  }
 }
