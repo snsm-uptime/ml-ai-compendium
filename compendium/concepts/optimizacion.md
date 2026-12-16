@@ -5,7 +5,7 @@ tags: [optimizacion]
 dependencies: []
 links: [funcion-objetivo, restriccion, extremo-local, extremo-global, descenso-de-gradiente]
 created: 2026-12-09T19:00-06:00
-updated: 2026-12-09T19:00-06:00
+updated: 2026-12-13T20:08-06:00
 ---
 
 # Optimización
@@ -21,7 +21,7 @@ Optimizar es elegir la mejor alternativa según un criterio de entre un conjunto
 
 ## Formalización
 
-La optimización multivariada busca máximos y mínimos de una función f(x₁, x₂, …, xₙ), considerando múltiples direcciones.[^4]
+La optimización multivariada busca máximos y mínimos de una función f(x₁, x₂, …, xₙ), considerando múltiples direcciones.[^4] Los extremos se clasifican en locales y globales.[^1]
 
 ## Notación
 
@@ -45,6 +45,8 @@ En Machine Learning se optimiza al ajustar pesos minimizando el error, al maximi
 
 - 2026-12-09: creado desde `assets/apuntes.pdf`.
 - 2026-12-09: creado desde `assets/nb1.ipynb`.
+- 2026-12-13: actualizado desde `assets/apuntes.pdf`.
+- 2026-12-13: actualizado desde `assets/nb1.ipynb`.
 
 [^1]: [[sources/calculo-optimizacion/assets/apuntes.pdf#page=7]]
 [^2]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 44.

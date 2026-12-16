@@ -5,7 +5,7 @@ tags: [optimizacion]
 dependencies: [derivada]
 links: [extremo-global, punto-critico, prueba-de-la-segunda-derivada]
 created: 2026-12-09T19:00-06:00
-updated: 2026-12-09T19:00-06:00
+updated: 2026-12-13T20:08-06:00
 ---
 
 # Extremo local
@@ -22,6 +22,8 @@ Un extremo local se juzga solo en un entorno pequeño del punto; todo extremo gl
 ## Formalización
 
 Se encuentran buscando los puntos donde la derivada vale 0, aunque esa condición no basta y se requieren pruebas adicionales como la de la segunda derivada.[^1]
+
+Una función puede tener dos mínimos locales con un máximo local entre ellos.[^4]
 
 ## Notación
 
@@ -43,7 +45,10 @@ Se encuentran buscando los puntos donde la derivada vale 0, aunque esa condició
 
 - 2026-12-09: creado desde `assets/apuntes.pdf`.
 - 2026-12-09: creado desde `assets/nb1.ipynb`.
+- 2026-12-13: actualizado desde `assets/apuntes.pdf`.
+- 2026-12-13: actualizado desde `assets/nb1.ipynb`.
 
 [^1]: [[sources/calculo-optimizacion/assets/apuntes.pdf#page=7]]
 [^2]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 44.
 [^3]: ⚠️ Fuente externa (no provista por el dueño): Brilliant, «Extrema», https://brilliant.org/wiki/extrema/
+[^4]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 45.

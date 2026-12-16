@@ -5,7 +5,7 @@ tags: [calculo]
 dependencies: [integral-indefinida]
 links: [teorema-fundamental-del-calculo, integracion-numerica, suma-de-riemann, area-bajo-la-curva]
 created: 2026-12-09T19:00-06:00
-updated: 2026-12-09T19:00-06:00
+updated: 2026-12-13T20:08-06:00
 ---
 
 # Integral definida
@@ -13,7 +13,7 @@ updated: 2026-12-09T19:00-06:00
 > Número que mide el área neta bajo una curva entre dos límites.
 
 > [!abstract] Definición
-> La integral definida de f entre a y b es un número: el área neta entre la curva y el eje x en el intervalo [a, b], positiva por encima del eje y negativa por debajo.[^1][^2]
+> La integral definida de f entre a y b es un número: el área neta entre la curva y el eje x en el intervalo [a, b], positiva por encima del eje y negativa por debajo.[^1][^2][^4]
 
 ## Intuición
 
@@ -47,7 +47,10 @@ SymPy calcula la integral definida con sp.integrate(f, (x, a, b)).[^1][^3]
 
 - 2026-12-09: creado desde `assets/apuntes.pdf`.
 - 2026-12-09: creado desde `assets/nb1.ipynb`.
+- 2026-12-13: actualizado desde `assets/apuntes.pdf`.
+- 2026-12-13: actualizado desde `assets/nb1.ipynb`.
 
 [^1]: [[sources/calculo-optimizacion/assets/apuntes.pdf#page=4]]
 [^2]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 22.
 [^3]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 23.
+[^4]: Referencia oficial: Ron Larson, Robert P. Hostetler, Bruce H. Edwards. Cálculo, 8.ª ed. McGraw-Hill, 2006.

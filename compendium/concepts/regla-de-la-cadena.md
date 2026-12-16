@@ -3,9 +3,9 @@ aliases: [chain rule]
 courses: [calculo-optimizacion]
 tags: [calculo]
 dependencies: [derivada]
-links: [regla-del-producto-derivacion, derivada-parcial, red-neuronal-artificial]
+links: [regla-del-producto-derivacion, derivada-parcial, red-neuronal-artificial, retropropagacion]
 created: 2026-12-09T19:00-06:00
-updated: 2026-12-09T19:00-06:00
+updated: 2026-12-13T20:08-06:00
 ---
 
 # Regla de la cadena
@@ -41,10 +41,12 @@ Es la pieza clave del entrenamiento de redes neuronales: el backpropagation apli
 - [[concepts/regla-del-producto-derivacion]]
 - [[concepts/derivada-parcial]]
 - [[concepts/red-neuronal-artificial]]
+- [[concepts/retropropagacion]]
 
 ## Historial
 
 - 2026-12-09: creado desde `assets/nb1.ipynb`.
+- 2026-12-13: actualizado desde `assets/nb1.ipynb`.
 
 [^1]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 17.
 [^2]: ⚠️ Fuente externa (no provista por el dueño): Wikipedia, «Chain rule», https://en.wikipedia.org/wiki/Chain_rule

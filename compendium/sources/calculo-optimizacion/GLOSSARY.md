@@ -4,6 +4,10 @@ Cálculo diferencial e integral, integración numérica y análisis del error, y
 
 ## Análisis numérico
 
+**Cancelación catastrófica** (catastrophic cancellation):
+Pérdida de cifras significativas al restar dos números muy parecidos.
+Concepto: [[concepts/cancelacion-catastrofica]]
+
 **Error absoluto** (absolute error):
 Diferencia en valor absoluto entre el valor real y su aproximación numérica, en las mismas unidades que el valor real.
 Concepto: [[concepts/error-absoluto]]
@@ -32,6 +36,10 @@ Concepto: [[concepts/integracion-numerica]]
 Exponente p con el que decae el error de un método numérico al refinar la partición: el error es proporcional a Δxᵖ.
 Concepto: [[concepts/orden-de-convergencia]]
 
+**Propagación del error** (error propagation):
+Amplificación del error de los operandos por cada operación aritmética; es crítica en restas de números muy parecidos y en divisiones por cantidades pequeñas.
+Concepto: [[concepts/propagacion-del-error]]
+
 **Regla de Simpson** (Simpson's rule):
 Método de integración numérica que aproxima la función en cada par de subintervalos por un arco de parábola que pasa por tres puntos consecutivos.
 Concepto: [[concepts/regla-de-simpson]]
@@ -45,6 +53,10 @@ Aproximación de una integral definida como suma de áreas de rectángulos sobre
 Concepto: [[concepts/suma-de-riemann]]
 
 ## Cálculo
+
+**Curvas de nivel** (level curves):
+Curvas del plano donde una función de dos variables toma un valor constante; el gradiente es perpendicular a ellas.
+Concepto: [[concepts/curvas-de-nivel]]
 
 **Derivada** (derivative):
 Tasa de cambio instantánea de una función en un punto, igual a la pendiente de la recta tangente; se obtiene llevando al límite el cociente de la pendiente.
@@ -78,6 +90,10 @@ Concepto: [[concepts/pendiente]]
 Regla para derivar una composición de funciones: la derivada de f(g(x)) es f′(g(x))·g′(x).
 Concepto: [[concepts/regla-de-la-cadena]]
 
+**Retropropagación** (backpropagation):
+Algoritmo de entrenamiento de redes neuronales que aplica sistemáticamente la regla de la cadena a la composición de funciones de la red.
+Concepto: [[concepts/retropropagacion]]
+
 **Teorema fundamental del cálculo** (fundamental theorem of calculus):
 Resultado que conecta derivación e integración: la integral definida se calcula como F(b) − F(a) y la derivada de la integral respecto a su límite superior es la función integrada.
 Concepto: [[concepts/teorema-fundamental-del-calculo]]
@@ -91,6 +107,14 @@ Concepto: [[concepts/adagrad]]
 **Adam** (Adam):
 Optimizador adaptativo que combina momento (media del gradiente) y RMSProp (media del cuadrado del gradiente) con corrección de sesgo.
 Concepto: [[concepts/adam]]
+
+**Ascenso del gradiente** (gradient ascent):
+Variante del descenso de gradiente que suma el gradiente en lugar de restarlo para maximizar la función objetivo.
+Concepto: [[concepts/ascenso-del-gradiente]]
+
+**Criterio de parada** (stopping criterion):
+Condición que detiene un algoritmo iterativo, como un máximo de iteraciones o una diferencia muy pequeña entre valores sucesivos.
+Concepto: [[concepts/criterio-de-parada]]
 
 **Descenso de gradiente estocástico** (stochastic gradient descent (SGD)):
 Variante del descenso de gradiente que actualiza los parámetros con el gradiente de un único ejemplo en cada paso.
@@ -116,6 +140,10 @@ Concepto: [[concepts/extremo-local]]
 Función matemática que expresa el objetivo de un problema de optimización y que se quiere maximizar o minimizar.
 Concepto: [[concepts/funcion-objetivo]]
 
+**Mal condicionamiento** (ill-conditioning):
+Situación en que una función tiene curvaturas muy distintas en cada dirección, por lo que el descenso de gradiente zigzaguea en valles estrechos.
+Concepto: [[concepts/mal-condicionamiento]]
+
 **Momento (optimización)** (momentum):
 Mejora del descenso de gradiente que añade inercia: cada paso acumula la dirección de los anteriores, lo que suaviza el zigzag.
 Concepto: [[concepts/momento-optimizacion]]
@@ -139,6 +167,10 @@ Concepto: [[concepts/punto-critico]]
 **Punto de silla** (saddle point):
 Punto crítico de una función de varias variables con gradiente nulo que no es ni máximo ni mínimo.
 Concepto: [[concepts/punto-de-silla]]
+
+**Región factible** (feasible region):
+Conjunto de puntos que cumplen todas las restricciones de un problema de optimización.
+Concepto: [[concepts/region-factible]]
 
 **Restricción** (constraint):
 Condición adicional, en forma de ecuación o desigualdad, que limita las soluciones viables de un problema de optimización.

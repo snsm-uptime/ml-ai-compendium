@@ -5,7 +5,7 @@ tags: [analisis-numerico]
 dependencies: []
 links: [error-de-truncamiento, estabilidad-numerica, error-relativo]
 created: 2026-12-09T19:00-06:00
-updated: 2026-12-09T19:00-06:00
+updated: 2026-12-13T20:08-06:00
 ---
 
 # Error de redondeo
@@ -37,11 +37,14 @@ Restar dos números casi iguales (cancelación) puede producir un error relativo
 
 - [[concepts/error-de-truncamiento]]
 - [[concepts/estabilidad-numerica]]
+- [[concepts/propagacion-del-error]]
+- [[concepts/cancelacion-catastrofica]]
 - [[concepts/error-relativo]]
 
 ## Historial
 
 - 2026-12-09: creado desde `assets/nb1.ipynb`.
+- 2026-12-13: actualizado desde `assets/nb1.ipynb`.
 
 [^1]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 41.
 [^2]: ⚠️ Fuente externa (no provista por el dueño): Wikipedia, «Round-off error», https://en.wikipedia.org/wiki/Round-off_error

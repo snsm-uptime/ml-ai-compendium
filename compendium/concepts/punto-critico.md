@@ -5,7 +5,7 @@ tags: [optimizacion]
 dependencies: [derivada, gradiente]
 links: [prueba-de-la-segunda-derivada, extremo-local, punto-de-silla]
 created: 2026-12-09T19:00-06:00
-updated: 2026-12-09T19:00-06:00
+updated: 2026-12-13T20:08-06:00
 ---
 
 # Punto crítico
@@ -19,6 +19,8 @@ updated: 2026-12-09T19:00-06:00
 
 Todo máximo o mínimo local en el interior del dominio es un punto crítico, pero no todo punto crítico es un extremo.[^2]
 
+Que el gradiente se anule no garantiza un extremo: f(x, y) = x² − y² tiene ∇f = (0, 0) en el origen y es un punto de silla.[^7]
+
 ## Formalización
 
 Para encontrarlos se requiere continuidad en el intervalo de interés, diferenciabilidad en el punto y f′(x*) = 0.[^3][^4][^1]
@@ -26,6 +28,10 @@ Para encontrarlos se requiere continuidad en el intervalo de interés, diferenci
 En varias variables, los puntos críticos son aquellos con ∇f(x*) = 0 o donde el gradiente no existe.[^4][^5]
 
 ## Notación
+
+## Discrepancias
+
+Los apuntes llaman a los máximos y mínimos «puntos críticos o extremos» y tratan ambos conceptos como equivalentes, mientras que la Definición del cuaderno presenta el punto crítico solo como candidato a extremo.[^3][^1]
 
 ## Casos de uso
 
@@ -47,6 +53,8 @@ Con SymPy, sp.solve(sp.diff(f, x), x) da los puntos críticos y sp.diff(f, x, 2)
 
 - 2026-12-09: creado desde `assets/nb1.ipynb`.
 - 2026-12-09: creado desde `assets/apuntes.pdf`.
+- 2026-12-13: actualizado desde `assets/apuntes.pdf`.
+- 2026-12-13: actualizado desde `assets/nb1.ipynb`.
 
 [^1]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 46.
 [^2]: ⚠️ Fuente externa (no provista por el dueño): Wikipedia, «Critical point (mathematics)», https://en.wikipedia.org/wiki/Critical_point_(mathematics)
@@ -54,3 +62,4 @@ Con SymPy, sp.solve(sp.diff(f, x), x) da los puntos críticos y sp.diff(f, x, 2)
 [^4]: [[sources/calculo-optimizacion/assets/apuntes.pdf#page=8]]
 [^5]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 49.
 [^6]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 48.
+[^7]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 51.

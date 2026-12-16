@@ -5,7 +5,7 @@ tags: [analisis-numerico]
 dependencies: [integracion-numerica]
 links: [integral-definida, regla-del-trapecio, regla-de-simpson, orden-de-convergencia]
 created: 2026-12-09T19:00-06:00
-updated: 2026-12-09T19:00-06:00
+updated: 2026-12-13T20:08-06:00
 ---
 
 # Suma de Riemann
@@ -31,6 +31,8 @@ Según dónde se tome xᵢ* hay variantes izquierda, derecha y punto medio; su o
 
 La integral definida se define como el límite de las sumas de Riemann cuando el ancho de los subintervalos tiende a cero.[^3]
 
+Con f(x) = x² en [0, 1] y cuatro subintervalos de longitud 1/4 se aproxima la integral exacta, 1/3.[^4]
+
 ## Ejemplos
 
 - [[examples/integracion_numerica_riemann_trapecio_simpson/integracion_numerica_riemann_trapecio_simpson]]: Riemann (izquierda, derecha y punto medio), trapecio y Simpson sobre ∫₀² x·eˣ dx, con errores absoluto y relativo y el orden de convergencia leído en una gráfica log-log
@@ -47,6 +49,8 @@ La integral definida se define como el límite de las sumas de Riemann cuando el
 
 - 2026-12-09: creado desde `assets/apuntes.pdf`.
 - 2026-12-09: creado desde `assets/nb1.ipynb`.
+- 2026-12-13: actualizado desde `assets/apuntes.pdf`.
+- 2026-12-13: actualizado desde `assets/nb1.ipynb`.
 
 [^1]: [[sources/calculo-optimizacion/assets/apuntes.pdf#page=5]]
 [^2]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 27.

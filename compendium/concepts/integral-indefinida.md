@@ -5,7 +5,7 @@ tags: [calculo]
 dependencies: [derivada]
 links: [integral-definida, teorema-fundamental-del-calculo]
 created: 2026-12-09T19:00-06:00
-updated: 2026-12-09T19:00-06:00
+updated: 2026-12-13T20:08-06:00
 ---
 
 # Integral indefinida
@@ -13,7 +13,7 @@ updated: 2026-12-09T19:00-06:00
 > Operación inversa de la derivación: la familia de primitivas F(x) + C.
 
 > [!abstract] Definición
-> La integral indefinida, o antiderivada, es la operación inversa de la derivación y devuelve una familia de funciones F(x) + C con F′(x) = f(x).[^1][^2]
+> La integral indefinida, o antiderivada, es la operación inversa de la derivación y devuelve una familia de funciones F(x) + C con F′(x) = f(x).[^1][^2][^4]
 
 ## Intuición
 
@@ -29,7 +29,7 @@ Se añade una constante arbitraria C porque una derivada no basta para determina
 
 ## Casos de uso
 
-SymPy calcula la integral indefinida con sp.integrate(f, x).[^1][^3]
+SymPy calcula la integral indefinida con sp.integrate(f, x); por ejemplo, ∫ (sin x + 1) dx = x − cos x + C.[^1][^3]
 
 ## Ejemplos
 
@@ -45,7 +45,10 @@ SymPy calcula la integral indefinida con sp.integrate(f, x).[^1][^3]
 
 - 2026-12-09: creado desde `assets/apuntes.pdf`.
 - 2026-12-09: creado desde `assets/nb1.ipynb`.
+- 2026-12-13: actualizado desde `assets/apuntes.pdf`.
+- 2026-12-13: actualizado desde `assets/nb1.ipynb`.
 
 [^1]: [[sources/calculo-optimizacion/assets/apuntes.pdf#page=4]]
 [^2]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 22.
 [^3]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 23.
+[^4]: Referencia oficial: G. Bradley y K. J. Smith. Cálculo de una variable, vol. 1. Prentice Hall, 1998.

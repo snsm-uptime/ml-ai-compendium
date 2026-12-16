@@ -5,7 +5,7 @@ tags: [analisis-numerico]
 dependencies: [integral-definida]
 links: [suma-de-riemann, regla-del-trapecio, regla-de-simpson, orden-de-convergencia, error-de-truncamiento]
 created: 2026-12-09T19:00-06:00
-updated: 2026-12-09T19:00-06:00
+updated: 2026-12-13T20:08-06:00
 ---
 
 # Integración numérica
@@ -25,7 +25,7 @@ Una cuadratura tiene la forma ∫ₐᵇ f(x) dx ≈ Qₙ[f] = Σᵢ wᵢ f(xᵢ)
 
 ## Notación
 
-- Qₙ[f] es la cuadratura con n subintervalos y Δx = (b − a)/n su anchura.[^2]
+- Qₙ[f] es la cuadratura con n subintervalos y Δx = (b − a)/n su anchura; Eₙ[f] = ∫ₐᵇ f(x) dx − Qₙ[f] es el error de truncamiento.[^2]
 
 ## Casos de uso
 
@@ -48,6 +48,8 @@ Los tres métodos clásicos son las sumas de Riemann, la regla del trapecio y la
 
 - 2026-12-09: creado desde `assets/apuntes.pdf`.
 - 2026-12-09: creado desde `assets/nb1.ipynb`.
+- 2026-12-13: actualizado desde `assets/apuntes.pdf`.
+- 2026-12-13: actualizado desde `assets/nb1.ipynb`.
 
 [^1]: [[sources/calculo-optimizacion/assets/apuntes.pdf#page=5]]
 [^2]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 26.

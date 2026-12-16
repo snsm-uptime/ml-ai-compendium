@@ -5,7 +5,7 @@ tags: [analisis-numerico]
 dependencies: [integracion-numerica]
 links: [regla-del-trapecio, suma-de-riemann, orden-de-convergencia]
 created: 2026-12-09T19:00-06:00
-updated: 2026-12-09T19:00-06:00
+updated: 2026-12-13T20:08-06:00
 ---
 
 # Regla de Simpson
@@ -31,6 +31,8 @@ Su orden de convergencia es 4: el error cae como n⁻⁴, así que doblar n mult
 
 La regla de Simpson es exacta para polinomios de grado tres o menor y suele ser más precisa que las reglas del punto medio y del trapecio en funciones suaves.[^7]
 
+Con f(x) = x² en [0, 1] y cuatro subintervalos da exactamente 1/3.[^8]
+
 ## Ejemplos
 
 - [[examples/integracion_numerica_riemann_trapecio_simpson/integracion_numerica_riemann_trapecio_simpson]]: Riemann (izquierda, derecha y punto medio), trapecio y Simpson sobre ∫₀² x·eˣ dx, con errores absoluto y relativo y el orden de convergencia leído en una gráfica log-log
@@ -46,6 +48,8 @@ La regla de Simpson es exacta para polinomios de grado tres o menor y suele ser 
 
 - 2026-12-09: creado desde `assets/apuntes.pdf`.
 - 2026-12-09: creado desde `assets/nb1.ipynb`.
+- 2026-12-13: actualizado desde `assets/apuntes.pdf`.
+- 2026-12-13: actualizado desde `assets/nb1.ipynb`.
 
 [^1]: [[sources/calculo-optimizacion/assets/apuntes.pdf#page=6]]
 [^2]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 31.
@@ -54,3 +58,4 @@ La regla de Simpson es exacta para polinomios de grado tres o menor y suele ser 
 [^5]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 35.
 [^6]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 36.
 [^7]: ⚠️ Fuente externa (no provista por el dueño): Wikipedia, «Simpson's rule», https://en.wikipedia.org/wiki/Simpson%27s_rule
+[^8]: [[sources/calculo-optimizacion/assets/apuntes.pdf#page=6]]

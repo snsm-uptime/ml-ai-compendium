@@ -17,7 +17,7 @@ The run date for Historial is the date part of `run_time` (`YYYY-MM-DD`).
 For each approved `concepto:` item:
 
 1. **New Concept**: write `compendium/concepts/<slug>.md` with the front matter `aliases` (English name), `courses`, `tags` (area; plus `deleted-source` while any cited file is removed), `dependencies` and `links` (slugs), `created` and `updated` (both `run_time`), then the Spanish body in the contract's section order: `# <Nombre>`, `> <resumen de una línea>`, `> [!abstract] Definición`, `## Intuición`, `## Formalización`, `## Notación`, `## Discrepancias` (only with an approved Discrepancy), `## Casos de uso`, `## Ejemplos`, `## Relacionados`, `## Historial`, then the footnotes.
-2. **Update** of an existing Concept: merge the new claims into their sections, add the Course to `courses`, set `updated` to `run_time`, and add exactly one Historial bullet per changed file, naming it as in Source History: `- <date>: actualizado desde \`<file>\`.`
+2. **Update** of an existing Concept: merge the new claims into their sections and add the Course to `courses`. When the merge changes the file's text, set `updated` to `run_time` and add exactly one Historial bullet per changed file, naming it as in Source History: `- <date>: actualizado desde \`<file>\`.` When the text stays identical, leave the file untouched (`updated` and Historial included) and log the status `sin cambios`.
 3. **Citations**: every claim (each sentence of the Definición, each paragraph and bullet of Intuición, Formalización, Discrepancias and Casos de uso) ends with a footnote. A footnote is an absolute-in-vault link without `.md`, built from the claim's `{path, pos}`:
 
    | `pos` | Footnote |
@@ -37,7 +37,7 @@ For each approved `concepto:` item:
 5. **Notación**: when the Courses use different symbols, a table `| Símbolo | <course A> | <course B> |`.
 6. **Images** a Concept owns: `compendium/assets/<slug>-<what>.png`, embedded with `![[assets/<slug>-<what>.png]]`.
 7. Run `.agents/shared/sh/concept-check.sh compendium/concepts/<slug>.md` and fix every finding.
-8. Append `{ "key": "<key>", "path": "concepts/<slug>.md", "status": "nuevo|actualizado" }` to `<cache>/written.<course>.json` (a JSON array).
+8. Append `{ "key": "<key>", "path": "concepts/<slug>.md", "status": "nuevo|actualizado|sin cambios" }` to `<cache>/written.<course>.json` (a JSON array).
 
 ## Examples
 

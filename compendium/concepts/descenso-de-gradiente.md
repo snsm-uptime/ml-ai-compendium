@@ -5,7 +5,7 @@ tags: [optimizacion]
 dependencies: [funcion-de-coste, gradiente, funcion-objetivo]
 links: [tasa-de-aprendizaje, ecuacion-normal, regresion-lineal, regresion-logistica, minimos-cuadrados-ordinarios, extremo-local, extremo-global, descenso-de-gradiente-por-lotes, descenso-de-gradiente-estocastico, descenso-de-gradiente-por-minilotes, momento-optimizacion, optimizador-adaptativo]
 created: 2026-12-08T21:13-06:00
-updated: 2026-12-09T19:00-06:00
+updated: 2026-12-13T20:08-06:00
 ---
 
 # Descenso de gradiente
@@ -61,12 +61,19 @@ Se usa con muchas variables, cuando no hay solución cerrada como en la regresi�
 
 La forma canónica calcula el gradiente exacto sobre todo el dataset; en la práctica tiene un coste O(N) por iteración, zigzaguea en valles estrechos y usa una única tasa de aprendizaje para todos los parámetros, limitaciones que motivan sus variantes.[^20]
 
+Con f(x, y) = x² + y² y ∇f = (2x, 2y), los puntos sucesivos se acercan al mínimo global (0, 0).[^17][^21]
+
+Para f(x) = x² con gradiente 2x, α = 0.1 y x₀ = 5, tras 50 iteraciones x queda cerca del mínimo 0.[^21][^22]
+
+Sobre f(x, y) = x² + 2y² con α = 0.15 la trayectoria parte de (2.5, 2) y llega a ≈ (1.6 × 10⁻⁶, 2.4 × 10⁻¹⁶) en 40 iteraciones.[^15][^16]
+
 ## Ejemplos
 
 - [[examples/regresion_lineal_ecuacion_normal_y_descenso_de_gradiente/regresion_lineal_ecuacion_normal_y_descenso_de_gradiente]]: ecuación normal, descenso de gradiente sobre el MSE y LinearRegression dan la misma recta; coste por iteración según la tasa de aprendizaje y residuos con gráfico Q-Q
 - [[examples/regresion_logistica_desde_cero/regresion_logistica_desde_cero]]: regresión logística con numpy: sigmoide, log-loss, gradiente comprobado con diferencias finitas, evolución de la frontera de decisión y comparación con LogisticRegression con y sin L2
 - [[examples/descenso_de_gradiente_tasa_de_aprendizaje/descenso_de_gradiente_tasa_de_aprendizaje]]: descenso de gradiente genérico con criterio de parada: tasas lenta, adecuada y divergente, trayectoria sobre curvas de nivel y mínimo local que depende del punto de partida
 - [[examples/momento_y_adam_funcion_mal_condicionada/momento_y_adam_funcion_mal_condicionada]]: descenso básico, momento, AdaGrad, RMSProp y Adam sobre una cuadrática mal condicionada: zigzag, convergencia de f en escala logarítmica y paso efectivo de AdaGrad frente a RMSProp
+- [[examples/ascenso_del_gradiente_maximizar_ingresos/ascenso_del_gradiente_maximizar_ingresos]]: maximizar R(p) = −2p² + 60p − 200 sumando el gradiente, equivalente a minimizar −R, con α = 0.5 que oscila y α = 0.01 que avanza lento hacia el óptimo p = 15
 
 ## Relacionados
 
@@ -85,6 +92,9 @@ La forma canónica calcula el gradiente exacto sobre todo el dataset; en la prá
 - [[concepts/descenso-de-gradiente-por-minilotes]]
 - [[concepts/momento-optimizacion]]
 - [[concepts/optimizador-adaptativo]]
+- [[concepts/ascenso-del-gradiente]]
+- [[concepts/criterio-de-parada]]
+- [[concepts/mal-condicionamiento]]
 
 ## Historial
 
@@ -95,6 +105,8 @@ La forma canónica calcula el gradiente exacto sobre todo el dataset; en la prá
 - 2026-12-08: creado desde `assets/25 Most Important Mathematical Definitions in Data Science.jpeg`.
 - 2026-12-09: actualizado desde `assets/apuntes.pdf`.
 - 2026-12-09: actualizado desde `assets/nb1.ipynb`.
+- 2026-12-13: actualizado desde `assets/apuntes.pdf`.
+- 2026-12-13: actualizado desde `assets/nb1.ipynb`.
 
 [^1]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 7.
 [^2]: [[sources/machine-learning/resumen-completo#Ecuación normal y descenso de gradiente]]
@@ -116,3 +128,5 @@ La forma canónica calcula el gradiente exacto sobre todo el dataset; en la prá
 [^18]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 63.
 [^19]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 70.
 [^20]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 75.
+[^21]: [[sources/calculo-optimizacion/assets/apuntes.pdf#page=11]]
+[^22]: [[sources/calculo-optimizacion/assets/apuntes.pdf#page=12]]

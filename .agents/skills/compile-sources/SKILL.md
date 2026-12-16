@@ -92,6 +92,7 @@ Build `<cache>/report.md` as the run goes, and print it at the end in Spanish, o
 - Archivos modificados: N
   - concepts/<slug>.md (nuevo|actualizado|reconstruido)
   - examples/<name>/<name>.ipynb
+- Sin cambios de contenido: N (<slugs>)
 - Ejemplos fallidos: <name>: <last error line>
 - Rechazados: N (<keys>)
 - Sin esquema (rangos fijos): <file>

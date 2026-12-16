@@ -1,11 +1,11 @@
 ---
 aliases: [cost function]
-courses: [machine-learning]
+courses: [machine-learning, calculo-optimizacion]
 tags: [optimizacion]
-dependencies: []
+dependencies: [funcion-objetivo]
 links: [error-cuadratico-medio, perdida-logistica, entropia-cruzada, descenso-de-gradiente, regularizacion, regresion-lineal]
 created: 2026-12-08T21:13-06:00
-updated: 2026-12-08T21:13-06:00
+updated: 2026-12-13T20:08-06:00
 ---
 
 # Función de coste
@@ -13,7 +13,7 @@ updated: 2026-12-08T21:13-06:00
 > Número que resume cuánto se equivoca un modelo y que el entrenamiento minimiza.
 
 > [!abstract] Definición
-> La función de coste mide con un único número cuánto se equivoca el modelo, y el entrenamiento busca los parámetros que la minimizan.[^1][^2][^3]
+> La función de coste mide con un único número cuánto se equivoca el modelo, y el entrenamiento busca los parámetros que la minimizan.[^1][^2][^3] En aprendizaje automático la función objetivo suele llamarse función de pérdida (loss) o función de coste.[^10]
 
 ## Intuición
 
@@ -30,6 +30,8 @@ En la regresión lineal la función de coste es la suma de cuadrados de los resi
 
 ## Casos de uso
 
+Son ejemplos el error cuadrático medio en regresión y la entropía cruzada en clasificación.[^10]
+
 En estadística guía la estimación de parámetros: con la pérdida cuadrática $(\theta - \hat{\theta})^2$ el riesgo coincide con el error cuadrático medio.[^9]
 
 En economía y teoría de la decisión representa un coste monetario o un arrepentimiento, y criterios como el minimax eligen la decisión que minimiza el peor riesgo.[^9]
@@ -45,6 +47,7 @@ En economía y teoría de la decisión representa un coste monetario o un arrepe
 - [[concepts/entropia-cruzada]]
 - [[concepts/descenso-de-gradiente]]
 - [[concepts/regularizacion]]
+- [[concepts/funcion-objetivo]]
 - [[concepts/regresion-lineal]]
 
 ## Historial
@@ -53,6 +56,7 @@ En economía y teoría de la decisión representa un coste monetario o un arrepe
 - 2026-12-08: creado desde `assets/nb1/410.1-s-Modelos-de-ML.ipynb`.
 - 2026-12-08: creado desde `resumen-completo.md`.
 - 2026-12-08: creado desde `assets/400-Modelos-de-Machine-Learning.pdf`.
+- 2026-12-13: actualizado desde `assets/nb1.ipynb`.
 
 [^1]: [[sources/machine-learning/assets/Ejemplo-Regresion-Logistica.ipynb]], celda 15.
 [^2]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 7.
@@ -63,3 +67,4 @@ En economía y teoría de la decisión representa un coste monetario o un arrepe
 [^7]: [[sources/machine-learning/assets/nb1/410.1-s-Modelos-de-ML.ipynb]], celda 63.
 [^8]: [[sources/machine-learning/resumen-completo#Log-loss]]
 [^9]: ⚠️ Fuente externa (no provista por el dueño): Wikipedia, «Loss function», https://en.wikipedia.org/wiki/Loss_function
+[^10]: [[sources/calculo-optimizacion/assets/nb1.ipynb]], celda 54.
